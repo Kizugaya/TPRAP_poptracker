@@ -1,44 +1,34 @@
 --
 ENABLE_DEBUG_LOG = true
 
+
 ScriptHost:LoadScript("scripts/region_rules.lua")
 ScriptHost:LoadScript("scripts/item_mapping.lua")
 ScriptHost:LoadScript("scripts/location_mapping.lua")
 ScriptHost:LoadScript("scripts/region_mapping.lua")
 ScriptHost:LoadScript("scripts/server_copy_keys.lua")
 ScriptHost:LoadScript("scripts/control.lua")
+ScriptHost:LoadScript("scripts/graph.lua")
 ScriptHost:LoadScript("scripts/autotracking.lua")
 ScriptHost:LoadScript("scripts/code_watchers.lua")
 ScriptHost:LoadScript("scripts/init_rando_doors.lua")
-
 --
 Tracker:AddItems("items/items.json")
 Tracker:AddItems("items/dungeonnames.json")
 Tracker:AddItems("items/item_settings.json")
 Tracker:AddItems("items/entrance_rando_doors.json")
-
-
-
 --
 Tracker:AddMaps("maps/maps.json")
 Tracker:AddMaps("maps/coo.json")
-
-
-
 --
-Tracker:AddLayouts("layouts/tracker.json")
-
-Tracker:AddLayouts("layouts/archipelago_item_grid.json")
+Tracker:AddLayouts("layouts/tutorial.json")
+Tracker:AddLayouts("layouts/item_grid.json")
 Tracker:AddLayouts("layouts/bugs.json")
-Tracker:AddLayouts("layouts/archipelago_keys.json")
+Tracker:AddLayouts("layouts/keys.json")
 Tracker:AddLayouts("layouts/portals.json")
-
+Tracker:AddLayouts("layouts/layouts_maps.json")
 Tracker:AddLayouts("layouts/layout_settings.json")
 Tracker:AddLayouts("layouts/broadcast_items.json")
-
-
-Tracker:AddLayouts("layouts/tutorial.json")
-
 --
 Tracker:AddLocations("locations/tutorial.json")
 
@@ -63,4 +53,5 @@ Tracker:AddLocations("locations/dungeons/hyrule castle.json")
 
 Tracker:FindObjectForCode("@Tutorial Locations/Obtained/").AvailableChestCount = 0
 
+GraphInit()
 occupyRoomSetting()

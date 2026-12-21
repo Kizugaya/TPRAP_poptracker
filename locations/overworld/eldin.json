@@ -28,6 +28,9 @@
 											"[glitcheson], ^$canDoLJA"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -66,31 +69,6 @@
 										"hosted_item": "dmhowlingstone",
 										"access_rules": [
 											"{^$canAccess|DeathMountainTrail, shadowcrystal}"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 8252,
-										"y": 3824,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
 										]
 									}
 								]
@@ -213,10 +191,13 @@
 								"sections": [
 									{
 										"access_rules": [
-											"bow, shadowcrystal, clawshot",
-											"[glitcheson], ^$canDoHiddenVillageGlitched, shadowcrystal"
+											"bow, shadowcrystal, clawshot, iliascharm, ^$canAccess|KakarikoRenadosSanctuary",
+											"[glitcheson], ^$canDoHiddenVillageGlitched, shadowcrystal, iliascharm, ^$canAccess|KakarikoRenadosSanctuary"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							},
 							{
@@ -277,31 +258,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 6663,
-										"y": 2060,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -342,7 +298,7 @@
 						],
 						"children": [
 							{
-								"name": "Kakariko Gorge Owl Statue ",
+								"name": "Kakariko Gorge Owl Statue",
 								"map_locations": [
 									{
 										"map": "overworld",
@@ -355,6 +311,9 @@
 										"name": "Sky Character",
 										"access_rules": [
 											"powereddominionrod"
+										],
+										"visibility_rules": [
+											"skycharacterson"
 										]
 									},
 									{
@@ -385,6 +344,9 @@
 											"[glitcheson], shadowcrystal"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -403,6 +365,9 @@
 											"boomerang"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -531,31 +496,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 5948,
-										"y": 4854,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -619,6 +559,9 @@
 											"[glitcheson], ^$canDoEBMoonBoots, ^$canDoLJA, ^$canCompleteEldinTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -638,6 +581,9 @@
 											"[glitcheson], shadowcrystal, ^$canCompleteEldinTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -655,6 +601,9 @@
 											"powereddominionrod"
 										]
 									}
+								],
+								"visibility_rules": [
+									"skycharacterson"
 								]
 							},
 							{
@@ -787,31 +736,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 5932,
-										"y": 4282,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -838,39 +762,9 @@
 											"^$canCompleteEldinTwilight, ^$canAccess|LowerKakarikoVillage, canAccess|KakarikoMaloMart, mediumwallet"
 										]
 									}
-								]
-							}
-						]
-					},
-					{
-						"name": "North Eldin Field",
-						"access_rules": [
-							"^$canAccess|NorthEldinField"
-						],
-						"children": [
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
+								],
 								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 7237,
-										"y": 1959,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
+									"npcitemson"
 								]
 							}
 						]
@@ -1020,6 +914,9 @@
 											"[glitcheson], ^$hasHeavyMod, ^$canDoMapGlitch"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -1039,6 +936,9 @@
 											"[glitcheson], ^$canLaunchBombs, clawshot, ^$canCompleteEldinTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -1175,31 +1075,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 7452,
-										"y": 5258,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -1294,6 +1169,9 @@
 											"gmcompleted, bow, ^$canCompleteEldinTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							}
 						]
@@ -1502,12 +1380,18 @@
 										"name": "Rutelas Blessing",
 										"access_rules": [
 											"gatekeys, ^$canCompleteEldinTwilight"
+										],
+										"visibility_rules": [
+											"npcitemson"
 										]
 									},
 									{
 										"name": "Gift From Ralis",
 										"access_rules": [
 											"asheissketch, gatekeys, ^$canCompleteEldinTwilight"
+										],
+										"visibility_rules": [
+											"npcitemson"
 										]
 									}
 								]
@@ -1596,6 +1480,9 @@
 											"shadowcrystal, ^$canAccess|SnowpeakClimbUpper, smhowlingstone"
 										]
 									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
 								]
 							},
 							{
@@ -1616,31 +1503,6 @@
 											"boots, ^$canUseWaterBombs, gatekeys",
 											"zoraarmor, ^$canUseWaterBombs, gatekeys",
 											"[glitcheson], magicarmor, ^$canUseWaterBombs, gatekeys"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 8270,
-										"y": 5474,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{gatekeys}"
 										]
 									}
 								]
@@ -1671,9 +1533,12 @@
 									{
 										"access_rules":[
 											"^$canAccess|HiddenVillage, bow, dominionrod",
-											"[glitcheson], ^$canAccess|HiddenVillage, ^$CanDoHiddenVillageGlitched, dominionrod"
+											"[glitcheson], ^$canAccess|HiddenVillage, ^$canDoHiddenVillageGlitched, dominionrod"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							}
 						]
@@ -1733,6 +1598,9 @@
 											"lantern"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -1827,6 +1695,9 @@
 											"[glitcheson], ^$canDoLJA"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							}
 						]
@@ -1953,6 +1824,9 @@
 											"^$canDefeatStalfos"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							}
 						]
@@ -2021,6 +1895,9 @@
 											"skybook, ^$canCompleteEldinTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							}
 						]
@@ -2047,6 +1924,9 @@
 											"^$canCompleteEldinTwilight, mediumwallet"
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							},
 							{
@@ -2065,6 +1945,9 @@
 											"^$canCompleteEldinTwilight, mediumwallet"
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							},
 							{
@@ -2082,6 +1965,9 @@
 											"^$canCompleteEldinTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							},
 							{
@@ -2100,6 +1986,9 @@
 											"gmcompleted, ^$canAccess|KakarikoTopofWatchtower, bow, ^$canCompleteEldinTwilight, mediumwallet"
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							}
 						]
@@ -2181,6 +2070,9 @@
 											"^$canCompleteEldinTwilight, mediumwallet"
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							}
 						]

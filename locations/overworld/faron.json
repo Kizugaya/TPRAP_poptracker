@@ -26,18 +26,27 @@
 										"access_rules": [
 											"$Not|reducedwalletsize",
 											"mediumwallet"
+										],
+										"visibility_rules": [
+											"shuffleshopson"
 										]
 									},
 									{
 										"name": "Lantern",
 										"access_rules": [
 											""
+										],
+										"visibility_rules": [
+											"npcitemson"
 										]
 									},
 									{
 										"name": "Gate Key",
 										"access_rules": [
 											""
+										],
+										"visibility_rules": [
+											"npcitemson"
 										]
 									}
 								]
@@ -101,31 +110,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 4940,
-										"y": 7475,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -152,6 +136,9 @@
 											"[glitcheson], powereddominionrod, ^$canSmash, ^$canClearForest"
 										]
 									}
+								],
+								"visibility_rules": [
+									"skycharacterson"
 								]
 							}
 						]
@@ -267,6 +254,9 @@
 											""
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							}
 						]
@@ -327,6 +317,9 @@
 										"name": "Lantern Chest",
 										"access_rules": [
 											"lantern"
+										],
+										"visibility_rules": [
+											"heartpieceson"
 										]
 									}
 								]
@@ -371,6 +364,9 @@
 											""
 										]
 									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
 								]
 							},
 							{
@@ -468,6 +464,9 @@
 											"[glitcheson], ballchain"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -534,31 +533,6 @@
 									{
 										"access_rules": [
 											"shadowcrystal, ^$canCompleteMDH, ^$canCompleteAllTwilight"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 4889,
-										"y": 6177,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
 										]
 									}
 								]
@@ -719,39 +693,6 @@
 									{
 										"name": "Chest",
 										"ref": "Faron Province/Submaps/Lost Woods Baba Serpent Grotto/Sacred Grove Baba Serpent Grotto Chest/"
-									}
-								]
-							}
-						]
-					},
-					{
-						"name": "Sacred Grove Upper",
-						"access_rules": [
-							"^$canAccess|SacredGroveUpper"
-						],
-						"children": [
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 3627,
-										"y": 7209,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
 									}
 								]
 							}
@@ -1003,6 +944,9 @@
 											"[glitcheson], ^$canDefeatBabaSerpentGlitched, ^$hasBombs"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							}
 						]
@@ -1029,6 +973,9 @@
 											"[glitcheson], shadowcrystal"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{

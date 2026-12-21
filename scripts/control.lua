@@ -3,7 +3,7 @@
 function has(item)
 	if type(item) == "boolean" then return item end
 	if item == "lantern" or item == "lamp" then
-		return hasAll({"lantern", canRefillOil()})
+		return Tracker:ProviderCountForCode("lantern") >= 1 and canRefillOil() > AccessibilityLevel.None
 	elseif item == "p_bow" or item == "bow" or item == "smallquiver" or item == "mediumquiver" or item == "largequiver" then
 		if not canGetArrows() then return false end
 	end
@@ -24,12 +24,17 @@ function hasAny(items)
 			if item then
 				level = math.max(level, AccessibilityLevel.Normal)
 			end
+		elseif type(item) == "function" then
+			local item = item()
+			if item then
+				level = math.max(level, AccessibilityLevel.Normal)
+			end
 		else
 			level = math.max(level, item)
 		end
-	end
-	if  level == AccessibilityLevel.SequenceBreak and Tracker:FindObjectForCode("glitcheson") then
-		level = AccessibilityLevel.Normal
+		if level == AccessibilityLevel.Normal or ((level == AccessibilityLevel.SequenceBreak) and Tracker:FindObjectForCode("glitcheson")) then
+			return AccessibilityLevel.Normal
+		end
 	end
 	return level
 end
@@ -48,8 +53,16 @@ function hasAll(items)
 			if not item then
 				level = AccessibilityLevel.None
 			end
+		elseif type(item) == "function" then
+			local item = item()
+			if not item or (item == AccessibilityLevel.None) then
+				level = AccessibilityLevel.None
+			end
 		else
 			level = math.min(level, item)
+		end
+		if level == AccessibilityLevel.None then
+			return AccessibilityLevel.None
 		end
 	end
 	if  level == AccessibilityLevel.SequenceBreak and Tracker:FindObjectForCode("glitcheson") then
@@ -80,7 +93,7 @@ end
 
 
 CANACCESS_ACTIVE = {count = 0}
-function canAccess(targetnode, exclude)
+function _canAccess(targetnode, exclude)
 	if CANACCESS_ACTIVE[targetnode] then
 		return AccessibilityLevel.None
 	end
@@ -110,9 +123,9 @@ function canAccess(targetnode, exclude)
 				local accessrules = ER_EDGES[edge]
 				if edge == exclude then
 					--skip
-				elseif not accessrules[1] or not accessrules[1][1] or accessrules[1][1]() then
+				elseif not accessrules[1] or not accessrules[1][1] or (accessrules[1][1]() > AccessibilityLevel.None) then
 					table.insert(queue, from)
-				elseif accessrules[2] and (not accessrules[2][1] or accessrules[2][1]()) then
+				elseif accessrules[2] and (not accessrules[2][1] or (accessrules[2][1]() > AccessibilityLevel.None)) then
 					table.insert(queueseq, from)
 				end
 			end
@@ -446,7 +459,7 @@ end
 
 function canWarp()
 	if has("shadowcrystal") then
-		for k in pairs(WARPABLE_STAGES) do
+		for _, k in pairs(WARPABLE_STAGES) do
 			if canAccess(k) then
 				return AccessibilityLevel.Normal
 			end
@@ -457,14 +470,14 @@ end
 
 function canGetHotSpringWater()
 	return hasAll({
+		hasBottle,
 		hasAny({
-			canAccess("LowerKakarikoVillage"),
 			hasAll({
-				canAccess("DeathMountainElevatorLower"),
-				canDefeatGoron()
-			})
-		}),
-		hasBottle()
+				canDefeatGoron,
+				canAccess("DeathMountainElevatorLower")
+			}),
+			canAccess("LowerKakarikoVillage")
+		})
 	})
 end
 
@@ -473,32 +486,32 @@ function hasDamagingItem()
 		"sword",
 		"ballchain",
 		"bow",
-		hasBombs(),
 		"boots",
 		"shadowcrystal",
-		"spinner"
+		"spinner",
+		hasBombs
 	})
 end
 
 function canSmash()
 	return hasAny({
 		"ballchain",
-		hasBombs()
+		hasBombs
 	})
 end
 
 function canBurnWebs()
 	return hasAny({
 		"lantern",
-		hasBombs(),
-		"ballchain"
+		"ballchain",
+		hasBombs
 	})
 end
 
 function canDestroyWebsWithoutLantern()
 	return hasAny({
-		hasBombs(),
-		"ballchain"
+		"ballchain",
+		hasBombs
 	})
 end
 
@@ -516,12 +529,11 @@ function hasShield()
 	return hasAny({
 		"hylianshield",
 		hasAll({
-			canAccess("KakarikoMaloMart"),
-			"shuffleshopsoff"
-		}),
-		hasAll({
-			canAccess("CastleTownGoronHouse"),
-			"shuffleshopsoff"
+			"shuffleshopsoff",
+			hasAny({
+				canAccess("KakarikoMaloMart"),
+				canAccess("CastleTownGoronHouse")
+			}),
 		}),
 		canAccess("DeathMountainHotSpring")
 	})
@@ -529,14 +541,14 @@ end
 
 function canUseBottledFairy()
 	return hasAll({
-		hasBottle(),
+		hasBottle,
 		canAccess("LakeHylia")
 	})
 end
 
 function canUseBottledFairies()
 	return hasAll({
-		hasBottles(),
+		hasBottles,
 		canAccess("LakeHylia")
 	})
 end
@@ -554,7 +566,7 @@ function canLaunchBombs()
 			"boomerang",
 			"bow"
 		}),
-		hasBombs()
+		hasBombs
 	})
 end
 
@@ -576,30 +588,28 @@ end
 
 function canKnockDownHCPainting()
 	return hasAny({
-		hasAll({
-			"bow"
-		}),
+		"bow",
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
 					hasAny({
-						hasBombs(),
 						hasAll({
 							"sword",
 							hasAmount("hiddenskill", 6)
-						})
-					})
+						}),
+						hasBombs
+					}),
+					canDoNicheStuff
 				}),
 				hasAll({
 					"glitcheson",
 					hasAny({
+						canDoBSMoonBoots,
 						hasAll({
 							"sword",
-							canDoMoonBoots()
-						}),
-						canDoBSMoonBoots()
+							canDoMoonBoots
+						})
 					})
 				})
 			})
@@ -614,48 +624,46 @@ function canBreakMonkeyCage()
 		"spinner",
 		"ballchain",
 		"shadowcrystal",
-		hasBombs(),
 		"bow",
 		"clawshot",
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
-			hasShield(),
-			hasAmount("hiddenskill", 2)
+			hasAmount("hiddenskill", 2),
+			canDoNicheStuff,
+			hasShield
 		})
 	})
 end
 
 function canPressMinesSwitch()
 	return hasAny({
-		hasAll({
-			"boots"
-		}),
+		"boots",
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
-			"ballchain"
+			"ballchain",
+			canDoNicheStuff
 		})
 	})
 end
 
 function canFreeAllMonkeys()
 	return hasAll({
-		canBreakMonkeyCage(),
+		"boomerang",
+		hasAmount("ftsmallkey", 4),
 		hasAny({
 			"lantern",
 			hasAll({
 				hasAmount("ftsmallkey", 4),
 				hasAny({
-					hasBombs(),
-					"boots"
+					"boots",
+					hasBombs
 				})
 			})
 		}),
-		canBurnWebs(),
-		"boomerang",
-		canDefeatBokoblin(),
-		hasAmount("ftsmallkey", 4)
+		canBreakMonkeyCage,
+		canBurnWebs,
+		canDefeatBokoblin
 	})
 end
 
@@ -672,10 +680,10 @@ function canBreakWoodenDoor()
 	return hasAny({
 		"shadowcrystal",
 		"sword",
-		canSmash(),
+		canSmash,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canUseBacksliceAsSword()
+			canUseBacksliceAsSword
 		})
 	})
 end
@@ -684,11 +692,11 @@ function hasBombs()
 	return hasAll({
 		"bombbag",
 		hasAny({
-			canAccess("KakarikoBarnesBombShopLower"),
 			hasAll({
+				"fishingrod",
 				canAccess("EldinFieldWaterBombFishGrotto"),
-				"fishingrod"
 			}),
+			canAccess("KakarikoBarnesBombShopLower"),
 			canAccess("CityinTheSkyEntrance")
 		})
 	})
@@ -699,89 +707,89 @@ function hasWaterBombs()
 		"waterbomb",
 		"bombbag",
 		hasAny({
-			canAccess("KakarikoBarnesBombShopLower"),
 			hasAll({
-				canAccess("EldinFieldWaterBombFishGrotto"),
-				"fishingrod"
+				"fishingrod",
+				canAccess("EldinFieldWaterBombFishGrotto")
 			}),
 			hasAll({
 				canAccess("KakarikoBarnesBombShopLower"),
 				canAccess("CastleTownMaloMart")
-			})
+			}),
+			canAccess("KakarikoBarnesBombShopLower")
 		})
 	})
 end
 function canUseWaterBombs()
-	return hasWaterBombs()
+	return hasWaterBombs
 end
 
 function canGetArrows()
 	return hasAny({
-		canAccess("LostWoods"),
 		hasAll({
 			"gmcompleted",
 			canAccess("KakarikoMaloMart")
 		}),
 		hasAll({
-			canAccess("CastleTownGoronHouseBalcony"),
-			"shuffleshopsoff"
-		})
+			"shuffleshopsoff",
+			canAccess("CastleTownGoronHouseBalcony")
+		}),
+		canAccess("LostWoods")
 	})
 end
 
 function canRefillOil()
 	return hasAny({
-		canAccess("NorthFaronWoods"),
-		canAccess("SouthFaronWoods"),
-		canAccess("ArbitersGroundsEntrance"),
 		hasAll({
-			canAccess("LakeHyliaLongCave"),
-			canSmash()
+			"shuffleshopsoff",
+			canAccess("CastleTownGoronHouse")
 		}),
-		canAccess("OrdonSerasShop"),
 		hasAll({
 			"gmcompleted",
 			canAccess("LowerKakarikoVillage")
 		}),
 		hasAll({
-			canAccess("CastleTownGoronHouse"),
-			"shuffleshopsoff"
+			"dclawshot",
+			canDefeatBokoblin,
+			canDefeatLizalfos,
+			canDefeatDarknut,
+			canAccess("HyruleCastleMainHall")
+		}),
+		hasAll({
+			canSmash,
+			canAccess("LakeHyliaLongCave"),
+		}),
+		hasAll({
+			canDestroyWebsWithoutLantern,
+			canDefeatChu,
+			canAccess("EldinLanternCave")
+		}),
+		hasAll({
+			canSmash,
+			canAccess("HyruleCastleGraveyard")
 		}),
 		canAccess("DeathMountainHotSpring"),
 		canAccess("CityinTheSkyEntrance"),
-		hasAll({
-			canAccess("HyruleCastleMainHall"),
-			canDefeatBokoblin(),
-			canDefeatLizalfos(),
-			"dclawshot",
-			canDefeatDarknut()
-		}),
-		hasAll({
-			canAccess("EldinLanternCave"),
-			canDestroyWebsWithoutLantern(),
-			canDefeatChu()
-		}),
-		hasAll({
-			canAccess("HyruleCastleGraveyard"),
-			canSmash()
-		})
+		canAccess("OrdonSerasShop"),
+		canAccess("NorthFaronWoods"),
+		canAccess("SouthFaronWoods"),
+		canAccess("ArbitersGroundsEntrance")
 	})
 end
 
 function canCompletePrologue()
 	return hasAny({
+		"skipprologueon",
 		hasAll({
-			canAccess("NorthFaronWoods"),
-			canDefeatBokoblin()
-		}),
-		"skipprologueon"
+			canDefeatBokoblin,
+			canAccess("NorthFaronWoods")
+		})
 	})
 end
 
 function canCompleteGoats1()
 	return hasAny({
-		canAccess("OrdonRanch"),
-		"skipprologueon"
+		"skipprologueon",
+		canAccess("OrdonRanch")
 	})
 end
 
@@ -797,8 +805,8 @@ end
 
 function canMidnaCharge()
 	return hasAny({
-		canCompleteMDH(),
-		allTwilightCleared()
+		canCompleteMDH,
+		allTwilightCleared
 	})
 end
 
@@ -829,8 +837,8 @@ function canClearForest()
 			"ftcompleted",
 			"faronwoodsopenon"
 		}),
-		canCompletePrologue(),
-		faronTwilightCleared()
+		canCompletePrologue,
+		faronTwilightCleared
 	})
 end
 
@@ -838,33 +846,43 @@ function faronTwilightCleared()
 	return hasAny({
 		"farontwilightclearedon",
 		hasAll({
-			canCompletePrologue(),
-			canAccess("SouthFaronWoods"),
-			canAccess("FaronWoodsCorosHouseLower"),
-			canAccess("MistAreaNearFaronWoodsCave"),
-			canAccess("NorthFaronWoods"),
-			canAccess("OrdonSpring"),
 			hasAny({
 				"bonksdodamageoff",
 				hasAll({
 					"bonksdodamageon",
 					hasAny({
 						Not("ohko"),
-						canUseBottledFairies()
+						canUseBottledFairies
 					})
 				}),
-			})
+			}),
+			canCompletePrologue,
+			canAccess("SouthFaronWoods"),
+			canAccess("FaronWoodsCorosHouseLower"),
+			canAccess("MistAreaNearFaronWoodsCave"),
+			canAccess("NorthFaronWoods"),
+			canAccess("OrdonSpring")
 		})
 	})
 end
 function canCompleteFaronTwilight()
-	return faronTwilightCleared()
+	return faronTwilightCleared
 end
 
 function eldinTwilightCleared()
 	return hasAny({
 		"eldintwilightclearedon",
 		hasAll({
+			hasAny({
+				"bonksdodamageoff",
+				hasAll({
+					"bonksdodamageon",
+					hasAny({
+						Not("ohko"),
+						canUseBottledFairies
+					})
+				}),
+			}),
 			canAccess("FaronField"),
 			canAccess("LowerKakarikoVillage"),
 			canAccess("KakarikoGraveyard"),
@@ -875,22 +893,12 @@ function eldinTwilightCleared()
 			canAccess("KakarikoBugHouse"),
 			canAccess("UpperKakarikoVillage"),
 			canAccess("KakarikoWatchtower"),
-			canAccess("DeathMountainVolcano"),
-			hasAny({
-				"bonksdodamageoff",
-				hasAll({
-					"bonksdodamageon",
-					hasAny({
-						Not("ohko"),
-						canUseBottledFairies()
-					})
-				}),
-			})
+			canAccess("DeathMountainVolcano")
 		})
 	})
 end
 function canCompleteEldinTwilight()
-	return eldinTwilightCleared()
+	return eldinTwilightCleared
 end
 
 function lanayruTwilightCleared()
@@ -898,52 +906,52 @@ function lanayruTwilightCleared()
 		"lanayrutwilightclearedon",
 		hasAll({
 			hasAny({
-				canAccess("NorthEldinField"),
-				"shadowcrystal"
+				"bonksdodamageoff",
+				hasAll({
+					"bonksdodamageon",
+					hasAny({
+						Not("ohko"),
+						canUseBottledFairies
+					})
+				}),
+			}),
+			hasAny({
+				"shadowcrystal",
+				canAccess("NorthEldinField")
 			}),
 			canAccess("ZorasDomain"),
 			canAccess("ZorasDomainThroneRoom"),
 			canAccess("UpperZorasRiver"),
 			canAccess("LakeHylia"),
 			canAccess("LakeHyliaLanayruSpring"),
-			canAccess("CastleTownSouth"),
-			hasAny({
-				"bonksdodamageoff",
-				hasAll({
-					"bonksdodamageon",
-					hasAny({
-						Not("ohko"),
-						canUseBottledFairies()
-					})
-				}),
-			})
+			canAccess("CastleTownSouth")
 		})
 	})
 end
 function canCompleteLanayruTwilight()
-	return lanayruTwilightCleared()
+	return lanayruTwilightCleared
 end
 
 function canWarpMeteor()
 	return hasAny({
-		lanayruTwilightCleared(),
+		lanayruTwilightCleared,
 		hasAll({
-			eldinTwilightCleared(),
-			canAccess("ZorasDomainThroneRoom"),
-			"shadowcrystal"
+			"shadowcrystal",
+			eldinTwilightCleared,
+			canAccess("ZorasDomainThroneRoom")
 		})
 	})
 end
 
 function allTwilightCleared()
 	return hasAll({
-		faronTwilightCleared(),
-		eldinTwilightCleared(),
-		lanayruTwilightCleared()
+		faronTwilightCleared,
+		eldinTwilightCleared,
+		lanayruTwilightCleared
 	})
 end
 function canCompleteAllTwilight()
-	return allTwilightCleared()
+	return allTwilightCleared
 end
 
 function hasCompletedAllDungeons()
@@ -958,7 +966,7 @@ function hasCompletedAllDungeons()
 		"ptcompleted"
 	})
 end
--- HELP
+
 function canUnlockOrdonaMap()
 	return hasAny({
 		hasAll({
@@ -1030,8 +1038,8 @@ end
 function canUseBacksliceAsSword()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		canDoNicheStuff(),
-		hasAmount("hiddenskill", 3)
+		hasAmount("hiddenskill", 3),
+		canDoNicheStuff
 	})
 end
 
@@ -1053,15 +1061,15 @@ function canBreakHCBarrier()
 		"hcopen",
 		hasAll({
 			"hcfusedshadows",
-			hasAmount("fusedshadow", Tracker:ProviderCountForCode("hcamount"))
+			hasAmount("fusedshadows", Tracker:ProviderCountForCode("barrieramount"))
 		}),
 		hasAll({
 			"hcmirrorshards",
-			hasAmount("mirrorshard", Tracker:ProviderCountForCode("hcamount"))
+			hasAmount("mirrorshards", Tracker:ProviderCountForCode("barrieramount"))
 		}),
 		hasAll({
 			"hcdungeons",
-			dungeons >= Tracker:ProviderCountForCode("hcamount")
+			dungeons >= Tracker:ProviderCountForCode("barrieramount")
 		}),
 		hasAll({
 			"hcvanilla",
@@ -1069,11 +1077,11 @@ function canBreakHCBarrier()
 		}),
 		hasAll({
 			"hcpoesouls",
-			hasAmount("poesoul", Tracker:ProviderCountForCode("hcamount"))
+			hasAmount("poesoul", Tracker:ProviderCountForCode("barrieramount"))
 		}),
 		hasAll({
 			"hchearts",
-			getPlayerHealth() >= Tracker:ProviderCountForCode("hcamount")
+			getPlayerHealth() >= Tracker:ProviderCountForCode("barrieramount")
 		})
 	})
 end
@@ -1092,23 +1100,23 @@ function canOpenHCBKGate()
 		"hcbknone",
 		hasAll({
 			"hcbkfusedshadows",
-			hasAmount("fusedshadow", Tracker:ProviderCountForCode("hcbkamount"))
+			hasAmount("fusedshadow", Tracker:ProviderCountForCode("bigkeygateamount"))
 		}),
 		hasAll({
 			"hcbkmirrorshards",
-			hasAmount("mirrorshard", Tracker:ProviderCountForCode("hcbkamount"))
+			hasAmount("mirrorshard", Tracker:ProviderCountForCode("bigkeygateamount"))
 		}),
 		hasAll({
 			"hcbkdungeons",
-			dungeons >= Tracker:ProviderCountForCode("hcbkamount")
+			dungeons >= Tracker:ProviderCountForCode("bigkeygateamount")
 		}),
 		hasAll({
 			"hcbkpoesouls",
-			hasAmount("poesoul", Tracker:ProviderCountForCode("hcbkamount"))
+			hasAmount("poesoul", Tracker:ProviderCountForCode("bigkeygateamount"))
 		}),
 		hasAll({
 			"hcbkhearts",
-			getPlayerHealth() >= Tracker:ProviderCountForCode("hcbkamount")
+			getPlayerHealth() >= Tracker:ProviderCountForCode("bigkeygateamount")
 		})
 	})
 end
@@ -1147,8 +1155,8 @@ end
 
 function hasBottles()
 	return hasAll({
-		hasAmount("bottle", 2),
-		"lantern"
+		"lantern",
+		hasAmount("bottle", 2)
 	})
 end
 
@@ -1163,8 +1171,8 @@ end
 function hasCutsceneItem()
 	return hasAny({
 		"skybook",
-		hasBottle(),
-		"horsecall"
+		"horsecall",
+		hasBottle
 	})
 end
 
@@ -1196,21 +1204,21 @@ end
 function canDoStorage()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		canDoMapGlitch(),
-		hasOneHandedItem()
+		canDoMapGlitch,
+		hasOneHandedItem
 	})
 end
 
 function hasOneHandedItem()
 	return hasAny({
 		"sword",
-		hasBottle(),
 		"boomerang",
 		"clawshot",
 		"lantern",
 		"bow",
 		"slingshot",
-		"dominionrod"
+		"dominionrod",
+		hasBottle
 	})
 end
 
@@ -1231,35 +1239,35 @@ end
 function canDoJSMoonBoots()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		canDoMoonBoots(),
-		hasAmount("hiddenskill", 6)
+		hasAmount("hiddenskill", 6),
+		canDoMoonBoots
 	})
 end
 
 function canDoBSMoonBoots()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		hasAmount("hiddenskill", 3),
-		"magicarmor"
+		"magicarmor",
+		hasAmount("hiddenskill", 3)
 	})
 end
 
 function canDoEBMoonBoots()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		canDoMoonBoots(),
 		"hiddenskill",
-		"ordonsword"
+		"ordonsword",
+		canDoMoonBoots
 	})
 end
 
 function canDoHSMoonBoots()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		canDoMoonBoots(),
-		hasAmount("hiddenskill", 4),
 		"sword",
-		hasShield()
+		hasAmount("hiddenskill", 4),
+		canDoMoonBoots,
+		hasShield
 	})
 end
 
@@ -1267,21 +1275,21 @@ function canDoFlyGlitch()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
 		"fishingrod",
-		hasHeavyMod()
+		hasHeavyMod
 	})
 end
 
 function canDoAirRefill()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		hasWaterBombs(),
 		hasAny({
 			"magicarmor",
 			hasAll({
 				"boots",
 				getItemWheelSlotCount() >= 3
 			})
-		})
+		}),
+		hasWaterBombs
 	})
 end
 
@@ -1296,9 +1304,9 @@ function canDoHiddenVillageGlitched()
 				hasAny({
 					"shadowcrystal",
 					"sword",
-					hasBombs(),
 					"boots",
-					"spinner"
+					"spinner",
+					hasBombs
 				})
 			})
 		})
@@ -1309,9 +1317,9 @@ function canDoFTWindlessBridgeRoom()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
 		hasAny({
-			hasBombs(),
-			canDoBSMoonBoots(),
-			canDoJSMoonBoots()
+			hasBombs,
+			canDoBSMoonBoots,
+			canDoJSMoonBoots
 		})
 	})
 end
@@ -1319,13 +1327,13 @@ end
 function canClearForestGlitched()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		canCompletePrologue(),
 		hasAny({
 			"faronwoodsopenon",
 			"ftcompleted",
-			canDoLJA(),
-			canDoMapGlitch()
-		})
+			canDoLJA,
+			canDoMapGlitch
+		}),
+		canCompletePrologue
 	})
 end
 
@@ -1334,7 +1342,7 @@ function canCompleteEldinTwilightGlitched()
 		AccessibilityLevel.SequenceBreak,
 		hasAny({
 			"eldintwilightclearedon",
-			canClearForestGlitched()
+			canClearForestGlitched
 		})
 	})
 end
@@ -1345,16 +1353,16 @@ function canSkipKeyToDekuToad()
 		hasAny({
 			hasAmount("ltsmallkey", 4),
 			hasAmount("hiddenskill", 3),
-			canDoBSMoonBoots(),
-			canDoJSMoonBoots(),
-			canDoLJA(),
 			hasAll({
-				hasBombs(),
 				hasAny({
-					hasHeavyMod(),
-					hasAmount("hiddenskill", 6)
-				})
-			})
+					hasAmount("hiddenskill", 6),
+					hasHeavyMod
+				}),
+				hasBombs
+			}),
+			canDoBSMoonBoots,
+			canDoJSMoonBoots,
+			canDoLJA
 		})
 	})
 end
@@ -1398,8 +1406,8 @@ function canStepClip()
 			"lantern",
 			"slingshot",
 			"fishingrod",
-			hasBombs(),
-			hasBottle()
+			hasBombs,
+			hasBottle
 		})
 	})
 end
@@ -1418,8 +1426,8 @@ function canDefeatAeralfos()
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			"clawshot",
-			canDoNicheStuff(),
-			"boots"
+			"boots",
+			canDoNicheStuff
 		})
 	})
 end
@@ -1431,16 +1439,16 @@ function canDefeatArmos()
 		"bow",
 		"shadowcrystal",
 		"clawshot",
-		hasBombs(),
 		"spinner",
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1453,15 +1461,15 @@ function canDefeatBabaSerpent()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1473,7 +1481,7 @@ function canDefeatHangingBabaSerpent()
 			"boomerang",
 			"bow"
 		}),
-		canDefeatBabaSerpent()
+		canDefeatBabaSerpent
 	})
 end
 
@@ -1485,15 +1493,15 @@ function canDefeatBabyGohma()
 		"spinner",
 		"slingshot",
 		"clawshot",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1501,8 +1509,8 @@ end
 
 function canDefeatBari()
 	return hasAny({
-		hasWaterBombs(),
-		"clawshot"
+		"clawshot",
+		hasWaterBombs
 	})
 end
 
@@ -1510,7 +1518,7 @@ function canDefeatBeamos()
 	return hasAny({
 		"ballchain",
 		"bow",
-		hasBombs()
+		hasBombs
 	})
 end
 
@@ -1521,15 +1529,15 @@ function canDefeatBigBaba()
 		"bow",
 		"shadowcrystal",
 		"spinner",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1543,15 +1551,15 @@ function canDefeatChu()
 		"spinner",
 		"shadowcrystal",
 		"clawshot",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1565,15 +1573,15 @@ function canDefeatBokoblin()
 		"spinner",
 		"slingshot",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1585,18 +1593,18 @@ function canDefeatBokoblinRed()
 		"ballchain",
 		"largequiver",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
-				canUseBacksliceAsSword(),
 				hasAll({
-					canDoDifficultCombat(),
 					hasAny({
 						"boots",
 						"spinner"
-					})
-				})
+					}),
+					canDoDifficultCombat
+				}),
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1640,8 +1648,8 @@ function canDefeatBombling()
 		"clawshot",
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
-			"boots"
+			"boots",
+			canDoNicheStuff
 		})
 	})
 end
@@ -1653,15 +1661,15 @@ function canDefeatBomskit()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
-				canUseBacksliceAsSword(),
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
-				})
+					"boots",
+					canDoNicheStuff
+				}),
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1678,10 +1686,10 @@ function canDefeatBubble()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1694,15 +1702,15 @@ function canDefeatBulblin()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1714,15 +1722,15 @@ function canDefeatChilfos()
 		"ballchain",
 		"shadowcrystal",
 		"spinner",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1739,22 +1747,22 @@ function canDefeatChuWorm()
 				"shadowcrystal"
 			}),
 			hasAny({
-				hasBombs(),
-				"clawshot"
+				"clawshot",
+				hasBombs
 			})
 		}),
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			}),
 			hasAny({
-				hasBombs(),
-				"clawshot"
+				"clawshot",
+				hasBombs
 			})
 		})
 	})
@@ -1765,11 +1773,11 @@ function canDefeatDarknut()
 		"sword",
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoDifficultCombat(),
 			hasAny({
-				hasBombs(),
-				"ballchain"
-			})
+				"ballchain",
+				hasBombs
+			}),
+			canDoDifficultCombat
 		})
 	})
 end
@@ -1780,21 +1788,21 @@ function canDefeatDekuBaba()
 		"ballchain",
 		"bow",
 		"spinner",
-		hasAll({
-			hasShield(),
-			hasAmount("hiddenskill", 2)
-		}),
 		"slingshot",
 		"clawshot",
-		hasBombs(),
+		hasAll({
+			hasAmount("hiddenskill", 2),
+			hasShield
+		}),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1802,7 +1810,7 @@ end
 
 function canDefeatDekuLike()
 	return hasAll({
-		hasBombs(),
+		hasBombs,
 	})
 end
 
@@ -1813,15 +1821,15 @@ function canDefeatDodongo()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1846,10 +1854,10 @@ function canDefeatFireBubble()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1867,10 +1875,10 @@ function canDefeatFireKeese()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1887,8 +1895,8 @@ function canDefeatFireToadpoli()
 		}),
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoDifficultCombat(),
-			"shadowcrystal"
+			"shadowcrystal",
+			canDoDifficultCombat
 		})
 	})
 end
@@ -1905,25 +1913,25 @@ function canDefeatGoron()
 		"ballchain",
 		"bow",
 		"spinner",
-		hasAll({
-			hasShield(),
-			hasAmount("hiddenskill", 2),
-		}),
 		"slingshot",
 		"clawshot",
-		hasBombs(),
+		hasAll({
+			hasAmount("hiddenskill", 2),
+			hasShield
+		}),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
 				hasAll({
-					canDoDifficultCombat(),
-					"lantern"
+					"lantern",
+					canDoDifficultCombat
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1946,12 +1954,12 @@ function canDefeatGuay()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
 				hasAll({
-					canDoDifficultCombat(),
-					"spinner"
+					"spinner",
+					canDoDifficultCombat
 				})
 			})
 		})
@@ -1965,15 +1973,15 @@ function canDefeatHelmasaur()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -1986,15 +1994,15 @@ function canDefeatHelmasaurus()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2011,10 +2019,10 @@ function canDefeatIceBubble()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2032,10 +2040,10 @@ function canDefeatIceKeese()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2058,10 +2066,10 @@ function canDefeatKargorok()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2079,10 +2087,10 @@ function canDefeatKeese()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2095,11 +2103,11 @@ function canDefeatLeever()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
-			"boots"
+			"boots",
+			canDoNicheStuff
 		})
 	})
 end
@@ -2110,15 +2118,15 @@ function canDefeatLizalfos()
 		"ballchain",
 		"bow",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2131,15 +2139,15 @@ function canDefeatMiniFreezard()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2152,11 +2160,11 @@ function canDefeatMoldorm()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
-			"boots"
+			"boots",
+			canDoNicheStuff
 		})
 	})
 end
@@ -2179,15 +2187,15 @@ function  canDefeatPuppet()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2201,15 +2209,15 @@ function canDefeatRat()
 		"spinner",
 		"slingshot",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2221,15 +2229,15 @@ function canDefeatRedeadKnight()
 		"ballchain",
 		"bow",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2240,7 +2248,7 @@ function canDefeatShadowBeast()
 		"sword",
 		hasAll({
 			"shadowcrystal",
-			canMidnaCharge()
+			canMidnaCharge
 		})
 	})
 end
@@ -2252,15 +2260,15 @@ function canDefeatShadowBulblin()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2272,21 +2280,21 @@ function canDefeatShadowDekuBaba()
 		"ballchain",
 		"bow",
 		"spinner",
-		hasAll({
-			hasShield(),
-			hasAmount("hiddenskill", 2)
-		}),
 		"slingshot",
 		"clawshot",
-		hasBombs(),
+		hasAll({
+			hasAmount("hiddenskill", 2),
+			hasShield
+		}),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2305,15 +2313,15 @@ function canDefeatShadowKargorok()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2331,10 +2339,10 @@ function canDefeatShadowKeese()
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2347,15 +2355,15 @@ function canDefeatShadowVermin()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2363,16 +2371,16 @@ end
 
 function canDefeatShellBlade()
 	return hasAny({
-		hasWaterBombs(),
 		hasAll({
 			"sword",
 			"boots"
 		}),
+		hasWaterBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			"sword",
-			canDoNicheStuff(),
-			"magicarmor"
+			"magicarmor",
+			canDoNicheStuff
 		})
 	})
 end
@@ -2386,8 +2394,8 @@ function canDefeatSkullFish()
 		"shadowcrystal",
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
-			"boots"
+			"boots",
+			canDoNicheStuff
 		})
 	})
 end
@@ -2399,15 +2407,15 @@ function canDefeatSkulltula()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2415,7 +2423,7 @@ end
 
 function canDefeatStalfos()
 	return hasAll({
-		canSmash()
+		canSmash
 	})
 end
 
@@ -2426,15 +2434,15 @@ function canDefeatStalhound()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2447,15 +2455,15 @@ function canDefeatStalchild()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2468,15 +2476,15 @@ function canDefeatTektite()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2485,26 +2493,26 @@ end
 function canDefeatTileWorm()
 	return hasAny({
 		hasAll({
+			"boomerang",
 			hasAny({
 				"sword",
 				"ballchain",
 				"bow",
 				"shadowcrystal",
 				"spinner",
-				hasBombs()
-			}),
-			"boomerang"
+				hasBombs
+			})
 		}),
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
+			"boomerang",
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
-			}),
-			"boomerang"
+				canUseBacksliceAsSword
+			})
 		})
 	})
 end
@@ -2525,13 +2533,13 @@ function canDefeatWaterToadpoli()
 		"ballchain",
 		"bow",
 		hasAll({
-			hasShield(),
-			hasAmount("hiddenskill", 2)
+			hasAmount("hiddenskill", 2),
+			hasShield
 		}),
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoDifficultCombat(),
-			"shadowcrystal"
+			"shadowcrystal",
+			canDoDifficultCombat
 		})
 	})
 end
@@ -2542,7 +2550,7 @@ function canDefeatTorchSlug()
 		"ballchain",
 		"bow",
 		"shadowcrystal",
-		hasBombs()
+		hasBombs
 	})
 end
 
@@ -2563,11 +2571,11 @@ function canDefeatWhiteWolfos()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
-			"boots"
+			"boots",
+			canDoNicheStuff
 		})
 	})
 end
@@ -2579,11 +2587,11 @@ function canDefeatYoungGohma()
 		"bow",
 		"spinner",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
-			"boots"
+			"boots",
+			canDoNicheStuff
 		})
 	})
 end
@@ -2594,7 +2602,7 @@ function canDefeatZantHead()
 		"sword",
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canUseBacksliceAsSword()
+			canUseBacksliceAsSword
 		})
 	})
 end
@@ -2605,15 +2613,15 @@ function canDefeatOok()
 		"ballchain",
 		"bow",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2622,23 +2630,23 @@ end
 function canDefeatDangoro()
 	return hasAny({
 		hasAll({
+			"boots",
 			hasAny({
 				"sword",
 				"shadowcrystal"
-			}),
-			"boots"
+			})
 		}),
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoDifficultCombat(),
+			"boots",
 			hasAny({
 				"ballchain",
 				hasAll({
 					"bow",
-					hasBombs()
+					hasBombs
 				})
 			}),
-			"boots"
+			canDoDifficultCombat
 		})
 	})
 end
@@ -2661,15 +2669,15 @@ function canDefeatDekuToad()
 		"ballchain",
 		"bow",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
-				canUseBacksliceAsSword()
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2696,16 +2704,16 @@ function canDefeatKingBulblinDesert()
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
-				canUseBacksliceAsSword(),
 				hasAll({
-					canDoDifficultCombat(),
 					hasAny({
 						"spinner",
 						"boots",
-						hasBombs(),
-						"mediumquiver"
-					})
-				})
+						"mediumquiver",
+						hasBombs
+					}),
+					canDoDifficultCombat
+				}),
+				canUseBacksliceAsSword
 			})
 		})
 	})
@@ -2719,13 +2727,13 @@ function canDefeatKingBulblinCastle()
 		"largequiver",
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoDifficultCombat(),
 			hasAny({
 				"spinner",
 				"boots",
-				hasBombs(),
-				canUseBacksliceAsSword()
-			})
+				hasBombs,
+				canUseBacksliceAsSword
+			}),
+			canDoDifficultCombat
 		})
 	})
 end
@@ -2733,12 +2741,12 @@ end
 function canDefeatDeathSword()
 	return hasAll({
 		"sword",
+		"shadowcrystal",
 		hasAny({
 			"boomerang",
 			"bow",
 			"clawshot"
-		}),
-		"shadowcrystal"
+		})
 	})
 end
 
@@ -2748,17 +2756,17 @@ function canDefeatDarkhammer()
 		"ballchain",
 		"bow",
 		"shadowcrystal",
-		hasBombs(),
+		hasBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff,
 				}),
 				hasAll({
-					canDoDifficultCombat(),
-					canUseBacksliceAsSword()
+					canDoDifficultCombat,
+					canUseBacksliceAsSword
 				})
 			})
 		})
@@ -2774,27 +2782,27 @@ end
 
 function canDefeatDiababa()
 	return hasAny({
-		canLaunchBombs(),
 		hasAll({
 			"boomerang",
 			hasAny({
 				"sword",
 				"ballchain",
 				"shadowcrystal",
-				hasBombs()
+				hasBombs
 			})
 		}),
+		canLaunchBombs,
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
 			"boomerang",
 			hasAny({
 				hasAll({
-					canDoNicheStuff(),
-					"boots"
+					"boots",
+					canDoNicheStuff
 				}),
 				hasAll({
-					canDoDifficultCombat(),
-					canUseBacksliceAsSword()
+					canDoDifficultCombat,
+					canUseBacksliceAsSword
 				})
 			})
 		})
@@ -2812,8 +2820,8 @@ function canDefeatFyrus()
 			AccessibilityLevel.SequenceBreak,
 			"bow",
 			"boots",
-			canDoDifficultCombat(),
-			canUseBacksliceAsSword()
+			canDoDifficultCombat,
+			canUseBacksliceAsSword
 		})
 	})
 end
@@ -2828,10 +2836,10 @@ function canDefeatMorpheel()
 		}),
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoNicheStuff(),
+			"sword",
 			"clawshot",
-			canDoAirRefill(),
-			"sword"
+			canDoNicheStuff,
+			canDoAirRefill
 		})
 	})
 end
@@ -2844,8 +2852,8 @@ function canDefeatStallord()
 		}),
 		hasAll({
 			AccessibilityLevel.SequenceBreak,
-			canDoDifficultCombat(),
-			"spinner"
+			"spinner",
+			canDoDifficultCombat
 		})
 	})
 end
@@ -2874,8 +2882,8 @@ function canDefeatArgorok()
 			AccessibilityLevel.SequenceBreak,
 			"doubleclawshot",
 			"ordonsword",
-			canDoNicheStuff(),
-			"magicarmor"
+			"magicarmor",
+			canDoNicheStuff
 		})
 	})
 end
@@ -2899,13 +2907,13 @@ function canDefeatZant()
 			hasAny({
 				"boots",
 				hasAll({
-					canDoNicheStuff(),
-					"magicarmor"
+					"magicarmor",
+					canDoNicheStuff
 				})
 			}),
 			hasAny({
 				"zoraarmor",
-				canDoAirRefill()
+				canDoAirRefill
 			})
 		})
 	})
@@ -2923,7 +2931,7 @@ end
 function Splitmapchange()
 	if Tracker:FindObjectForCode("splitmap").CurrentStage == 0 then
 		Tracker:AddLayouts("layouts/layouts_maps.json")
-	elseif Tracker:FindObjectForCode("splitmap").CurrentStage == 1 then
+	else --if Tracker:FindObjectForCode("splitmap").CurrentStage == 1 then
 		Tracker:AddLayouts("layouts/split_layouts_maps.json")
 	end
 end
@@ -2932,7 +2940,7 @@ function Broadcastchange()
 		Tracker:AddLayouts("layouts/broadcast_items.json")
 	elseif Tracker:FindObjectForCode("broadcast").CurrentStage == 1 then
 		Tracker:AddLayouts("layouts/broadcast_map.json")
-	elseif Tracker:FindObjectForCode("broadcast").CurrentStage == 2 then
+	else --if Tracker:FindObjectForCode("broadcast").CurrentStage == 2 then
 		Tracker:AddLayouts("layouts/broadcast_both.json")
 	end
 end
@@ -2941,7 +2949,7 @@ function Hidefrommainmap()
 		Tracker:AddLayouts("layouts/tracker.json")
 	elseif Tracker:FindObjectForCode("hidelayout").CurrentStage == 1 then
 		Tracker:AddLayouts("layouts/tracker_no_map.json")
-	elseif Tracker:FindObjectForCode("hidelayout").CurrentStage == 2 then
+	else --if Tracker:FindObjectForCode("hidelayout").CurrentStage == 2 then
 		Tracker:AddLayouts("layouts/tracker_no_items.json")
 	end
 end
@@ -2949,7 +2957,7 @@ function APLayoutchange()
 	if Tracker:FindObjectForCode("aplayout").CurrentStage == 0 then
 		Tracker:AddLayouts("layouts/keys_bosses.json")
 		Tracker:AddLayouts("layouts/item_grid.json")
-	elseif Tracker:FindObjectForCode("aplayout").CurrentStage == 1 then
+	else --if Tracker:FindObjectForCode("aplayout").CurrentStage == 1 then
 		Tracker:AddLayouts("layouts/archipelago_keys.json")
 		Tracker:AddLayouts("layouts/archipelago_item_grid.json")
 	end
@@ -2967,25 +2975,25 @@ function Bugsamountchange()
 end
 function TutorialChange()
 	if Tracker:FindObjectForCode("tutorial").CurrentStage == 0 then
-		Tracker:AddLayouts("layouts/layouts_maps.json")
-	elseif Tracker:FindObjectForCode("tutorial").CurrentStage == 1 then
+		Hidefrommainmap()
+	else --if Tracker:FindObjectForCode("tutorial").CurrentStage == 1 then
 		Tracker:AddLayouts("layouts/tutorial.json")
 	end
 end
 function ItemScaleChange()
 	if Tracker:FindObjectForCode("itemscale").CurrentStage == 0 then
-		Tracker:AddLayouts("layouts/archipelago_item_grid50.json")
-		Tracker:AddLayouts("layouts/archipelago_keys50.json")
+		Tracker:AddLayouts("layouts/item_grid50.json")
+		Tracker:AddLayouts("layouts/keys50.json")
 		Tracker:AddLayouts("layouts/bugs50.json")
 		Tracker:AddLayouts("layouts/portals50.json")
 	elseif Tracker:FindObjectForCode("itemscale").CurrentStage == 1 then
-		Tracker:AddLayouts("layouts/archipelago_item_grid75.json")
-		Tracker:AddLayouts("layouts/archipelago_keys75.json")
+		Tracker:AddLayouts("layouts/item_grid75.json")
+		Tracker:AddLayouts("layouts/keys75.json")
 		Tracker:AddLayouts("layouts/bugs75.json")
 		Tracker:AddLayouts("layouts/portals75.json")
-	elseif Tracker:FindObjectForCode("itemscale").CurrentStage == 2 then
-		Tracker:AddLayouts("layouts/archipelago_item_grid.json")
-		Tracker:AddLayouts("layouts/archipelago_keys.json")
+	else --if Tracker:FindObjectForCode("itemscale").CurrentStage == 2 then
+		Tracker:AddLayouts("layouts/item_grid.json")
+		Tracker:AddLayouts("layouts/keys.json")
 		Tracker:AddLayouts("layouts/bugs.json")
 		Tracker:AddLayouts("layouts/portals.json")
 	end

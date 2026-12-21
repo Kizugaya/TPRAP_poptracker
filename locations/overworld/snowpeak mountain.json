@@ -26,31 +26,9 @@
 											""
 										]
 									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
+								],
 								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 3983,
-										"y": 467,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
+									"npcitemson"
 								]
 							}
 						]
@@ -211,6 +189,9 @@
 											"srcompleted, ^$canDefeatShadowBeast"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, heartpieceson"
 								]
 							},
 							{

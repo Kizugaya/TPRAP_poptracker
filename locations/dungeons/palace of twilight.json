@@ -29,37 +29,6 @@
 								]
 							}
 						]
-					},
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "pt1f",
-								"x": 572,
-								"y": 1467,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "ptfull",
-								"x": 328,
-								"y": 848,
-								"shape": "triangle",
-								"orientation": "south"
-							}
-						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|PalaceofTwilightEntrance}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
-							}
-						]
 					}
 				]
 			},
@@ -111,6 +80,9 @@
 									"glowingmastersword, clawshot"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{
@@ -257,6 +229,9 @@
 									"^$canDefeatPhantomZant, clawshot, ^$canDefeatZantHead, ptsmallkey:7, ^$canDefeatShadowBeast"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{

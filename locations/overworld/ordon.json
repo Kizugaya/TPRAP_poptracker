@@ -6,39 +6,6 @@
 				"name": "Ordon",
 				"children": [
 					{
-						"name": "Outside Links House",
-						"access_rules": [
-							"^$canAccess|OutsideLinksHouse"
-						],
-						"children": [
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 4948,
-										"y": 8843,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
-							}
-						]
-					},
-					{
 						"name": "Ordon Links House",
 						"access_rules": [
 							"^$canAccess|OrdonLinksHouse"
@@ -332,6 +299,9 @@
 											"^$canCompleteGoats1"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							}
 						]
@@ -461,6 +431,9 @@
 											"^$canCompletePrologue, ^$canCompleteGoats1"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							}
 						]
@@ -514,6 +487,9 @@
 											"shadowcrystal, ^$canAccess|DeathMountainTrail, ^$canCompletePrologue, ^$canCompleteFaronTwilight, dmhowlingstone"
 										]
 									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
 								]
 							}
 						]
@@ -586,6 +562,9 @@
 											"^$canAccess|OrdonVillage, fishingrod, ^$canCompleteGoats1"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							},
 							{
@@ -603,6 +582,9 @@
 											""
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							}
 						]

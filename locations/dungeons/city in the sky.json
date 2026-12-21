@@ -375,37 +375,6 @@
 								]
 							}
 						]
-					},
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "cs1f",
-								"x": 1007,
-								"y": 609,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "csfull",
-								"x": 336,
-								"y": 738,
-								"shape": "triangle",
-								"orientation": "south"
-							}
-						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|CityinTheSkyEntrance}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
-							}
-						]
 					}
 				]
 			},
@@ -598,6 +567,9 @@
 									"^$canDefeatBabaSerpent, ^$canDefeatBigBaba, doubleclawshot"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{
@@ -686,6 +658,9 @@
 									"doubleclawshot"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{

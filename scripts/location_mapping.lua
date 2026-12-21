@@ -30,39 +30,37 @@ LOCATION_MAPPING = {
 	[BASE + 22] = {"@Arbiters Grounds/Arbiters Grounds West Wing/West Small Chest Behind Block/"},
 	[BASE + 23] = {"@Arbiters Grounds/Arbiters Grounds West Wing/West Stalfos Northeast Chest/"},
 	[BASE + 24] = {"@Arbiters Grounds/Arbiters Grounds West Wing/West Stalfos West Chest/"},
-	--[BASE + ] = {"@Arbiters Grounds/Arbiters Grounds Lobby/Hint Sign/"},
 	
 	--City in The Sky Locations
-	[BASE + 25] = {"@City in the Sky/City in The Sky East Wing/Aeralfos Chest/"},
-	[BASE + 26] = {"@City in the Sky/City in The Sky Boss Room/Argorok Boss/Argorok Heart Container"},
-	--[BASE + ] = {"@City in the Sky/City in The Sky Boss Room/Argorok Boss/Argorok"},
-	[BASE + 27] = {"@City in the Sky/City in The Sky West Wing/Baba Tower Alcove Chest/"},
-	[BASE + 28] = {"@City in the Sky/City in The Sky West Wing/Baba Tower Narrow Ledge Chest/"},
-	[BASE + 29] = {"@City in the Sky/City in The Sky West Wing/Baba Tower Top Small Chest/"},
-	[BASE + 30] = {"@City in the Sky/City in The Sky Central Tower Second Floor/Big Key Chest/"},
-	[BASE + 31] = {"@City in the Sky/City in The Sky Central Tower Second Floor/Central Outside Ledge Chest/"},
-	[BASE + 32] = {"@City in the Sky/City in The Sky Central Tower Second Floor/Central Outside Poe Island Chest/"},
-	[BASE + 33] = {"@City in the Sky/City in The Sky North Wing/Chest Behind North Fan/"},
-	[BASE + 34] = {"@City in the Sky/City in The Sky Central Tower Second Floor/Chest Below Big Key Chest/"},
-	[BASE + 35] = {"@City in the Sky/City in The Sky Boss Room/Argorok Boss/Dungeon Reward"},
-	[BASE + 36] = {"@City in the Sky/City in The Sky East Wing/East First Wing Chest After Fans/"},
-	[BASE + 37] = {"@City in the Sky/City in The Sky East Wing/East Tile Worm Small Chest/"},
-	[BASE + 38] = {"@City in the Sky/City in The Sky East Wing/East Wing After Dinalfos Alcove Chest/"},
-	[BASE + 39] = {"@City in the Sky/City in The Sky East Wing/East Wing After Dinalfos Ledge Chest/"},
-	[BASE + 40] = {"@City in the Sky/City in The Sky East Wing/East Wing Lower Level Chest/"},
-	[BASE + 41] = {"@City in the Sky/City in The Sky West Wing/Garden Island Poe/"},
-	[BASE + 42] = {"@City in the Sky/City in The Sky Central Tower Second Floor/Poe Above Central Fan/"},
-	[BASE + 43] = {"@City in the Sky/City in The Sky Entrance/Underwater East Chest/"},
-	[BASE + 44] = {"@City in the Sky/City in The Sky Entrance/Underwater West Chest/"},
-	[BASE + 45] = {"@City in the Sky/City in The Sky West Wing/West Garden Corner Chest/"},
-	[BASE + 46] = {"@City in the Sky/City in The Sky West Wing/West Garden Ledge Chest/"},
-	[BASE + 47] = {"@City in the Sky/City in The Sky West Wing/West Garden Lone Island Chest/"},
-	[BASE + 48] = {"@City in the Sky/City in The Sky West Wing/West Garden Lower Chest/"},
-	[BASE + 49] = {"@City in the Sky/City in The Sky West Wing/West Wing Baba Balcony Chest/"},
-	[BASE + 50] = {"@City in the Sky/City in The Sky West Wing/West Wing First Chest/"},
-	[BASE + 51] = {"@City in the Sky/City in The Sky West Wing/West Wing Narrow Ledge Chest/"},
-	[BASE + 52] = {"@City in the Sky/City in The Sky West Wing/West Wing Tile Worm Chest/"},
-	--[BASE + ] = {"@City in the Sky/City in The Sky Entrance/Hint Sign/"},
+	[BASE + 25] = {"@City in The Sky/City in The Sky East Wing/Aeralfos Chest/"},
+	[BASE + 26] = {"@City in The Sky/City in The Sky Boss Room/Argorok Boss/Argorok Heart Container"},
+	--[BASE + ] = {"@City in The Sky/City in The Sky Boss Room/Argorok Boss/Argorok"},
+	[BASE + 27] = {"@City in The Sky/City in The Sky West Wing/Baba Tower Alcove Chest/"},
+	[BASE + 28] = {"@City in The Sky/City in The Sky West Wing/Baba Tower Narrow Ledge Chest/"},
+	[BASE + 29] = {"@City in The Sky/City in The Sky West Wing/Baba Tower Top Small Chest/"},
+	[BASE + 30] = {"@City in The Sky/City in The Sky Central Tower Second Floor/Big Key Chest/"},
+	[BASE + 31] = {"@City in The Sky/City in The Sky Central Tower Second Floor/Central Outside Ledge Chest/"},
+	[BASE + 32] = {"@City in The Sky/City in The Sky Central Tower Second Floor/Central Outside Poe Island Chest/"},
+	[BASE + 33] = {"@City in The Sky/City in The Sky North Wing/Chest Behind North Fan/"},
+	[BASE + 34] = {"@City in The Sky/City in The Sky Central Tower Second Floor/Chest Below Big Key Chest/"},
+	[BASE + 35] = {"@City in The Sky/City in The Sky Boss Room/Argorok Boss/Dungeon Reward"},
+	[BASE + 36] = {"@City in The Sky/City in The Sky East Wing/East First Wing Chest After Fans/"},
+	[BASE + 37] = {"@City in The Sky/City in The Sky East Wing/East Tile Worm Small Chest/"},
+	[BASE + 38] = {"@City in The Sky/City in The Sky East Wing/East Wing After Dinalfos Alcove Chest/"},
+	[BASE + 39] = {"@City in The Sky/City in The Sky East Wing/East Wing After Dinalfos Ledge Chest/"},
+	[BASE + 40] = {"@City in The Sky/City in The Sky East Wing/East Wing Lower Level Chest/"},
+	[BASE + 41] = {"@City in The Sky/City in The Sky West Wing/Garden Island Poe/"},
+	[BASE + 42] = {"@City in The Sky/City in The Sky Central Tower Second Floor/Poe Above Central Fan/"},
+	[BASE + 43] = {"@City in The Sky/City in The Sky Entrance/Underwater East Chest/"},
+	[BASE + 44] = {"@City in The Sky/City in The Sky Entrance/Underwater West Chest/"},
+	[BASE + 45] = {"@City in The Sky/City in The Sky West Wing/West Garden Corner Chest/"},
+	[BASE + 46] = {"@City in The Sky/City in The Sky West Wing/West Garden Ledge Chest/"},
+	[BASE + 47] = {"@City in The Sky/City in The Sky West Wing/West Garden Lone Island Chest/"},
+	[BASE + 48] = {"@City in The Sky/City in The Sky West Wing/West Garden Lower Chest/"},
+	[BASE + 49] = {"@City in The Sky/City in The Sky West Wing/West Wing Baba Balcony Chest/"},
+	[BASE + 50] = {"@City in The Sky/City in The Sky West Wing/West Wing First Chest/"},
+	[BASE + 51] = {"@City in The Sky/City in The Sky West Wing/West Wing Narrow Ledge Chest/"},
+	[BASE + 52] = {"@City in The Sky/City in The Sky West Wing/West Wing Tile Worm Chest/"},
 	
 	--Forest Temple Locations
 	[BASE + 53] = {"@Forest Temple/Forest Temple West Wing/Big Baba Key/"},
@@ -84,7 +82,6 @@ LOCATION_MAPPING = {
 	[BASE + 68] = {"@Forest Temple/Forest Temple West Wing/West Tile Worm Chest Behind Stairs/"},
 	[BASE + 69] = {"@Forest Temple/Forest Temple West Wing/West Tile Worm Room Vines Chest/"},
 	[BASE + 70] = {"@Forest Temple/Forest Temple North Wing/Windless Bridge Chest/"},
-	--[BASE + ] = {"@Forest Temple/Forest Temple Lobby/Hint Sign/"},
 	
 	--Goron Mines Locations
 	[BASE + 71] = {"@Goron Mines/Goron Mines Crystal Switch Room/After Crystal Switch Room Magnet Wall Chest/"},
@@ -110,7 +107,6 @@ LOCATION_MAPPING = {
 	[BASE + 90] = {"@Goron Mines/Goron Mines North Wing/Outside Beamos Chest/"},
 	[BASE + 91] = {"@Goron Mines/Goron Mines North Wing/Outside Clawshot Chest/"},
 	[BASE + 92] = {"@Goron Mines/Goron Mines North Wing/Outside Underwater Chest/"},
-	--[BASE + ] = {"@Goron Mines/Goron Mines Upper East Wing/Hint Sign/"},
 	
 	--Hyrule Castle Locations
 	[BASE + 93] = {"@Hyrule Castle/Hyrule Castle Third Floor Balcony/Big Key Chest/"},
@@ -142,7 +138,6 @@ LOCATION_MAPPING = {
 	[BASE + 118] = {"@Hyrule Castle/Hyrule Castle Treasure Room/Treasure Room/Third Small Chest"},
 	[BASE + 119] = {"@Hyrule Castle/Hyrule Castle Outside West Wing/West Courtyard Central Small Chest/"},
 	[BASE + 120] = {"@Hyrule Castle/Hyrule Castle Outside West Wing/West Courtyard North Small Chest/"},
-	--[BASE + ] = {"@Hyrule Castle/Hyrule Castle Entrance/Hint Sign/"},
 	
 	--Lakebed Temple Locations
 	[BASE + 121] = {"@Lakebed Temple/Lakebed Temple East Wing First Floor/Before Deku Toad Alcove Chest/"},
@@ -174,7 +169,6 @@ LOCATION_MAPPING = {
 	[BASE + 146] = {"@Lakebed Temple/Lakebed Temple West Wing/West Second Floor Southwest Underwater Chest/"},
 	[BASE + 147] = {"@Lakebed Temple/Lakebed Temple West Wing/West Water Supply Chest/"},
 	[BASE + 148] = {"@Lakebed Temple/Lakebed Temple West Wing/West Water Supply Small Chest/"},
-	--[BASE + ] = {"@Lakebed Temple/Lakebed Temple Central Room/Hint Sign/"},
 	
 	--Palace of Twilight Locations
 	[BASE + 149] = {"@Palace of Twilight/Palace of Twilight Outside Room/Big Key Chest/"},
@@ -197,7 +191,6 @@ LOCATION_MAPPING = {
 	[BASE + 166] = {"@Palace of Twilight/Palace of Twilight West Wing/West Wing Second Room Southeast Chest/"},
 	[BASE + 167] = {"@Palace of Twilight/Palace of Twilight Boss Room/Zant Boss/Zant Heart Container"},
 	--[BASE + ] = {"@Palace of Twilight/Palace of Twilight Boss Room/Zant Boss/Zant"},
-	--[BASE + ] = {"@Palace of Twilight/Palace of Twilight Entrance/Hint Sign/"},
 	
 	--Snowpeak Ruins Locations
 	[BASE + 168] = {"@Snowpeak Ruins/Snowpeak Ruins Darkhammer Room/Ball and Chain/"},
@@ -225,7 +218,6 @@ LOCATION_MAPPING = {
 	[BASE + 189] = {"@Snowpeak Ruins/Snowpeak Ruins Wooden Beam Room/Wooden Beam Central Chest/"},
 	[BASE + 190] = {"@Snowpeak Ruins/Snowpeak Ruins Wooden Beam Room/Wooden Beam Chandelier Chest/"},
 	[BASE + 191] = {"@Snowpeak Ruins/Snowpeak Ruins Wooden Beam Room/Wooden Beam Northwest Chest/"},
-	--[BASE + ] = {"@Snowpeak Ruins/Snowpeak Ruins Yeto and Yeta/Hint Sign/"},
 	
 	--Temple of Time Locations
 	[BASE + 192] = {"@Temple of Time/Temple of Time Boss Room/Armogohma Boss/Armogohma Heart Container"},
@@ -241,7 +233,7 @@ LOCATION_MAPPING = {
 	[BASE + 201] = {"@Temple of Time/Temple of Time Connecting Corridors/First Staircase Gohma Gate Chest/"},
 	[BASE + 202] = {"@Temple of Time/Temple of Time Connecting Corridors/First Staircase Window Chest/"},
 	[BASE + 203] = {"@Temple of Time/Temple of Time Floor Switch Puzzle Room/Floor Switch Puzzle Room Upper Chest/"},
-	[BASE + 204] = {"@Temple of Time/Temple of Time Upper Spike Trap Corridor/Gilloutine Chest/"},
+	[BASE + 204] = {"@Temple of Time/Temple of Time Upper Spike Trap Corridor/Guillotine Chest/"},
 	[BASE + 205] = {"@Temple of Time/Temple of Time Entrance/Lobby Lantern Chest/"},
 	[BASE + 206] = {"@Temple of Time/Temple of Time Moving Wall Hallways/Moving Wall Beamos Room Chest/"},
 	[BASE + 207] = {"@Temple of Time/Temple of Time Moving Wall Hallways/Moving Wall Dinalfos Room Chest/"},
@@ -249,8 +241,6 @@ LOCATION_MAPPING = {
 	[BASE + 209] = {"@Temple of Time/Temple of Time Central Mechanical Platform/Poe Behind Gate/"},
 	[BASE + 210] = {"@Temple of Time/Temple of Time Scales of Time/Scales Gohma Chest/"},
 	[BASE + 211] = {"@Temple of Time/Temple of Time Scales of Time/Scales Upper Chest/"},
-	--[BASE + ] = {"@Temple of Time/Temple of Time Entrance/Hint Sign/"},
-	--[BASE + ] = {"@Temple of Time/Temple of Time Moving Wall Hallways/Hint Sign/"},
 
 
 
@@ -262,7 +252,6 @@ LOCATION_MAPPING = {
 	[BASE + 218] = {"@Eldin Province/Death Mountain/Death Mountain Trail/Death Mountain Alcove Chest/"},
 	[BASE + 219] = {"@Eldin Province/Death Mountain/Death Mountain Trail/Death Mountain Trail Poe/"},
 	--[BASE + ] = {@Eldin Province/Death Mountain/Death Mountain Trail/Ordon Spring Stone/},
-	--[BASE + ] = {@Eldin Province/Death Mountain/Death Mountain Trail/Hint Sign/},
 	--[BASE + ] = {@Eldin Province/Death Mountain/Death Mountain Volcano/Death Mountain Portal/},
 	[BASE + 476] = {"@Eldin Province/Death Mountain/Death Mountain Volcano/Death Mountain Volcano Ledge/Rupee 1"},
 	[BASE + 477] = {"@Eldin Province/Death Mountain/Death Mountain Volcano/Death Mountain Volcano Ledge/Rupee 2"},
@@ -274,7 +263,6 @@ LOCATION_MAPPING = {
 	[BASE + 481] = {"@Eldin Province/Hidden Village/Hidden Village/Ilia Charm/"},
 	[BASE + 239] = {"@Eldin Province/Hidden Village/Hidden Village/Hidden Village Poe/"},
 	--[BASE + ] = {"@Eldin Province/Hidden Village/Hidden Village/North Castle Town Stone/"},
-	--[BASE + ] = {"@Eldin Province/Hidden Village/Hidden Village/Hint Sign/"},
 	[BASE + 264] = {"@Eldin Province/Submaps/Hidden Village Impaz House/Skybook From Impaz/"},
 
 	--Eldin  Field
@@ -288,7 +276,6 @@ LOCATION_MAPPING = {
 	--[BASE + ] = {"@Eldin Province/Eldin Field/Kakariko Gorge/Kakariko Gorge Portal/"},
 	[BASE + 483] = {"@Eldin Province/Eldin Field/Kakariko Gorge/Kakariko Gorge Owl Statue Boulder Rupee/"},
 	[BASE + 484] = {"@Eldin Province/Eldin Field/Kakariko Gorge/Kakariko Gorge Spire Boulder Rupee/"},
-	--[BASE + ] = {"@Eldin Province/Eldin Field/Kakariko Gorge/Hint Sign/"},
 	[BASE + 229] = {"@Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave First Chest/"},
 	[BASE + 232] = {"@Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave Second Chest/"},
 	[BASE + 230] = {"@Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave Lantern Chest/"},
@@ -302,11 +289,9 @@ LOCATION_MAPPING = {
 	[BASE + 213] = {"@Eldin Province/Eldin Field/Eldin Field/Bridge of Eldin Female Phasmid/"},
 	--[BASE + ] = {"@Eldin Province/Eldin Field/Eldin Field/Bridge of Eldin Portal/"},
 	[BASE + 475] = {"@Eldin Province/Eldin Field/Eldin Field/Bridge of Eldin Boulder Rupee/"},
-	--[BASE + ] = {"@Eldin Province/Eldin Field/Eldin Field/Hint Sign/"},
 	[BASE + 238] = {"@Eldin Province/Eldin Field/Eldin Field Near Castle Town/Goron Springwater Rush/"},
-	--[BASE + ] = {"@Eldin Province/Eldin Field/North Eldin Field/Hint Sign/"},
 	[BASE + 236] = {"@Eldin Province/Submaps/Eldin Field Lava Cave Upper/Eldin Stockcave Upper Chest/"},
-	[BASE + 234] = {"@Eldin Province/Submaps/Eldin Field Lava Cave Lower/Eldin Stockcave Lantern Chest Chest/"},
+	[BASE + 234] = {"@Eldin Province/Submaps/Eldin Field Lava Cave Lower/Eldin Stockcave Lantern Chest/"},
 	[BASE + 235] = {"@Eldin Province/Submaps/Eldin Field Lava Cave Lower/Eldin Stockcave Lowest Chest/"},
 	[BASE + 222] = {"@Eldin Province/Submaps/Eldin Field Bomskit Grotto/Eldin Field Bomskit Grotto Left Chest/"},
 	[BASE + 221] = {"@Eldin Province/Submaps/Eldin Field Bomskit Grotto/Eldin Field Bomskit Grotto Lantern Chest/"},
@@ -325,7 +310,6 @@ LOCATION_MAPPING = {
 	[BASE + 490] = {"@Eldin Province/Kakariko Village/Lower Kakariko Village/Kakariko Village Spring Shortcut Box/Rupee 2"},
 	[BASE + 486] = {"@Eldin Province/Kakariko Village/Lower Kakariko Village/Kakariko Village Ant House Ledge Box Rupee/"},
 	[BASE + 488] = {"@Eldin Province/Kakariko Village/Lower Kakariko Village/Kakariko Village Hot Spring Ledge Box Rupee/"},
-	--[BASE + ] = {"@Eldin Province/Kakariko Village/Lower Kakariko Village/Hint Sign/"},
 	[BASE + 254] = {"@Eldin Province/Kakariko Village/Upper Kakariko Village/Kakariko Village Bomb Shop Poe/"},
 	[BASE + 260] = {"@Eldin Province/Kakariko Village/Upper Kakariko Village/Kakariko Village Watchtower Poe/"},
 	[BASE + 261] = {"@Eldin Province/Kakariko Village/Upper Kakariko Village/Kakariko Watchtower Alcove Chest/"},
@@ -349,7 +333,6 @@ LOCATION_MAPPING = {
 	[BASE + 251] = {"@Eldin Province/Kakariko Village/Kakariko Graveyard/Kakariko Graveyard Open Poe/"},
 	[BASE + 247] = {"@Eldin Province/Kakariko Village/Kakariko Graveyard/Kakariko Graveyard Golden Wolf/(Snowpeak Mountain Stone)"},
 	[BASE + 485] = {"@Eldin Province/Kakariko Village/Kakariko Graveyard/Kakariko Graveyard Underwater Boulder Rupee/"},
-	--[BASE + ] = {"@Eldin Province/Kakariko Village/Kakariko Graveyard/Hint Sign/"},
 
 
 	--Faron Province
@@ -362,7 +345,6 @@ LOCATION_MAPPING = {
 	[BASE + 496] = {"@Faron Province/Faron Woods/South Faron Woods/Faron Woods Coro Boulder/Rupee 2"},
 	[BASE + 497] = {"@Faron Province/Faron Woods/South Faron Woods/Faron Woods Coro Boulder/Rupee 3"},
 	[BASE + 498] = {"@Faron Province/Faron Woods/South Faron Woods/Faron Woods Coro Boulder/Rupee 4"},
-	--[BASE + ] = {"@Faron Province/Faron Woods/South Faron Woods/Hint Sign/"},
 	[BASE + 283] = {"@Faron Province/Faron Woods/South Faron Woods Owl Statue Area/Faron Woods Owl Statue Sky Character/"},
 	[BASE + 297] = {"@Faron Province/Submaps/Faron Woods Cave/South Faron Cave Chest/"},
 	[BASE + 280] = {"@Faron Province/Faron Woods/Mist Area Inside Mist/Faron Mist Stump Chest/"},
@@ -383,7 +365,6 @@ LOCATION_MAPPING = {
 	[BASE + 272] = {"@Faron Province/Faron Field/Faron Field/Faron Field Male Beetle/"},
 	[BASE + 271] = {"@Faron Province/Faron Field/Faron Field/Faron Field Female Beetle/"},
 	[BASE + 273] = {"@Faron Province/Faron Field/Faron Field/Faron Field Poe/"},
-	--[BASE + ] = {"@Faron Province/Faron Field/Faron Field/Hint Sign/"},
 	[BASE + 268] = {"@Faron Province/Submaps/Faron Field Corner Grotto/Faron Field Corner Grotto Left Chest/"},
 	[BASE + 270] = {"@Faron Province/Submaps/Faron Field Corner Grotto/Faron Field Corner Grotto Right Chest/"},
 	[BASE + 269] = {"@Faron Province/Submaps/Faron Field Corner Grotto/Faron Field Corner Grotto Rear Chest/"},
@@ -394,7 +375,6 @@ LOCATION_MAPPING = {
 	[BASE + 295] = {"@Faron Province/Sacred Grove/Lost Woods Lower Battle Arena/Sacred Grove Spinner Chest/"},
 	[BASE + 284] = {"@Faron Province/Sacred Grove/Lost Woods Lower Battle Arena/Lost Woods Boulder Poe/"},
 	[BASE + 288] = {"@Faron Province/Submaps/Lost Woods Baba Serpent Grotto/Sacred Grove Baba Serpent Grotto Chest/"},
-	--[BASE + ] = {"@Faron Province/Sacred Grove/Sacred Grove Upper/Hint Sign/"},
 	[BASE + 290] = {"@Faron Province/Sacred Grove/Sacred Grove Lower/Sacred Grove Male Snail/"},
 	[BASE + 291] = {"@Faron Province/Sacred Grove/Sacred Grove Lower/Sacred Grove Master Sword Poe/"},
 	[BASE + 293] = {"@Faron Province/Sacred Grove/Sacred Grove Lower/Sacred Grove Pedestal/Master Sword"},
@@ -407,7 +387,6 @@ LOCATION_MAPPING = {
 
 	--Gerudo Desert
 	--Cave of Ordeals
-	--[BASE + ] = {"@Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 0111/Hint Sign/"},
 	[BASE + 303] = {"@Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 1221/Cave of Ordeals Floor 17 Poe/"},
 	[BASE + 304] = {"@Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 3241/Cave of Ordeals Floor 33 Poe/"},
 	[BASE + 305] = {"@Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 4250/Cave of Ordeals Floor 44 Poe/"},
@@ -424,7 +403,6 @@ LOCATION_MAPPING = {
 	[BASE + 315] = {"@Gerudo Province/Gerudo Desert/Gerudo Desert/Gerudo Desert Male Dayfly/"},
 	[BASE + 312] = {"@Gerudo Province/Gerudo Desert/Gerudo Desert/Gerudo Desert Female Dayfly/"},
 	[BASE + 311] = {"@Gerudo Province/Gerudo Desert/Gerudo Desert/Gerudo Desert East Poe/"},
-	--[BASE + ] = {"@Gerudo Province/Gerudo Desert/Gerudo Desert/Hint Sign/"},
 	[BASE + 323] = {"@Gerudo Province/Gerudo Desert/Gerudo Desert Cave of Ordeals Plateau/Gerudo Desert Poe Above Cave of Ordeals/"},
 	--[BASE + ] = {"@Gerudo Province/Gerudo Desert/Gerudo Desert Cave of Ordeals Plateau/Gerudo Desert Portal/"},
 	[BASE + 318] = {"@Gerudo Province/Gerudo Desert/Gerudo Desert Basin/Gerudo Desert Northeast Chest Behind Gates/"},
@@ -445,7 +423,6 @@ LOCATION_MAPPING = {
 	[BASE + 300] = {"@Gerudo Province/Gerudo Desert/Bulblin Camp/Bulblin Camp Roasted Boar/"},
 	[BASE + 299] = {"@Gerudo Province/Gerudo Desert/Bulblin Camp/Bulblin Camp Poe/"},
 	[BASE + 302] = {"@Gerudo Province/Gerudo Desert/Bulblin Camp/Bulblin Guard Key/"},
-	--[BASE + ] = {"@Gerudo Province/Gerudo Desert/Bulblin Camp/Hint Sign/"},
 	[BASE + 330] = {"@Gerudo Province/Gerudo Desert/Outside Arbiters Grounds/Outside Arbiters Grounds Lantern Chest/"},
 	[BASE + 331] = {"@Gerudo Province/Gerudo Desert/Outside Arbiters Grounds/Outside Arbiters Grounds Poe/"},
 	--[BASE + ] = {"@Gerudo Province/Gerudo Desert/Mirror Chamber Upper/Mirror Chamber Portal/"},
@@ -456,7 +433,6 @@ LOCATION_MAPPING = {
 	[BASE + 359] = {"@Lanayru Province/Castle Town/Castle Town West/Charlo Donation Blessing/"},
 	[BASE + 439] = {"@Lanayru Province/Submaps/Castle Town STAR Game/STAR/Prize 1"},
 	[BASE + 440] = {"@Lanayru Province/Submaps/Castle Town STAR Game/STAR/Prize 2"},
-	--[BASE + ] = {"@Lanayru Province/Castle Town/Castle Town Center/Hint Sign/"},
 	[BASE + 500] = {"@Lanayru Province/Submaps/Castle Town Goron House/Castle Town Goron Shop Hylian Shield/"},
 	[BASE + 502] = {"@Lanayru Province/Submaps/Castle Town Goron House/Castle Town Goron Shop Red Potion/"},
 	[BASE + 501] = {"@Lanayru Province/Submaps/Castle Town Goron House/Castle Town Goron Shop Lantern Oil/"},
@@ -492,7 +468,7 @@ LOCATION_MAPPING = {
 	[BASE + 376] = {"@Lanayru Province/Submaps/Castle Town Jovanis House/Jovani/20 Poe Soul Reward"},
 	[BASE + 377] = {"@Lanayru Province/Submaps/Castle Town Jovanis House/Jovani/60 Poe Soul Reward"},
 	[BASE + 378] = {"@Lanayru Province/Submaps/Castle Town Jovanis House/Jovani House Poe/"},
-	[BASE + 517] = {"@Lanayru Province/Castle Town/Submaps/Castle Town Telmas Bar/Telma Invoice/"},
+	[BASE + 517] = {"@Lanayru Province/Submaps/Castle Town Telmas Bar/Telma Invoice/"},
 
 	--Lanayru Field
 	[BASE + 411] = {"@Lanayru Province/Lanayru Field/Lanayru Field/Lanayru Field Behind Gate Underwater Chest/"},
@@ -503,7 +479,6 @@ LOCATION_MAPPING = {
 	[BASE + 510] = {"@Lanayru Province/Lanayru Field/Lanayru Field/Lanayru Field North Underwater Boulder Rupee/"},
 	[BASE + 512] = {"@Lanayru Province/Lanayru Field/Lanayru Field/Lanayru Field South Underwater Boulder Rupee/"},
 	[BASE + 513] = {"@Lanayru Province/Lanayru Field/Lanayru Field/Lanayru Field Tree Boulder Rupee/"},
-	--[BASE + ] = {"@Lanayru Province/Lanayru Field/Lanayru Field/Hint Sign/"},
 	[BASE + 418] = {"@Lanayru Province/Lanayru Field/Hyrule Field Near Spinner Rails/Lanayru Field Spinner Track Chest/"},
 	[BASE + 419] = {"@Lanayru Province/Submaps/Lanayru Ice Puzzle Cave/Lanayru Ice Block Puzzle Cave Chest/"},
 	[BASE + 417] = {"@Lanayru Province/Submaps/Lanayru Field Skulltula Grotto/Lanayru Field Skulltula Grotto Chest/"},
@@ -518,7 +493,6 @@ LOCATION_MAPPING = {
 	--[BASE + ] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/Castle Town Portal/"},
 	[BASE + 522] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/West Hyrule Field Northern Boulder Rupee/"},
 	[BASE + 523] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/West Hyrule Field Southern Boulder Rupee/"},
-	--[BASE + ] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/Hint Sign/"},
 	[BASE + 445] = {"@Lanayru Province/Submaps/Outside Castle Town West Helmasaur Grotto/West Hyrule Field Helmasaur Grotto Chest/"},
 	[BASE + 361] = {"@Lanayru Province/Lanayru Field/Outside Castle Town East/East Castle Town Bridge Poe/"},
 	[BASE + 437] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Tightrope Chest/"},
@@ -530,7 +504,6 @@ LOCATION_MAPPING = {
 	[BASE + 433] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Golden Wolf/(North Faron Woods Stone)"},
 	[BASE + 435] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Poe/"},
 	[BASE + 516] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Boulder Rupee/"},
-	--[BASE + ] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Hint Sign/"},
 	[BASE + 436] = {"@Lanayru Province/Submaps/Outside Castle Town South Tektite Grotto/Outside South Castle Town Tektite Grotto Chest/"},
 	[BASE + 387] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Vines Chest/"},
 	[BASE + 385] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Owl Statue/Chest"},
@@ -540,7 +513,6 @@ LOCATION_MAPPING = {
 	[BASE + 503] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Faron Boulder Rupee/"},
 	[BASE + 504] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Owl Statue Boulder Rupee/"},
 	[BASE + 511] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lanayru Field South Spinner Track Boulder Rupee/"},
-	--[BASE + ] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Hint Sign/"},
 	[BASE + 381] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge Grotto Ledge/Lake Hylia Bridge Cliff Chest/"},
 	[BASE + 382] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge Grotto Ledge/Lake Hylia Bridge Cliff Poe/"},
 
@@ -567,7 +539,6 @@ LOCATION_MAPPING = {
 	[BASE + 364] = {"@Lanayru Province/Lake Hylia/Lake Hylia Flight By Fowl/Flight By Fowl/Fifth Platform Chest"},
 	[BASE + 366] = {"@Lanayru Province/Lake Hylia/Lake Hylia Flight By Fowl/Flight By Fowl Ledge Poe/"},
 	[BASE + 373] = {"@Lanayru Province/Lake Hylia/Lake Hylia Flight By Fowl/Isle of Riches Poe/"},
-	--[BASE + ] = {"@Lanayru Province/Lake Hylia/Lake Hylia Flight By Fowl/Lake Hylia/Hint Sign/"},
 	[BASE + 424] = {"@Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Underwater Left Chest/"},
 	[BASE + 425] = {"@Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Underwater Right Chest/"},
 	[BASE + 421] = {"@Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Back Room Left Chest/"},
@@ -577,7 +548,6 @@ LOCATION_MAPPING = {
 	[BASE + 426] = {"@Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring West Double Clawshot Chest/"},
 	[BASE + 515] = {"@Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Upper Underwater Boulder Rupee/"},
 	[BASE + 514] = {"@Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Lower Underwater Boulder Rupee/"},
-	--[BASE + ] = {"@Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Hint Sign/"},
 	[BASE + 398] = {"@Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave First Chest/"},
 	[BASE + 403] = {"@Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Second Chest/"},
 	[BASE + 408] = {"@Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Third Chest/"},
@@ -596,7 +566,6 @@ LOCATION_MAPPING = {
 	[BASE + 399] = {"@Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave First Poe/"},
 	[BASE + 404] = {"@Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Second Poe/"},
 	[BASE + 397] = {"@Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Final Poe/"},
-	--[BASE + ] = {"@Lanayru Province/Submaps/Lake Hylia Long Cave/Hint Sign/"},
 	[BASE + 389] = {"@Lanayru Province/Submaps/Lake Hylia Shell Blade Grotto/Lake Hylia Shell Blade Grotto Chest/"},
 	[BASE + 392] = {"@Lanayru Province/Submaps/Lake Hylia Water Toadpoli Grotto/Lake Hylia Water Toadpoli Grotto Chest/"},
 
@@ -612,7 +581,6 @@ LOCATION_MAPPING = {
 	[BASE + 374] = {"@Lanayru Province/Zoras Domain/Upper Zoras River Izas House/Iza/Helping Hand"},
 	[BASE + 375] = {"@Lanayru Province/Zoras Domain/Upper Zoras River Izas House/Iza/Raging Rapids Minigame"},
 	[BASE + 362] = {"@Lanayru Province/Zoras Domain/Fishing Hole/Fishing Hole Bottle/"},
-	--[BASE + ] = {"@Lanayru Province/Zoras Domain/Fishing Hole/Hint Sign/"},
 	[BASE + 363] = {"@Lanayru Province/Zoras Domain/Fishing Hole Piece of Heart/Fishing Hole Heart Piece/"},
 	[BASE + 448] = {"@Lanayru Province/Zoras Domain/Zoras Domain/Zoras Domain Chest By Mother and Child Isles/"},
 	[BASE + 447] = {"@Lanayru Province/Zoras Domain/Zoras Domain/Zoras Domain Chest Behind Waterfall/"},
@@ -628,7 +596,6 @@ LOCATION_MAPPING = {
 	[BASE + 539] = {"@Lanayru Province/Zoras Domain/Zoras Domain/Zoras Domain Waterfall Ledge Rupee/"},
 	--[BASE + ] = {"@Lanayru Province/Zoras Domain/Zoras Domain/Reekfish Scent/"},
 	[BASE + 529] = {"@Lanayru Province/Zoras Domain/Zoras Domain West Ledge/Zoras Domain Shortcut Lower Boulder Rupee/"},
-	--[BASE + ] = {"@Lanayru Province/Zoras Domain/Zoras Domain West Ledge/Hint Sign/"},
 	[BASE + 450] = {"@Lanayru Province/Zoras Domain/Zoras Domain Throne Room/Zoras Domain Light All Torches Chest/"},
 	[BASE + 449] = {"@Lanayru Province/Zoras Domain/Zoras Domain Throne Room/Zoras Domain Extinguish All Torches Chest/"},
 	[BASE + 453] = {"@Lanayru Province/Zoras Domain/Zoras Domain Throne Room/Zoras Domain Underwater Goron/"},
@@ -644,7 +611,6 @@ LOCATION_MAPPING = {
 
 	--Ordona Province
 	--Ordon
-	--[BASE + ] = {"@Ordona Province/Ordon/Outside Links House/Hint Sign/"},
 	[BASE + 464] = {"@Ordona Province/Submaps/Ordon Links House/Wooden Sword Chest/"},
 	[BASE + 456] = {"@Ordona Province/Submaps/Ordon Links House/Links Basement Chest/"},
 	[BASE + 540] = {"@Ordona Province/Ordon/Ordon Village/Ordon Bo Cliff Rupee/"},
@@ -669,15 +635,14 @@ LOCATION_MAPPING = {
 	[BASE + 459] = {"@Ordona Province/Submaps/Ordon Shield House Upper/Ordon Shield/"},
 	[BASE + 461] = {"@Ordona Province/Submaps/Ordon Sword House/Ordon Sword/"},
 	[BASE + 465] = {"@Ordona Province/Submaps/Ordon Bos House/Wrestling with Bo/"},
-	[BASE + 455] = {"@Ordona Province/Ordon Ranch/Herding Goats Reward/"},
+	[BASE + 455] = {"@Ordona Province/Ordon/Ordon Ranch/Herding Goats Reward/"},
 	[BASE + 458] = {"@Ordona Province/Submaps/Ordon Ranch Grotto/Ordon Ranch Grotto Lantern Chest/"},
-	[BASE + 460] = {"@Ordona Province/Ordon Spring/Ordon Spring Golden Wolf/(Death Mountain Stone)"},
+	[BASE + 460] = {"@Ordona Province/Ordon/Ordon Spring/Ordon Spring Golden Wolf/(Death Mountain Stone)"},
 
 
 	--Snowpeak Province
 	--Snowpeak
 	[BASE + 466] = {"@Snowpeak Province/Snowpeak/Snowpeak Climb Lower/Ashei Sketch/"},
-	--[BASE + ] = {"@Snowpeak Province/Snowpeak/Snowpeak Climb Lower/Hint Sign/"},
 	[BASE + 468] = {"@Snowpeak Province/Snowpeak/Snowpeak Climb Upper/Snowpeak Above Freezard Grotto Poe/"},
 	[BASE + 469] = {"@Snowpeak Province/Snowpeak/Snowpeak Climb Upper/Snowpeak Blizzard Poe/"},
 	[BASE + 474] = {"@Snowpeak Province/Snowpeak/Snowpeak Climb Upper/Snowpeak Poe Among Trees/"},

@@ -73,6 +73,9 @@
 									"[glitcheson]"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					}
 				]
@@ -289,37 +292,6 @@
 								]
 							}
 						]
-					},
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "tt1f",
-								"x": 621,
-								"y": 1273,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "ttfull",
-								"x": 267,
-								"y": 551,
-								"shape": "triangle",
-								"orientation": "south"
-							}
-						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|TempleofTimeEntrance}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
-							}
-						]
 					}
 				]
 			},
@@ -424,37 +396,9 @@
 									"[glitcheson], ^$canDefeatDinalfos, spinner, ^$hasBombs, bow"
 								]
 							}
-						]
-					},
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "tt5f",
-								"x": 444,
-								"y": 804,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "ttfull",
-								"x": 192,
-								"y": 1043,
-								"shape": "triangle",
-								"orientation": "south"
-							}
 						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|TempleofTimeMovingWallHallways}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
-							}
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					}
 				]

@@ -1,0 +1,40 @@
+{
+  "lsp": {
+    "json-language-server": {
+      "settings": {
+        "json": {
+          "schemas": [
+            {
+              "fileMatch": ["manifest.json"],
+              "url": "https://poptracker.github.io/schema/packs/manifest.json"
+            },
+            {
+              "fileMatch": ["settings.json"],
+              "url": "https://poptracker.github.io/schema/packs/settings.json"
+            },
+            {
+              "fileMatch": ["items/*.json", "items/**/*.json"],
+              "url": "https://poptracker.github.io/schema/packs/items.json"
+            },
+            {
+              "fileMatch": ["locations/*.json", "locations/**/*.json"],
+              "url": "https://poptracker.github.io/schema/packs/locations.json"
+            },
+            {
+              "fileMatch": ["layouts/*.json", "layouts/**/*.json"],
+              "url": "https://poptracker.github.io/schema/packs/layouts.json"
+            },
+            {
+              "fileMatch": ["maps/*.json", "maps/**/*.json"],
+              "url": "https://poptracker.github.io/schema/packs/maps.json"
+            },
+            {
+              "fileMatch": ["classes/*.json", "classes/**/*.json"],
+              "url": "https://poptracker.github.io/schema/packs/classes.json"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -107,42 +107,6 @@
                 ]
             },
             {
-                "name": "Bugs/Poes",
-                "map_locations": [
-                    {
-                        "map": "tutorial",
-                        "x": 533,
-                        "y": 588,
-                        "shape": "diamond"
-                    }
-                ],
-                "sections": [
-                    {
-                        "access_rules": [
-                            ""
-                        ]
-                    }
-                ]
-            },
-            {
-                "name": "Hint Signs",
-                "map_locations": [
-                    {
-                        "map": "tutorial",
-                        "x": 533,
-                        "y": 631,
-                        "shape": "diamond"
-                    }
-                ],
-                "sections": [
-                    {
-                        "access_rules": [
-                            "{}"
-                        ]
-                    }
-                ]
-            },
-            {
                 "name": "Scents",
                 "map_locations": [
                     {

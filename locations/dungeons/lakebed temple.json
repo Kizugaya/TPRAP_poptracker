@@ -116,6 +116,9 @@
 									"clawshot"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{
@@ -138,37 +141,6 @@
 									"ltsmallkey:3, boots, ^$canLaunchBombs",
 									"[glitcheson], clawshot, sword, boots"
 								]
-							}
-						]
-					},
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "lt1f",
-								"x": 853,
-								"y": 380,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "ltfull",
-								"x": 427,
-								"y": 808,
-								"shape": "triangle",
-								"orientation": "south"
-							}
-						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|LakebedTempleCentralRoom}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
 							}
 						]
 					}
@@ -230,6 +202,9 @@
 									"[glitcheson], ^$canAccess|LakebedTempleWestWing, ^$canLaunchBombs"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{

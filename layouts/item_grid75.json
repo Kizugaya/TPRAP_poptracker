@@ -34,35 +34,44 @@
 						"bottle",
 						"asheisketch",
 						"aurumemo",
-						"hiddenskill",
-						"renadosletter",
-						"horsecall",
-						"skybook"
-					],
-					[
-						"shadowcrystal",
-						"wallet",
-						"woodensword",
 						"ordonshield",
 						"hylianshield",
-						"zoraarmor",
-						"magicarmor"
+						"hiddenskill",
+						"woodensword"
 					],
 					[
-						"youthsscent",
-						"iliascent",
 						"poescent",
 						"reekfishscent",
-						"medicinescent"
+						"medicinescent",
+						"zoraarmor",
+						"magicarmor",
+						"shadowcrystal",
+						"wallet"
 					],
 					[
-						"bugsamount",
+						"corokey",
+						"fwkey",
+						"gatekeys",
+						"bckey",
+						"skybook",
+						"trapsamount",
+						"bugsamount"
+					],
+					[
+						"renadosletter",
+						"invoice",
+						"woodenstatue",
+						"iliascharm",
+						"horsecall",
+						"autotab"
+					],
+					[
 						"poesoul",
 						"heartpiece",
 						"heartcontainer",
 						"fusedshadow",
 						"mirrorshard",
-						"trapsamount"
+						"splitmap"
 					]
 				]
 			}
@@ -103,35 +112,42 @@
 						"bottle",
 						"asheisketch",
 						"aurumemo",
-						"hiddenskill",
-						"renadosletter",
-						"horsecall",
-						"skybook"
-					],
-					[
-						"shadowcrystal",
-						"wallet",
-						"woodensword",
 						"ordonshield",
 						"hylianshield",
-						"zoraarmor",
-						"magicarmor"
+						"hiddenskill",
+						"woodensword"
 					],
 					[
-						"youthsscent",
-						"iliascent",
 						"poescent",
 						"reekfishscent",
-						"medicinescent"
+						"medicinescent",
+						"zoraarmor",
+						"magicarmor",
+						"shadowcrystal",
+						"wallet"
 					],
 					[
-						"bugsamount",
+						"corokey",
+						"fwkey",
+						"gatekeys",
+						"bckey",
+						"skybook",
+						"trapsamount",
+						"bugsamount"
+					],
+					[
+						"renadosletter",
+						"invoice",
+						"woodenstatue",
+						"iliascharm",
+						"horsecall"
+					],
+					[
 						"poesoul",
 						"heartpiece",
 						"heartcontainer",
 						"fusedshadow",
-						"mirrorshard",
-						"trapsamount"
+						"mirrorshard"
 					]
 				]
 			}

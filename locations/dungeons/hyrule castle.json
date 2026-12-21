@@ -35,45 +35,6 @@
 				]
 			},
 			{
-				"name": "Hyrule Castle Entrance",
-				"access_rules": [
-					"^$canAccess|HyruleCastleEntrance"
-				],
-				"children": [
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "hc1f",
-								"x": 835,
-								"y": 1288,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "hcfull",
-								"x": 354,
-								"y": 472,
-								"shape": "triangle",
-								"orientation": "south"
-							}
-						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|HyruleCastleEntrance}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
-							}
-						]
-					}
-				]
-			},
-			{
 				"name": "Hyrule Castle Graveyard",
 				"access_rules": [
 					"^$canAccess|HyruleCastleGraveyard"
@@ -292,6 +253,9 @@
 									"^$canDefeatKingBulblinCastle"
 								]
 							}
+						],
+						"visibility_rules": [
+							"npcitemson"
 						]
 					}
 				]

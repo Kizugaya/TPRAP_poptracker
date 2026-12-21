@@ -58,6 +58,9 @@
 									""
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{
@@ -111,37 +114,6 @@
 									"shadowcrystal"
 								],
 								"hosted_item": "poescent"
-							}
-						]
-					},
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "ag1f",
-								"x": 1025,
-								"y": 638,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "agfull",
-								"x": 1712,
-								"y": 216,
-								"shape": "triangle",
-								"orientation": "south"
-							}
-						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|ArbitersGroundsLobby}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
 							}
 						]
 					}
@@ -579,6 +551,9 @@
 									"[glitcheson], clawshot, spinner, ^$canDefeatBubble, ^$canDefeatStalfos, shadowcrystal"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{

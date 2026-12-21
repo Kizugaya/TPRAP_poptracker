@@ -72,6 +72,9 @@
 									"ballchain"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					}
 				]
@@ -239,6 +242,9 @@
 									"[glitcheson], shadowcrystal, ^$canDoLJA"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{
@@ -643,37 +649,9 @@
 									""
 								]
 							}
-						]
-					},
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "sr1f",
-								"x": 654,
-								"y": 954,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "srfull",
-								"x": 309,
-								"y": 451,
-								"shape": "triangle",
-								"orientation": "south"
-							}
 						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|SnowpeakRuinsYetoandYeta}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
-							}
+						"visibility_rules": [
+							"npcitemson"
 						]
 					}
 				]

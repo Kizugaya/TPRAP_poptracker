@@ -27,6 +27,9 @@
 											"^$canCompleteLanayruTwilight, mediumwallet"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							}
 						]
@@ -55,39 +58,6 @@
 									{
 										"name": "Prize 2",
 										"ref": "Lanayru Province/Submaps/Castle Town STAR Game/STAR/Prize 2"
-									}
-								]
-							}
-						]
-					},
-					{
-						"name": "Castle Town Center",
-						"access_rules": [
-							"^$canAccess|CastleTownCenter"
-						],
-						"children": [
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 4706,
-										"y": 3993,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
 									}
 								]
 							}
@@ -147,6 +117,9 @@
 											"^$canCompleteLanayruTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							}
 						]
@@ -200,6 +173,9 @@
 											"shadowcrystal, ^$canAccess|HiddenVillage, ^$canCompleteMDH, ^$canCompleteLanayruTwilight, hvhowlingstone"
 										]
 									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
 								]
 							}
 						]
@@ -605,31 +581,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 4838,
-										"y": 1891,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -656,6 +607,9 @@
 											"glitchesoff, ^$canSmash, spinner"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							}
 						]
@@ -780,6 +734,9 @@
 											"powereddominionrod"
 										]
 									}
+								],
+								"visibility_rules": [
+									"skycharacterson"
 								]
 							},
 							{
@@ -869,6 +826,9 @@
 											"shadowcrystal, ^$canAccess|UpperZorasRiver, uzrhowlingstone"
 										]
 									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
 								]
 							},
 							{
@@ -928,31 +888,6 @@
 									{
 										"access_rules": [
 											"^$canSmash"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 4196,
-										"y": 3800,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
 										]
 									}
 								]
@@ -1185,6 +1120,9 @@
 											"shadowcrystal, ^$canAccess|NorthFaronWoods, nfwhowlingstone"
 										]
 									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
 								]
 							},
 							{
@@ -1203,31 +1141,6 @@
 									{
 										"access_rules": [
 											"^$canSmash"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 4707,
-										"y": 4481,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
 										]
 									}
 								]
@@ -1304,6 +1217,9 @@
 										"access_rules": [
 											"powereddominionrod, clawshot",
 											"[glitcheson], powereddominionrod, ^$canDoMapGlitch, ^$canCompleteLanayruTwilight"
+										],
+										"visibility_rules": [
+											"skycharacterson"
 										]
 									}
 								]
@@ -1411,31 +1327,6 @@
 									{
 										"access_rules": [
 											"^$canSmash"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 3374,
-										"y": 4219,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{clawshot}"
 										]
 									}
 								]
@@ -1558,6 +1449,9 @@
 											"^$canCompleteLanayruTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							},
 							{
@@ -1646,6 +1540,9 @@
 											"shadowcrystal, ^$canCompleteLanayruTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							},
 							{
@@ -1833,6 +1730,9 @@
 										"name": "Second Platform Chest",
 										"access_rules": [
 											"^$canCompleteLanayruTwilight"
+										],
+										"visibility_rules": [
+											"heartpieceson"
 										]
 									},
 									{
@@ -1898,31 +1798,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 2906,
-										"y": 4645,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -1978,10 +1853,6 @@
 									{
 										"name": "Lanayru Spring Lower Underwater Boulder Rupee",
 										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Lower Underwater Boulder Rupee/"
-									},
-									{
-										"name": "Hint Sign",
-										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Hint Sign/"
 									}
 								]
 							}
@@ -2075,10 +1946,6 @@
 									{
 										"name": "Final Poe",
 										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Final Poe/"
-									},
-									{
-										"name": "Hint Sign",
-										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Hint Sign/"
 									}
 								]
 							}
@@ -2225,7 +2092,8 @@
 								"sections": [
 									{
 										"access_rules": [
-											"boots, ^$canUseWaterBombs"
+											"boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$hasHeavyMod, ^$canUseWaterBombs"
 										]
 									}
 								]
@@ -2245,7 +2113,8 @@
 								"sections": [
 									{
 										"access_rules": [
-											"boots, ^$canUseWaterBombs"
+											"boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$hasHeavyMod, ^$canUseWaterBombs"
 										]
 									}
 								]
@@ -2265,7 +2134,8 @@
 								"sections": [
 									{
 										"access_rules": [
-											"boots, ^$canUseWaterBombs"
+											"boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$hasHeavyMod, ^$canUseWaterBombs"
 										]
 									}
 								]
@@ -2331,6 +2201,9 @@
 										"access_rules": [
 											"^$canAccess|UpperZorasRiver, sword, bow, ^$canCompleteLanayruTwilight",
 											"^$canAccess|UpperZorasRiver, ^$canDefeatShadowBeast, transformanywhereon, bow, ^$canCompleteLanayruTwilight"
+										],
+										"visibility_rules": [
+											"npcitemson"
 										]
 									},
 									{
@@ -2338,6 +2211,9 @@
 										"access_rules": [
 											"^$canAccess|UpperZorasRiver, sword, bow, ^$canCompleteLanayruTwilight",
 											"^$canAccess|UpperZorasRiver, ^$canDefeatShadowBeast, transformanywhereon, bow, ^$canCompleteLanayruTwilight"
+										],
+										"visibility_rules": [
+											"npcitemson"
 										]
 									}
 								]
@@ -2366,31 +2242,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 5788,
-										"y": 599,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -2415,6 +2266,9 @@
 											""
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							}
 						]
@@ -2437,7 +2291,7 @@
 								"sections": [
 									{
 										"access_rules": [
-											""
+											"^$canWarpMeteor"
 										]
 									}
 								]
@@ -2454,7 +2308,8 @@
 								"sections": [
 									{
 										"access_rules": [
-											"shadowcrystal",
+											"shadowcrystal, ^$canWarpMeteor",
+											"[glitcheson], ^$canCompleteLanayruTwilight",
 											"[glitcheson], ^$canDoBSMoonBoots",
 											"[glitcheson], spinner",
 											"[glitcheson], ^$hasBombs, sword",
@@ -2564,7 +2419,8 @@
 								"sections": [
 									{
 										"access_rules": [
-											"^$canCompleteLanayruTwilight, boots, ^$canUseWaterBombs"
+											"^$canCompleteLanayruTwilight, boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod, ^$canUseWaterBombs"
 										]
 									}
 								]
@@ -2584,7 +2440,8 @@
 								"sections": [
 									{
 										"access_rules": [
-											"^$canCompleteLanayruTwilight, boots, ^$canUseWaterBombs"
+											"^$canCompleteLanayruTwilight, boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod, ^$canUseWaterBombs"
 										]
 									}
 								]
@@ -2715,31 +2572,6 @@
 										]
 									}
 								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 4753,
-										"y": 774,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
 							}
 						]
 					},
@@ -2761,8 +2593,8 @@
 								"sections": [
 									{
 										"access_rules": [
-											"lantern, boots",
-											"[glitcheson], lantern, ^$hasHeavyMod"
+											"lantern, boots, ^$canWarpMeteor",
+											"[glitcheson], lantern, ^$hasHeavyMod, ^$canWarpMeteor"
 										]
 									}
 								]
@@ -2779,8 +2611,8 @@
 								"sections": [
 									{
 										"access_rules": [
-											"boomerang, boots",
-											"[glitcheson], boomerang, ^$hasHeavyMod"
+											"boomerang, boots, ^$canWarpMeteor",
+											"[glitcheson], boomerang, ^$hasHeavyMod, ^$canWarpMeteor"
 										]
 									}
 								]
@@ -2801,6 +2633,9 @@
 											"[glitcheson], ^$canUseWaterBombs, boots, ^$canCompleteLanayruTwilight"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							},
 							{
@@ -2860,9 +2695,9 @@
 								"sections": [
 									{
 										"access_rules": [
-											"^$canCompleteLanayruTwilight, boots",
-											"^$canCompleteLanayruTwilight, zoraarmor",
-											"[glitcheson], ^$canCompleteLanayruTwilight, magicarmor"
+											"^$canCompleteLanayruTwilight, boots, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod",
+											"[glitcheson], ^$canCompleteLanayruTwilight, zoraarmor"
 										]
 									}
 								]
@@ -2882,9 +2717,9 @@
 								"sections": [
 									{
 										"access_rules": [
-											"^$canCompleteLanayruTwilight, boots",
-											"^$canCompleteLanayruTwilight, zoraarmor",
-											"[glitcheson], ^$canCompleteLanayruTwilight, magicarmor"
+											"^$canCompleteLanayruTwilight, boots, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod",
+											"[glitcheson], ^$canCompleteLanayruTwilight, zoraarmor"
 										]
 									}
 								]
@@ -2904,9 +2739,9 @@
 								"sections": [
 									{
 										"access_rules": [
-											"^$canCompleteLanayruTwilight, boots",
-											"^$canCompleteLanayruTwilight, zoraarmor",
-											"[glitcheson], ^$canCompleteLanayruTwilight, magicarmor"
+											"^$canCompleteLanayruTwilight, boots, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod",
+											"[glitcheson], ^$canCompleteLanayruTwilight, zoraarmor"
 										]
 									}
 								]
@@ -2927,7 +2762,7 @@
 									{
 										"access_rules": [
 											"^$canCompleteLanayruTwilight, boots",
-											"[glitcheson], ^$canCompleteLanayruTwilight, magicarmor"
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod"
 										]
 									}
 								]
@@ -2947,9 +2782,9 @@
 								"sections": [
 									{
 										"access_rules": [
-											"^$canCompleteLanayruTwilight, boots",
-											"^$canCompleteLanayruTwilight, zoraarmor",
-											"[glitcheson], ^$canCompleteLanayruTwilight, magicarmor"
+											"^$canCompleteLanayruTwilight, boots, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod",
+											"[glitcheson], ^$canCompleteLanayruTwilight, zoraarmor"
 										]
 									}
 								]
@@ -3009,12 +2844,18 @@
 										"name": "Prize 1",
 										"access_rules": [
 											"clawshot"
+										],
+										"visibility_rules": [
+											"npcitemson"
 										]
 									},
 									{
 										"name": "Prize 2",
 										"access_rules": [
 											"doubleclawshot"
+										],
+										"visibility_rules": [
+											"npcitemson"
 										]
 									}
 								]
@@ -3043,6 +2884,9 @@
 											"mediumwallet"
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							},
 							{
@@ -3060,6 +2904,9 @@
 											""
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							},
 							{
@@ -3077,6 +2924,9 @@
 											""
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							}
 						]
@@ -3102,6 +2952,9 @@
 											"^$canAccess|KakarikoMaloMart, ^$canAccess|LowerKakarikoVillage, ^$canBuyMagicArmor"
 										]
 									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
 								]
 							}
 						]
@@ -3119,6 +2972,7 @@
 										"map": "do",
 										"x": 155,
 										"y": 10,
+										"border_thickness": 1,
 										"shape": "diamond"
 									}
 								],
@@ -3154,6 +3008,9 @@
 											"bug0"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3171,6 +3028,9 @@
 											"bug1"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3188,6 +3048,9 @@
 											"bug2"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3205,6 +3068,9 @@
 											"bug3"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3222,6 +3088,9 @@
 											"bug4"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3239,6 +3108,9 @@
 											"bug5"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3256,6 +3128,9 @@
 											"bug6"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3273,6 +3148,9 @@
 											"bug7"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3290,6 +3168,9 @@
 											"bug8"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3307,6 +3188,9 @@
 											"bug9"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3324,6 +3208,9 @@
 											"bug10"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3341,6 +3228,9 @@
 											"bug11"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3358,6 +3248,9 @@
 											"bug12"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3375,6 +3268,9 @@
 											"bug13"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3392,6 +3288,9 @@
 											"bug14"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3409,6 +3308,9 @@
 											"bug15"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3426,6 +3328,9 @@
 											"bug16"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3443,6 +3348,9 @@
 											"bug17"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3460,6 +3368,9 @@
 											"bug18"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3477,6 +3388,9 @@
 											"bug19"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3494,6 +3408,9 @@
 											"bug20"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3511,6 +3428,9 @@
 											"bug21"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3528,6 +3448,9 @@
 											"bug22"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							},
 							{
@@ -3545,6 +3468,9 @@
 											"bug23"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
 								]
 							}
 						]
@@ -3569,12 +3495,18 @@
 										"name": "20 Poe Soul Reward",
 										"access_rules": [
 											"poesoul:20"
+										],
+										"visibility_rules": [
+											"npcitemson, poeson"
 										]
 									},
 									{
 										"name": "60 Poe Soul Reward",
 										"access_rules": [
 											"poesoul:60"
+										],
+										"visibility_rules": [
+											"npcitemson, poeson"
 										]
 									}
 								]
@@ -3649,6 +3581,9 @@
 											"ballchain"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							}
 						]
@@ -3900,6 +3835,9 @@
 											"[glitcheson], lantern, ^$canDoBSMoonBoots"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -3974,33 +3912,6 @@
 										"access_rules": [
 											"boots, ^$canUseWaterBombs",
 											"[glitcheson], magicarmor, ^$canUseWaterBombs"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "ls",
-										"x": 246,
-										"y": 224,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{boots}",
-											"{zoraarmor}",
-											"{glitcheson, ^$hasHeavyMod}"
 										]
 									}
 								]
@@ -4279,6 +4190,9 @@
 											"^$canSmash, lantern"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -4346,32 +4260,6 @@
 										"access_rules": [
 											"shadowcrystal, ^$canSmash, lantern",
 											"[glitcheson], shadowcrystal, ^$canSmash"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "llc",
-										"x": 251,
-										"y": 106,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{lantern, ^$canSmash}",
-											"{[glitcheson], ^$canSmash}"
 										]
 									}
 								]

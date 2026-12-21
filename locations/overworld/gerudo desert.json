@@ -31,10 +31,6 @@
 							{
 								"name": "Great Fairy Reward",
 								"ref": "Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 4250/Cave of Ordeals Great Fairy Reward/"
-							},
-							{
-								"name": "Hint Sign",
-								"ref": "Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 0111/Hint Sign/"
 							}
 						]
 					}
@@ -157,6 +153,9 @@
 										"name": "Sky Character",
 										"access_rules": [
 											"powereddominionrod"
+										],
+										"visibility_rules": [
+											"skycharacterson"
 										]
 									}
 								]
@@ -223,31 +222,6 @@
 									{
 										"access_rules": [
 											"shadowcrystal"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 1180,
-										"y": 5474,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
 										]
 									}
 								]
@@ -494,6 +468,9 @@
 											"shadowcrystal, ^$canAccess|LakeHylia, lhhowlingstone"
 										]
 									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
 								]
 							}
 						]
@@ -611,6 +588,9 @@
 											"^$hasDamagingItem"
 										]
 									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
 								]
 							},
 							{
@@ -650,31 +630,6 @@
 									{
 										"access_rules": [
 											"^$canDefeatBulblin"
-										]
-									}
-								]
-							},
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "overworld",
-										"x": 525,
-										"y": 4145,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
 										]
 									}
 								]
@@ -762,39 +717,6 @@
 			{
 				"name": "Submaps",
 				"children": [
-					{
-						"name": "Gerudo Desert Cave of Ordeals Floors 0111",
-						"access_rules": [
-							"^$canAccess|GerudoDesertCaveofOrdealsFloors0111"
-						],
-						"children": [
-							{
-								"name": "Hint Sign",
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png",
-								"visibility_rules": [
-									"hintson"
-								],
-								"map_locations": [
-									{
-										"map": "coob1",
-										"x": 557,
-										"y": 538,
-										"shape": "triangle",
-										"orientation": "south",
-										"border_thickness": 32
-									}
-								],
-								"sections": [
-									{
-										"access_rules": [
-											"{}"
-										]
-									}
-								]
-							}
-						]
-					},
 					{
 						"name": "Gerudo Desert Cave of Ordeals Floors 1221",
 						"access_rules": [
@@ -902,6 +824,9 @@
 											"^$canDefeatArmos, ^$canDefeatBokoblin, ^$canDefeatBabaSerpent, ^$canDefeatLizalfos, ^$canDefeatBulblin, ^$canDefeatDinalfos, ^$canDefeatPoe, ^$canDefeatRedeadKnight, ^$canDefeatChu, ^$canDefeatFreezard, ^$canDefeatChilfos, ^$canDefeatGhoulRat, ^$canDefeatRat, ^$canDefeatStalchild, ^$canDefeatAeralfos, ^$canDefeatDarknut"
 										]
 									}
+								],
+								"visibility_rules": [
+									"npcitemson"
 								]
 							}
 						]

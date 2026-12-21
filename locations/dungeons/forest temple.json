@@ -223,37 +223,6 @@
 								]
 							}
 						]
-					},
-					{
-						"name": "Hint Sign",
-						"map_locations": [
-							{
-								"map": "ft1f",
-								"x": 873,
-								"y": 1360,
-								"shape": "triangle",
-								"orientation": "south"
-							},
-							{
-								"map": "ftfull",
-								"x": 873,
-								"y": 1360,
-								"shape": "triangle",
-								"orientation": "south"
-							}
-						],
-						"sections": [
-							{
-								"access_rules": [
-									"{^$canAccess|ForestTempleLobby}"
-								],
-								"visibility_rules": [
-									"hintson"
-								],
-								"chest_opened_img": "images/Items/Sign.png",
-								"chest_unopened_img": "images/Items/SignGrayed.png"
-							}
-						]
 					}
 				]
 			},
@@ -363,6 +332,9 @@
 									"[glitcheson]"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{
@@ -435,6 +407,9 @@
 									"[glitcheson], boomerang, ^$canSmash"
 								]
 							}
+						],
+						"visibility_rules": [
+							"heartpieceson"
 						]
 					},
 					{

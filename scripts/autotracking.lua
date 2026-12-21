@@ -48,7 +48,13 @@ function Dump_table(o, depth)
 	end
 end
 
-function ClearItems()
+function ClearTracker()
+	ClearAPItems()
+	ClearNonAPItems()
+	ClearLocations()
+	ClearPortals()
+end
+function ClearAPItems()
 	for _, v in pairs(ITEM_MAPPING) do
 		if v[1] and v[2] then
 			DebugAP(string.format("onClear: clearing item '%s' of type '%s'", v[1], v[2]))
@@ -69,9 +75,9 @@ function ClearItems()
 			end
 		end
 	end
+end
+function ClearNonAPItems()
 	Tracker:FindObjectForCode("waterbomb").Active = false
-	Tracker:FindObjectForCode("p_memory").CurrentStage = 0
-	Tracker:FindObjectForCode("p_memory").Active = false
 	Tracker:FindObjectForCode("youthsscent").Active = false
 	Tracker:FindObjectForCode("iliascent").Active = false
 	Tracker:FindObjectForCode("poescent").Active = false
@@ -80,7 +86,6 @@ function ClearItems()
 	Tracker:FindObjectForCode("faronvesseloflight").Active = false
 	Tracker:FindObjectForCode("eldinvesseloflight").Active = false
 	Tracker:FindObjectForCode("lanayruvesseloflight").Active = false
-	Tracker:FindObjectForCode("fwkey").Active = false
 	Tracker:FindObjectForCode("ftcompleted").Active = false
 	Tracker:FindObjectForCode("gmcompleted").Active = false
 	Tracker:FindObjectForCode("ltcompleted").Active = false
@@ -114,7 +119,7 @@ function ClearLocations()
 			end
 		end
 	end
-	Tracker:FindObjectForCode("@Hyrule Castle/5F/Victory/").AvailableChestCount = Tracker:FindObjectForCode("@Hyrule Castle/5F/Victory/").ChestCount
+	Tracker:FindObjectForCode("@Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf").AvailableChestCount = Tracker:FindObjectForCode("@Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf").ChestCount
 end
 function ClearPortals()
 	Tracker:FindObjectForCode("osportal").CurrentStage = 0
@@ -136,7 +141,8 @@ end
 function SetSettings()
 	if SLOT_DATA["World Version"] == "v0.2.2" or SLOT_DATA["World Version"] == "v0.2.1" or SLOT_DATA["World Version"] == "v0.2.0" or SLOT_DATA["World Version"] == "v0.1.5" or SLOT_DATA["World Version"] == "v0.1.3" or SLOT_DATA["World Version"] == "v0.1.2" or SLOT_DATA["World Version"] == "v0.1.1" or SLOT_DATA["World Version"] == "v0.1" then
 		--skip if version is less than v0.2.3
-	else
+	elseif SLOT_DATA["World Version"] == "v0.2.3" or SLOT_DATA["World Version"] == "v0.2.4" or SLOT_DATA["World Version"] == "v0.2.5" or SLOT_DATA["World Version"] == "v0.3.0" then
+		--till version 0.3.0
 		print(Dump_table(SLOT_DATA.Settings))
 		if SLOT_DATA.Settings["Logic Settings"] == "Glitchless" then
 			Tracker:FindObjectForCode("glitched").CurrentStage = 1
@@ -291,6 +297,278 @@ function SetSettings()
 
 		--Disable Hint Signs for current versions
 		Tracker:FindObjectForCode("hints").CurrentStage = 1
+	else -- if v0.4.X+
+		if SLOT_DATA.Settings["Logic Settings"] == "Glitchless" then
+			Tracker:FindObjectForCode("glitched").CurrentStage = 1
+		else
+			Tracker:FindObjectForCode("glitched").CurrentStage = 0
+		end
+
+		if SLOT_DATA.Settings["Golden Bugs Shuffled"] == "Yes" then
+			Tracker:FindObjectForCode("bugs").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("bugs").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Sky Chracters Shuffled"] == "Yes" then
+			Tracker:FindObjectForCode("skycharacters").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("skycharacters").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["NPC Items Shuffled"] == "Yes" then
+			Tracker:FindObjectForCode("npcitems").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("npcitems").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Shop Items Shuffled"] == "Yes" then
+			Tracker:FindObjectForCode("shuffleshops").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("shuffleshops").CurrentStage = 1
+		end
+
+
+		if SLOT_DATA.Settings["Hidden Skills Shuffled"] == "Yes" then
+			Tracker:FindObjectForCode("hiddenskills").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("hiddenskills").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Poes Shuffled"] == "Yes" then
+			Tracker:FindObjectForCode("poes").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("poes").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Heart Pieces Shuffled"] == "Yes" then
+			Tracker:FindObjectForCode("heartpieces").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("heartpieces").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Freestanding Rupee Shuffle"] == "Yes" then
+			Tracker:FindObjectForCode("freerupees").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("freerupees").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Hidden Rupee Shuffle"] == "Yes" then
+			Tracker:FindObjectForCode("hiddenrupees").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("hiddenrupees").CurrentStage = 1
+		end
+
+
+		if SLOT_DATA.Settings["Castle Requirements"] == "Open" then
+			Tracker:FindObjectForCode("castlerequirements").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Castle Requirements"] == "Fused Shadows" then
+			Tracker:FindObjectForCode("castlerequirements").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Castle Requirements"] == "Mirror Shards" then
+			Tracker:FindObjectForCode("castlerequirements").CurrentStage = 2
+		elseif SLOT_DATA.Settings["Castle Requirements"] == "Dungeons" then
+			Tracker:FindObjectForCode("castlerequirements").CurrentStage = 3
+		elseif SLOT_DATA.Settings["Castle Requirements"] == "Vanilla" then
+			Tracker:FindObjectForCode("castlerequirements").CurrentStage = 4
+		elseif SLOT_DATA.Settings["Castle Requirements"] == "Poe Souls" then
+			Tracker:FindObjectForCode("castlerequirements").CurrentStage = 5
+		else
+			Tracker:FindObjectForCode("castlerequirements").CurrentStage = 6
+		end
+
+		if SLOT_DATA.Settings["Castle Requirements Count"] then
+			Tracker:FindObjectForCode("barrieramount").AcquiredCount = SLOT_DATA.Settings["Castle Requirements Count"]
+		end
+
+		if SLOT_DATA.Settings["Castle Big Key Requirements"] == "None" then
+			Tracker:FindObjectForCode("castlebkrequirements").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Castle Big Key Requirements"] == "Fused Shadows" then
+			Tracker:FindObjectForCode("castlebkrequirements").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Castle Big Key Requirements"] == "Mirror Shards" then
+			Tracker:FindObjectForCode("castlebkrequirements").CurrentStage = 2
+		elseif SLOT_DATA.Settings["Castle Big Key Requirements"] == "Dungeons" then
+			Tracker:FindObjectForCode("castlebkrequirements").CurrentStage = 3
+		elseif SLOT_DATA.Settings["Castle Big Key Requirements"] == "Vanilla" then
+			Tracker:FindObjectForCode("castlebkrequirements").CurrentStage = 4
+		elseif SLOT_DATA.Settings["Castle Big Key Requirements"] == "Poe Souls" then
+			Tracker:FindObjectForCode("castlebkrequirements").CurrentStage = 5
+		else
+			Tracker:FindObjectForCode("castlebkrequirements").CurrentStage = 6
+		end
+
+		if SLOT_DATA.Settings["Castle Big Key Requirements Count"] then
+			Tracker:FindObjectForCode("bigkeygateamount").AcquiredCount = SLOT_DATA.Settings["Castle Big Key Requirements Count"]
+		end
+
+		if SLOT_DATA.Settings["Palace of Twilight Requirements"] == "Open" then
+			Tracker:FindObjectForCode("palacerequirements").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Palace of Twilight Requirements"] == "Fused Shadows" then
+			Tracker:FindObjectForCode("palacerequirements").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Palace of Twilight Requirements"] == "Mirror Shards" then
+			Tracker:FindObjectForCode("palacerequirements").CurrentStage = 2
+		else
+			Tracker:FindObjectForCode("palacerequirements").CurrentStage = 3
+		end
+
+
+		if SLOT_DATA.Settings["Small Key Settings"] == "Start With" then
+			Tracker:FindObjectForCode("smallkeys").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Small Key Settings"] == "Vanilla" then
+			Tracker:FindObjectForCode("smallkeys").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Small Key Settings"] == "Own Dungeon" then
+			Tracker:FindObjectForCode("smallkeys").CurrentStage = 2
+		elseif SLOT_DATA.Settings["Small Key Settings"] == "Any Dungeon" then
+			Tracker:FindObjectForCode("smallkeys").CurrentStage = 3
+		else
+			Tracker:FindObjectForCode("smallkeys").CurrentStage = 4
+		end
+
+		if SLOT_DATA.Settings["Big Key Settings"] == "Start With" then
+			Tracker:FindObjectForCode("bigkeys").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Big Key Settings"] == "Vanilla" then
+			Tracker:FindObjectForCode("bigkeys").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Big Key Settings"] == "Own Dungeon" then
+			Tracker:FindObjectForCode("bigkeys").CurrentStage = 2
+		elseif SLOT_DATA.Settings["Big Key Settings"] == "Any Dungeon" then
+			Tracker:FindObjectForCode("bigkeys").CurrentStage = 3
+		else
+			Tracker:FindObjectForCode("bigkeys").CurrentStage = 4
+		end
+
+		if SLOT_DATA.Settings["Open Door of Time"] == "Yes" then
+			Tracker:FindObjectForCode("dooroftime").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("dooroftime").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Goron Mines Shortcut"] == "Yes" then
+			Tracker:FindObjectForCode("goronminesshortcut").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("goronminesshortcut").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Castle Shortcut"] == "Yes" then
+			Tracker:FindObjectForCode("hyrulecastleshortcut").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("hyrulecastleshortcut").CurrentStage = 1
+		end
+
+
+		if SLOT_DATA.Settings["Goron Mines Entrance Requirements"] == "Open" then
+			Tracker:FindObjectForCode("goronminesentrance").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Goron Mines Entrance Requirements"] == "No Wrestling" then
+			Tracker:FindObjectForCode("goronminesentrance").CurrentStage = 1
+		else
+			Tracker:FindObjectForCode("goronminesentrance").CurrentStage = 2
+		end
+
+		if SLOT_DATA.Settings["Lakebed Entrance Requirements"] == "Yes" then
+			Tracker:FindObjectForCode("skiplakebedentrance").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("skiplakebedentrance").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Arbiters Grounds Entrance Requirements"] == "Yes" then
+			Tracker:FindObjectForCode("skiparbitersentrance").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("skiparbitersentrance").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Snowpeak Entrance Requirements"] == "Yes" then
+			Tracker:FindObjectForCode("skipsnowpeakentrance").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("skipsnowpeakentrance").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["City in the Sky Entrance Requirements"] == "Yes" then
+			Tracker:FindObjectForCode("skipcityintheskyentrance").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("skipcityintheskyentrance").CurrentStage = 1
+		end
+
+
+		if SLOT_DATA.Settings["Sacred Grove Entrance Requirements"] == "Yes" then
+			Tracker:FindObjectForCode("skipskullkidfight").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("skipskullkidfight").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Temple of Time Sword Requirement"] == "None" then
+			Tracker:FindObjectForCode("templeoftimeentrance").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Temple of Time Sword Requirement"] == "Wooden Sword" then
+			Tracker:FindObjectForCode("templeoftimeentrance").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Temple of Time Sword Requirement"] == "Ordon Sword" then
+			Tracker:FindObjectForCode("templeoftimeentrance").CurrentStage = 2
+		elseif SLOT_DATA.Settings["Temple of Time Sword Requirement"] == "Master Sword" then
+			Tracker:FindObjectForCode("templeoftimeentrance").CurrentStage = 3
+		else
+			Tracker:FindObjectForCode("templeoftimeentrance").CurrentStage = 4
+		end
+
+		if SLOT_DATA.Settings["Faron Woods Logic"] == "Open" then
+			Tracker:FindObjectForCode("faronwoods").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("faronwoods").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Open Map"] == "Yes" then
+			Tracker:FindObjectForCode("openmap").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("openmap").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Skip Bridge Donation"] == "Yes" then
+			Tracker:FindObjectForCode("skipbridgedonation").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("skipbridgedonation").CurrentStage = 1
+		end
+
+
+		if SLOT_DATA.Settings["Wallet Size"] == "Reduced" then
+			Tracker:FindObjectForCode("walletsize").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Wallet Size"] == "Vanilla" then
+			Tracker:FindObjectForCode("walletsize").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Wallet Size"] == "Hd" then
+			Tracker:FindObjectForCode("walletsize").CurrentStage = 2
+		else
+			Tracker:FindObjectForCode("walletsize").CurrentStage = 3
+		end
+
+		if SLOT_DATA.Settings["Transform Anywhere"] == "Yes" then
+			Tracker:FindObjectForCode("transformanywhere").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("transformanywhere").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Bonks do Damage"] == "Yes" then
+			Tracker:FindObjectForCode("bonksdodamage").CurrentStage = 0
+		else
+			Tracker:FindObjectForCode("bonksdodamage").CurrentStage = 1
+		end
+
+		if SLOT_DATA.Settings["Damage Magnification"] == "Vanilla" then
+			Tracker:FindObjectForCode("damagemagnification").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Damage Magnification"] == "Double" then
+			Tracker:FindObjectForCode("damagemagnification").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Damage Magnification"] == "Triple" then
+			Tracker:FindObjectForCode("damagemagnification").CurrentStage = 2
+		elseif SLOT_DATA.Settings["Damage Magnification"] == "Quadruple" then
+			Tracker:FindObjectForCode("damagemagnification").CurrentStage = 3
+		else
+			Tracker:FindObjectForCode("damagemagnification").CurrentStage = 4
+		end
+
+		if SLOT_DATA.Settings["Ilia Quest"] == "Vanilla" then
+			Tracker:FindObjectForCode("iliaquest").CurrentStage = 0
+		elseif SLOT_DATA.Settings["Ilia Quest"] == "Letter" then
+			Tracker:FindObjectForCode("iliaquest").CurrentStage = 1
+		elseif SLOT_DATA.Settings["Ilia Quest"] == "Invoice" then
+			Tracker:FindObjectForCode("iliaquest").CurrentStage = 2
+		elseif SLOT_DATA.Settings["Ilia Quest"] == "Statue" then
+			Tracker:FindObjectForCode("iliaquest").CurrentStage = 3
+		else
+			Tracker:FindObjectForCode("iliaquest").CurrentStage = 4
+		end
 	end
 end
 function InitPortals()
@@ -304,9 +582,80 @@ function InitPortals()
 		Tracker:FindObjectForCode("zdportal").CurrentStage = 1
 		Tracker:FindObjectForCode("lhportal").CurrentStage = 1
 		Tracker:FindObjectForCode("ctportal").CurrentStage = 1
-		Tracker:FindObjectForCode("sgportal").CurrentStage = 1
-		if Tracker:FindObjectForCode("skipsnowpeakentrance").CurrentStage == 0 then
+		if Tracker:FindObjectForCode("skipsnowpeakentranceon") then
 			Tracker:FindObjectForCode("stportal").CurrentStage = 1
+		end
+	else
+		local canWarp = false
+		local canReachOrdona = false
+		local canReachFaron = false
+		local canReachEldin = false
+		local canReachLanayru = false
+		local canReachSnowpeak = false
+		local canReachGerudo = false
+		for currentstage in pairs(WARPABLE_STAGES) do
+			if canAccess(currentstage) then
+				canWarp = true
+				break
+			end
+		end
+		for targetstage in pairs(ORDONA_MAP_ROOMS) do
+			if canAccess(targetstage) then
+				canReachOrdona = true
+				break
+			end
+		end
+		for targetstage in pairs(FARON_MAP_ROOMS) do
+			if canAccess(targetstage) then
+				canReachFaron = true
+				break
+			end
+		end
+		for targetstage in pairs(ELDIN_MAP_ROOMS) do
+			if canAccess(targetstage) then
+				canReachEldin = true
+				break
+			end
+		end
+		for targetstage in pairs(LANAYRU_MAP_ROOMS) do
+			if canAccess(targetstage) then
+				canReachLanayru = true
+				break
+			end
+		end
+		for targetstage in pairs(SNOWPEAK_MAP_ROOMS) do
+			if canAccess(targetstage) then
+				canReachSnowpeak = true
+				break
+			end
+		end
+		for targetstage in pairs(GERUDO_MAP_ROOMS) do
+			if canAccess(targetstage) then
+				canReachGerudo = true
+				break
+			end
+		end
+		if canWarp then
+			if canReachOrdona then
+				Tracker:FindObjectForCode("osportal").CurrentStage = 1
+			end
+			if canReachFaron then
+				Tracker:FindObjectForCode("sfwportal").CurrentStage = 1
+				Tracker:FindObjectForCode("nfwportal").CurrentStage = 1
+			end
+			if canReachEldin then
+				Tracker:FindObjectForCode("kgportal").CurrentStage = 1
+				Tracker:FindObjectForCode("kvportal").CurrentStage = 1
+				Tracker:FindObjectForCode("dmportal").CurrentStage = 1
+			end
+			if canReachLanayru then
+				Tracker:FindObjectForCode("zdportal").CurrentStage = 1
+				Tracker:FindObjectForCode("lhportal").CurrentStage = 1
+				Tracker:FindObjectForCode("ctportal").CurrentStage = 1
+			end
+			if canReachSnowpeak and Tracker:FindObjectForCode("skipsnowpeakentranceon") then
+				Tracker:FindObjectForCode("stportal").CurrentStage = 1
+			end
 		end
 	end
 end
@@ -314,8 +663,8 @@ function InitItems()
 	Tracker:FindObjectForCode("faronvesseloflight").Active = true
 	Tracker:FindObjectForCode("eldinvesseloflight").Active = true
 	Tracker:FindObjectForCode("lanayruvesseloflight").Active = true
-	Tracker:FindObjectForCode("fwkey").Active = true
-	Tracker:FindObjectForCode("START_OrdonLinksHouse_OutsideLinksHouse").Active = true
+	Tracker:FindObjectForCode("youthsscent").Active = true
+	Tracker:FindObjectForCode("iliascent").Active = true
 end
 function InitMap()
 	Tracker:UiHint("ActivateTab", "Full Map")
@@ -375,15 +724,14 @@ function OnClear(slot_data)
 	local HINTS_ID = {"_read_hints_"..TEAM_NUMBER.."_"..PLAYER_ID}
 	Archipelago:SetNotify(HINTS_ID)
 	Archipelago:Get(HINTS_ID)
-	
-	ClearItems()
-	ClearLocations()
-	ClearPortals()
+
+	ClearTracker()
 	SetSettings()
 	InitPortals()
 	InitItems()
 	InitMap()
 	SetHintsFromSlotData()
+	ER_NODES["OutsideLinksHouse"]["spawn"] = true
 end
 
 function OnItem(index, item_id, item_name, player_number)
@@ -467,7 +815,7 @@ function OnNotify(_key, value, old)
 	if team == ""..TEAM_NUMBER and player == ""..PLAYER_ID then
 		local victory = value == 30
 		Tracker:FindObjectForCode("hccompleted").Active = victory
-		Tracker:FindObjectForCode("@Hyrule Castle/5F/Victory/").AvailableChestCount = Tracker:FindObjectForCode("@Hyrule Castle/5F/Victory/").AvailableChestCount - (victory and 1 or 0)
+		Tracker:FindObjectForCode("@Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf").AvailableChestCount = Tracker:FindObjectForCode("@Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf").AvailableChestCount - (victory and 1 or 0)
 	end
 	if SLOT_DATA["World Version"] == "v0.2.4" or SLOT_DATA["World Version"] == "v0.2.3" or SLOT_DATA["World Version"] == "v0.2.2" or SLOT_DATA["World Version"] == "v0.2.1" or SLOT_DATA["World Version"] == "v0.2.0" or SLOT_DATA["World Version"] == "v0.1.5" or SLOT_DATA["World Version"] == "v0.1.3" or SLOT_DATA["World Version"] == "v0.1.2" or SLOT_DATA["World Version"] == "v0.1.1" or SLOT_DATA["World Version"] == "v0.1" then
 		--skip for up to v0.2.4
@@ -484,51 +832,22 @@ function OnNotify(_key, value, old)
 		end
 		if key == "Death Mountain Stone" then
 			Tracker:FindObjectForCode("dmhowlingstone").Active = value
-			Tracker:FindObjectForCode("@Eldin Region/Death Mountain Golden Wolves/Ordon Spring Stone/").AvailableChestCount = Tracker:FindObjectForCode("@Eldin Region/Death Mountain Golden Wolves/Ordon Spring Stone/").AvailableChestCount - (value and 1 or 0)
 		elseif key == "Zora River Stone" then
 			Tracker:FindObjectForCode("uzrhowlingstone").Active = value
-			Tracker:FindObjectForCode("@Lanayru Region/Upper Zora's River Golden Wolves/West Castle Town Stone/").AvailableChestCount = Tracker:FindObjectForCode("@Lanayru Region/Upper Zora's River Golden Wolves/West Castle Town Stone/").AvailableChestCount - (value and 1 or 0)
 		elseif key == "Sacred Grove Stone" then
 			Tracker:FindObjectForCode("nfwhowlingstone").Active = value
-			Tracker:FindObjectForCode("@Faron Region/Faron Woods Golden Wolves/South Castle Town Stone/").AvailableChestCount = Tracker:FindObjectForCode("@Faron Region/Faron Woods Golden Wolves/South Castle Town Stone/").AvailableChestCount - (value and 1 or 0)
 		elseif key == "Lake Hylia Stone" then
 			Tracker:FindObjectForCode("lhhowlingstone").Active = value
-			Tracker:FindObjectForCode("@Lanayru Region/Lake Hylia Golden Wolves/Gerudo Desert Stone/").AvailableChestCount = Tracker:FindObjectForCode("@Lanayru Region/Lake Hylia Golden Wolves/Gerudo Desert Stone/").AvailableChestCount - (value and 1 or 0)
 		elseif key == "Snowpeak Stone" then
 			Tracker:FindObjectForCode("smhowlingstone").Active = value
-			Tracker:FindObjectForCode("@Snowpeak Mountain Golden Wolves/Kakariko Graveyard Stone/").AvailableChestCount = Tracker:FindObjectForCode("@Snowpeak Mountain Golden Wolves/Kakariko Graveyard Stone/").AvailableChestCount - (value and 1 or 0)
 		elseif key == "Hidden Village Stone" then
 			Tracker:FindObjectForCode("hvhowlingstone").Active = value
-			Tracker:FindObjectForCode("@Eldin Region/Hidden Village Golden Wolves/North Castle Town Stone/").AvailableChestCount = Tracker:FindObjectForCode("@Eldin Region/Hidden Village Golden Wolves/North Castle Town Stone/").AvailableChestCount - (value and 1 or 0)
 		elseif key == "Medicine Scent" then
 			Tracker:FindObjectForCode("medicinescent").Active = value
 		elseif key == "ReekFish Scent" then
 			Tracker:FindObjectForCode("reekfishscent").Active = value or (Tracker:FindObjectForCode("skipsnowpeakentrance").CurrentStage == 0)
 		elseif key == "Poe Scent" then
 			Tracker:FindObjectForCode("poescent").Active = value
-		elseif key == "Renados letter" then
-			if value == true then
-				Tracker:FindObjectForCode("@Eldin Region/Submaps/Renado's Sanctuary/Renado's Letter/").AvailableChestCount = Tracker:FindObjectForCode("@Eldin Region/Submaps/Renado's Sanctuary/Renado's Letter/").AvailableChestCount - (value and 1 or 0)
-				Tracker:FindObjectForCode("renadosletter").CurrentStage = Tracker:FindObjectForCode("renadosletter").CurrentStage + 1
-			end
-		elseif key == "Telmas Invoice" then
-			if value == true then
-				Tracker:FindObjectForCode("@Castle Town/Submaps/Telma's Bar/Doctor's Invoice/").AvailableChestCount = Tracker:FindObjectForCode("@Castle Town/Submaps/Telma's Bar/Doctor's Invoice/").AvailableChestCount - (value and 1 or 0)
-				Tracker:FindObjectForCode("invoice").CurrentStage = Tracker:FindObjectForCode("invoice").CurrentStage + 1
-			end
-		elseif key == "Wooden Statue" then
-			if value == true then
-				Tracker:FindObjectForCode("@Lanayru Region/Outside South Castle Town/Wooden Statue/").AvailableChestCount = Tracker:FindObjectForCode("@Lanayru Region/Outside South Castle Town/Wooden Statue/").AvailableChestCount - (value and 1 or 0)
-				Tracker:FindObjectForCode("woodenstatue").CurrentStage = Tracker:FindObjectForCode("woodenstatue").CurrentStage + 1
-			end
-		elseif key == "Ilias Charm" then
-			if value == true then
-				Tracker:FindObjectForCode("@Eldin Region/Hidden Village/Ilia's Charm/").AvailableChestCount = Tracker:FindObjectForCode("@Eldin Region/Hidden Village/Ilia's Charm/").AvailableChestCount - (value and 1 or 0)
-				Tracker:FindObjectForCode("iliascharm").CurrentStage = Tracker:FindObjectForCode("iliascharm").CurrentStage + 1
-			end
-		elseif key == "Memory Reward" and Tracker:FindObjectForCode("horsecall").Active == false then
-			Tracker:FindObjectForCode("@Eldin Region/Submaps/Renado's Sanctuary/Ilia Memory Reward/").AvailableChestCount = Tracker:FindObjectForCode("@Eldin Region/Submaps/Renado's Sanctuary/Ilia Memory Reward/").AvailableChestCount - (value and 1 or 0)
-			Tracker:FindObjectForCode("horsecall").Active = value
 		elseif key == "Zant Defeated" then
 			Tracker:FindObjectForCode("ptcompleted").Active = value
 		elseif key == "Stallord Defeated" then
@@ -584,10 +903,8 @@ function OnNotify(_key, value, old)
 			if Tracker:FindObjectForCode("autotab").CurrentStage <= 1 then
 				if key == "Current Room" then
 					CurrentRoom = tonumber(value) or value
-					SwitchMap()
 				elseif key == "Current Stage" then
 					CurrentStage = value
-					SwitchMap()
 				elseif key == "Current Floor" then
 					if value == 254 then
 						CurrentFloor = "B2"
@@ -610,11 +927,10 @@ function OnNotify(_key, value, old)
 					elseif value == 7 then
 						CurrentFloor = "8F"
 					end
-					SwitchMap()
 				elseif key == "Current Layer" then
 					CurrentLayer = tonumber(value) or value
-					SwitchMap()
 				end
+				SwitchMap()
 			end
 		end
 	end

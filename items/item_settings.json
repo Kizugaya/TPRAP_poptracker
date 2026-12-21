@@ -92,13 +92,13 @@
 		"stages": [
 			{
 				"name": "Shop Items Enabled",
-				"codes": "shopitems, shopitemson",
+				"codes": "shuffleshops, shuffleshopson",
 				"img": "images/Settings/ShopItemsEnabled.png",
 				"inherit_codes": false
 			},
 			{
 				"name": "Shop Items Disabled",
-				"codes": "shopitems, shopitemsoff",
+				"codes": "shuffleshops, shuffleshopsoff",
 				"img": "images/Settings/ShopItemsDisabled.png",
 				"inherit_codes": false
 			}
@@ -279,7 +279,7 @@
 		"stages": [
 			{
 				"name": "HC BK None",
-				"codes": "castlebkrequirements, hcbkopen",
+				"codes": "castlebkrequirements, hcbknone",
 				"img": "images/Settings/HCBKNone.png",
 				"inherit_codes": false
 			},
@@ -299,12 +299,6 @@
 				"name": "HC BK Dungeons",
 				"codes": "castlebkrequirements, hcbkdungeons",
 				"img": "images/Settings/HCBKDungeons.png",
-				"inherit_codes": false
-			},
-			{
-				"name": "HC BK Vanilla",
-				"codes": "castlebkrequirements, hcbkvanilla",
-				"img": "images/Settings/HCBKVanilla.png",
 				"inherit_codes": false
 			},
 			{
@@ -1204,7 +1198,7 @@
 		"type": "progressive",
 		"loop": true,
 		"allow_disabled": false,
-		"initial_stage_idx": 0,
+		"initial_stage_idx": 1,
 		"stages": [
 			{
 				"name": "Decoupled Entrances On",
@@ -1372,5 +1366,10 @@
 				"inherit_codes": false
 			}
 		]
+	},
+	{
+		"name": "Graph State",
+		"type": "toggle",
+		"codes": "graphstate"
 	}
 ]

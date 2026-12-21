@@ -6,8 +6,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					hasAmount("agsmallkey", 1),
-					"lantern"
+					"lantern",
+					hasAmount("agsmallkey", 1)
 				})
 			end
 		}
@@ -19,15 +19,15 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatPoe(),
 					"shadowcrystal",
 					"clawshot",
-					canDefeatRedeadKnight(),
-					canDefeatStalchild(),
-					canDefeatBubble(),
-					canDefeatGhoulRat(),
-					canDefeatStalfos(),
-					hasAmount("agsmallkey", 4)
+					hasAmount("agsmallkey", 4),
+					canDefeatPoe,
+					canDefeatRedeadKnight,
+					canDefeatStalchild,
+					canDefeatBubble,
+					canDefeatGhoulRat,
+					canDefeatStalfos
 				})
 			end
 		}
@@ -49,7 +49,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatStallord()
+					canDefeatStallord
 				})
 			end
 		}
@@ -59,7 +59,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatArgorok()
+					canDefeatArgorok
 				})
 			end
 		}
@@ -89,11 +89,11 @@ ER_EDGES = {
 				return hasAll({
 					"clawshot",
 					"boots",
+					Not("ohko"),
 					hasAny({
 						"shadowcrystal",
-						canDoLJA()
-					}),
-					Not("ohko")
+						canDoLJA
+					})
 				})
 			end
 		}
@@ -114,7 +114,7 @@ ER_EDGES = {
 					"clawshot",
 					hasAny({
 						"shadowcrystal",
-						canDoLJA()
+						canDoLJA
 					})
 				})
 			end
@@ -146,11 +146,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
+					"spinner",
 					hasAny({
 						"clawshot",
-						canDoLJA()
-					}),
-					"spinner"
+						canDoLJA
+					})
 				})
 			end
 		}
@@ -160,10 +160,10 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"dclawshot",
-					canDefeatBabaSerpent(),
-					canDefeatKargorok(),
 					"shadowcrystal",
-					"boots"
+					"boots",
+					canDefeatBabaSerpent,
+					canDefeatKargorok
 				})
 			end
 		},
@@ -179,9 +179,9 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canAccess("CityinTheSkyCentralTowerSecondFloor", "CityinTheSkyLobby__TO__CityinTheSkyCentralTowerSecondFloor"),
 					"clawshot",
-					"boots"
+					"boots",
+					canAccess("CityinTheSkyCentralTowerSecondFloor", "CityinTheSkyLobby__TO__CityinTheSkyCentralTowerSecondFloor")
 				})
 			end
 		},
@@ -200,8 +200,8 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"dclawshot",
-					canDefeatAeralfos(),
-					"csbigkey"
+					"csbigkey",
+					canDefeatAeralfos
 				})
 			end
 		}
@@ -229,7 +229,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatDiababa()
+					canDefeatDiababa
 				})
 			end
 		}
@@ -241,9 +241,9 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatWalltula(),
-					canDefeatBokoblin(),
-					canBreakMonkeyCage()
+					canDefeatWalltula,
+					canDefeatBokoblin,
+					canBreakMonkeyCage
 				})
 			end
 		}
@@ -254,29 +254,29 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canBurnWebs(),
 					hasAny({
+						"clawshot",
 						hasAll({
 							hasAmount("ftsmallkey", 2),
-							canDefeatBokoblin()
-						}),
-						"clawshot"
-					})
+							canDefeatBokoblin
+						})
+					}),
+					canBurnWebs
 				})
 			end
 		},
 		{
 			function()
 				return hasAll({
-					canBurnWebs(),
 					hasAny({
+						"clawshot",
 						hasAll({
 							hasAmount("ftsmallkey", 2),
-							canDefeatBokoblin()
+							canDefeatBokoblin
 						}),
-						"clawshot",
-						canDoLJA()
-					})
+						canDoLJA
+					}),
+					canBurnWebs
 				})
 			end
 		}
@@ -286,10 +286,10 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"lantern",
-					canDefeatWalltula(),
-					canDefeatBokoblin(),
-					canBreakMonkeyCage(),
-					hasAmount("ftsmallkey", 4)
+					hasAmount("ftsmallkey", 4),
+					canDefeatWalltula,
+					canDefeatBokoblin,
+					canBreakMonkeyCage
 				})
 			end
 		},
@@ -297,17 +297,17 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					hasAll({
-						canAccess("ForestTempleWestWing"),
-						canDoLJA()
+						"lantern",
+						hasAmount("ftsmallkey", 4),
+						canDefeatBombling,
+						canDefeatWalltula,
+						canDefeatBigBaba,
+						canDefeatBokoblin,
+						canBreakMonkeyCage
 					}),
 					hasAll({
-						"lantern",
-						canDefeatBombling(),
-						canDefeatWalltula(),
-						canDefeatBigBaba(),
-						canDefeatBokoblin(),
-						canBreakMonkeyCage(),
-						hasAmount("ftsmallkey", 4)
+						canDoLJA,
+						canAccess("ForestTempleWestWing")
 					})
 				})
 			end
@@ -321,8 +321,8 @@ ER_EDGES = {
 					"ftbigkey",
 					"boomerang",
 					hasAny({
-						canFreeAllMonkeys(),
-						"clawshot"
+						"clawshot",
+						canFreeAllMonkeys
 					})
 				})
 			end
@@ -332,14 +332,14 @@ ER_EDGES = {
 				return hasAll({
 					"ftbigkey",
 					hasAny({
-						canDoLJA(),
 						hasAll({
 							"boomerang",
 							hasAny({
-								canFreeAllMonkeys(),
-								"clawshot"
+								"clawshot",
+								canFreeAllMonkeys
 							})
-						})
+						}),
+						canDoLJA
 					})
 				})
 			end
@@ -360,7 +360,7 @@ ER_EDGES = {
 					"boomerang",
 					"shadowcrystal",
 					"sword",
-					hasBombs()
+					hasBombs
 				})
 			end
 		}
@@ -369,8 +369,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatOok(),
-					"boomerang"
+					"boomerang",
+					canDefeatOok
 				})
 			end
 		}
@@ -380,7 +380,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatFyrus()
+					canDefeatFyrus
 				})
 			end
 		}
@@ -413,16 +413,16 @@ ER_EDGES = {
 						}),
 						hasAll({
 							hasAny({
-								canDoLJA(),
-								hasAll({
-									"sword",
-									hasBombs()
-								})
-							}),
-							hasAny({
 								"clawshot",
 								"ballchain",
-								hasBombs()
+								hasBombs
+							}),
+							hasAny({
+								hasAll({
+									"sword",
+									hasBombs
+								}),
+								canDoLJA
 							})
 						})
 					})
@@ -436,7 +436,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"boots",
-					canBreakWoodenDoor()
+					canBreakWoodenDoor
 				})
 			end
 		},
@@ -448,8 +448,8 @@ ER_EDGES = {
 						"shadowcrystal"
 					}),
 					hasAny({
-						canBreakWoodenDoor(),
-						canDoBSMoonBoots()
+						canBreakWoodenDoor,
+						canDoBSMoonBoots
 					})
 				})
 			end
@@ -474,11 +474,11 @@ ER_EDGES = {
 				return hasAny({
 					hasAmount("gmsmallkey", 1),
 					hasAll({
+						"boots",
 						hasAny({
 							"gmshortcuton",
 							"sword"
-						}),
-						"boots"
+						})
 					})
 				})
 			end
@@ -488,23 +488,23 @@ ER_EDGES = {
 		{
 			function ()
 				return hasAll({
+					"boots",
 					hasAny({
-						hasAmount("gmsmallkey", 1),
-						"gmshortcuton"
-					}),
-					"boots"
+						"gmshortcuton",
+						hasAmount("gmsmallkey", 1)
+					})
 				})
 			end
 		},
 		{
 			function ()
 				return hasAll({
+					"boots",
 					hasAny({
-						hasAmount("gmsmallkey", 1),
 						"gmshortcuton",
-						"sword"
-					}),
-					"boots"
+						"sword",
+						hasAmount("gmsmallkey", 1)
+					})
 				})
 			end
 		}
@@ -525,23 +525,23 @@ ER_EDGES = {
 				return hasAll({
 					"bow",
 					"boots",
-					canDefeatBulblin(),
-					hasAmount("gmbigkey", 3)
+					hasAmount("gmbigkey", 3),
+					canDefeatBulblin
 				})
 			end
 		},
 		{
 			function()
 				return hasAll({
-					hasAmount("gmbigkey", 3),
 					"bow",
+					hasAmount("gmbigkey", 3),
 					hasAny({
+						"clawshot",
 						hasAll({
 							"boots",
-							canDefeatBulblin()
+							canDefeatBulblin
 						}),
-						"clawshot",
-						canDoLJA()
+						canDoLJA
 					})
 				})
 			end
@@ -553,21 +553,20 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"boots",
-					canDefeatDangoro(),
-					"bow"
+					"bow",
+					canDefeatDangoro
 				})
 			end
 		},
 		{
-			
 			function()
 				return hasAll({
 					"boots",
-					canDefeatDangoro(),
 					hasAny({
 						"bow",
-						canDefeatBeamos()
-					})
+						canDefeatBeamos
+					}),
+					canDefeatDangoro
 				})
 			end
 		}
@@ -588,7 +587,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBokoblinRed()
+					canDefeatBokoblinRed
 				})
 			end
 		}
@@ -597,7 +596,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBokoblinRed()
+					canDefeatBokoblinRed
 				})
 			end
 		}
@@ -616,22 +615,22 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBokoblin(),
-					canDefeatLizalfos(),
 					"dclawshot",
-					canDefeatDarknut(),
-					"boomerang"
+					"boomerang",
+					canDefeatBokoblin,
+					canDefeatLizalfos,
+					canDefeatDarknut
 				})
 			end
 		},
 		{
 			function()
 				return hasAll({
-					canDefeatBokoblin(),
-					canDefeatLizalfos(),
 					"clawshot",
-					canDefeatDarknut(),
-					"boomerang"
+					"boomerang",
+					canDefeatBokoblin,
+					canDefeatLizalfos,
+					canDefeatDarknut
 				})
 			end
 		}
@@ -640,10 +639,10 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBokoblin(),
-					canDefeatLizalfos(),
 					"hcshortcuton",
-					"dclawshot"
+					"dclawshot",
+					canDefeatBokoblin,
+					canDefeatLizalfos
 				})
 			end
 		}
@@ -663,7 +662,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatDarknut()
+					canDefeatDarknut
 				})
 			end
 		}
@@ -673,7 +672,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"lantern",
-					canDefeatDinalfos()
+					canDefeatDinalfos
 				})
 			end
 		}
@@ -682,9 +681,9 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canKnockDownHCPainting(),
-					canDefeatLizalfos(),
-					canDefeatDarknut()
+					canKnockDownHCPainting,
+					canDefeatLizalfos,
+					canDefeatDarknut
 				})
 			end
 		}
@@ -699,11 +698,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					"hcshortcuton",
 					hasAll({
 						"lantern",
-						canDefeatDinalfos()
-					}),
-					"hcshortcuton"
+						canDefeatDinalfos
+					})
 				})
 			end
 		}
@@ -712,9 +711,9 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatDarknut(),
-					canDefeatLizalfos(),
-					canKnockDownHCPainting()
+					canDefeatDarknut,
+					canDefeatLizalfos,
+					canKnockDownHCPainting
 				})
 			end
 		}
@@ -733,25 +732,25 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					hasAmount("hcsmallkey", 3),
 					"spinner",
 					"dclawshot",
-					canDefeatDarknut(),
-					canDefeatLizalfos()
+					hasAmount("hcsmallkey", 3),
+					canDefeatDarknut,
+					canDefeatLizalfos
 				})
 			end
 		},
 		{
 			function()
 				return hasAll({
+					"clawshot",
 					hasAmount("hcsmallkey", 3),
 					hasAny({
 						"spinner",
-						canDoJSLJA()
+						canDoJSLJA
 					}),
-					"clawshot",
-					canDefeatDarknut(),
-					canDefeatLizalfos()
+					canDefeatDarknut,
+					canDefeatLizalfos
 				})
 			end
 		}
@@ -762,25 +761,25 @@ ER_EDGES = {
 				return hasAll({
 					"spinner",
 					"dclawshot",
-					canDefeatDarknut(),
-					canDefeatLizalfos(),
 					"hcbigkey",
-					canDefeatGanondorf()
+					canDefeatDarknut,
+					canDefeatLizalfos,
+					canDefeatGanondorf
 				})
 			end
 		},
 		{
 			function ()
 				return hasAll({
+					"hcbigkey",
+					"clawshot",
 					hasAny({
 						"spinner",
-						canDoJSLJA()
+						canDoJSLJA
 					}),
-					"clawshot",
-					canDefeatDarknut(),
-					canDefeatLizalfos(),
-					"hcbigkey",
-					canDefeatGanondorf()
+					canDefeatDarknut,
+					canDefeatLizalfos,
+					canDefeatGanondorf
 				})
 			end
 		}
@@ -791,7 +790,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatMorpheel()
+					canDefeatMorpheel
 				})
 			end
 		}
@@ -811,9 +810,9 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
+					"clawshot",
 					hasAmount("ltsmallkey", 3),
-					canSmash(),
-					"clawshot"
+					canSmash
 				})
 			end
 		}
@@ -822,10 +821,10 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					hasAmount("ltsmallkey", 3),
-					canLaunchBombs(),
 					"clawshot",
-					"ltbigkey"
+					"ltbigkey",
+					hasAmount("ltsmallkey", 3),
+					canLaunchBombs
 				})
 			end
 		},
@@ -839,7 +838,7 @@ ER_EDGES = {
 							"ltbigkey"
 						})
 					}),
-					canDoLJA()
+					canDoLJA
 				})
 			end
 		}
@@ -850,8 +849,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canLaunchBombs(),
-					"clawshot"
+					"clawshot",
+					canLaunchBombs
 				})
 			end
 		}
@@ -862,7 +861,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"zoraarmor",
-					canLaunchBombs()
+					canLaunchBombs
 				})
 			end
 		},
@@ -871,11 +870,11 @@ ER_EDGES = {
 				return hasAll({
 					hasAny({
 						"zoraarmor",
-						canDoAirRefill()
+						canDoAirRefill
 					}),
 					hasAny({
-						canLaunchBombs(),
-						canStepClip()
+						canLaunchBombs,
+						canStepClip
 					})
 				})
 			end
@@ -902,8 +901,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					hasAmount("ptsmallkey", 5),
-					"glowingmastersword"
+					"glowingmastersword",
+					hasAmount("ptsmallkey", 5)
 				})
 			end
 		}
@@ -923,12 +922,12 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatZantHead(),
 					"glowingmastersword",
 					"ptbigkey",
-					canDefeatShadowBeast(),
 					"clawshot",
-					hasAmount("ptsmallkey", 7)
+					hasAmount("ptsmallkey", 7),
+					canDefeatShadowBeast,
+					canDefeatZantHead
 				})
 			end
 		}
@@ -937,7 +936,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatZant()
+					canDefeatZant
 				})
 			end
 		}
@@ -951,7 +950,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBlizzeta()
+					canDefeatBlizzeta
 				})
 			end
 		}
@@ -971,8 +970,8 @@ ER_EDGES = {
 				return hasAll({
 					"ballchain",
 					hasAny({
-						hasAmount("srsmallkey", 4),
-						"clawshot"
+						"clawshot",
+						hasAmount("srsmallkey", 4)
 					})
 				})
 			end
@@ -1000,7 +999,7 @@ ER_EDGES = {
 	SnowpeakRuinsCagedFreezardRoom__TO__SnowpeakRuinsChapel = {
 		{
 			function ()
-				return false
+				return AccessibilityLevel.None
 			end
 		},
 		{}
@@ -1009,7 +1008,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -1026,13 +1025,13 @@ ER_EDGES = {
 	SnowpeakRuinsCagedFreezardRoomLower__TO__SnowpeakRuinsEntrance = {
 		{
 			function ()
-				return false
+				return AccessibilityLevel.None
 			end
 		},
 		{
 			function()
 				return hasAll({
-					canDoLJA()
+					canDoLJA
 				})
 			end
 		}
@@ -1041,7 +1040,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatChilfos()
+					canDefeatChilfos
 				})
 			end
 		}
@@ -1059,7 +1058,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatDarkhammer()
+					canDefeatDarkhammer
 				})
 			end
 		}
@@ -1089,12 +1088,12 @@ ER_EDGES = {
 				return hasAny({
 					hasAll({
 						hasAmount("srsmallkey", 4),
-						canDefeatMiniFreezard()
+						canDefeatMiniFreezard
 					}),
 					hasAll({
 						hasAmount("srsmallkey", 2),
 						"clawshot",
-						canDefeatMiniFreezard()
+						canDefeatMiniFreezard
 					})
 				})
 			end
@@ -1103,12 +1102,12 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					hasAll({
-						hasAmount("srsmallkey", 4),
-						canDefeatMiniFreezard()
-					}),
-					hasAll({
 						"ballchain",
 						"clawshot"
+					}),
+					hasAll({
+						hasAmount("srsmallkey", 4),
+						canDefeatMiniFreezard
 					})
 				})
 			end
@@ -1120,13 +1119,13 @@ ER_EDGES = {
 	SnowpeakRuinsEntrance__TO__SnowpeakRuinsCagedFreezardRoomLower = {
 		{
 			function ()
-				return false
+				return AccessibilityLevel.None
 			end
 		},
 		{
 			function()
 				return hasAll({
-					canDoLJA()
+					canDoLJA
 				})
 			end
 		}
@@ -1144,7 +1143,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatChilfos()
+					canDefeatChilfos
 				})
 			end
 		}
@@ -1152,13 +1151,13 @@ ER_EDGES = {
 	SnowpeakRuinsNortheastChilfosRoomFirstFloor__TO__SnowpeakRuinsNortheastChilfosRoomSecondFloor = {
 		{
 			function ()
-				return false
+				return AccessibilityLevel.None
 			end
 		},
 		{
 			function()
 				return hasAll({
-					canDoLJA()
+					canDoLJA
 				})
 			end
 		}
@@ -1181,7 +1180,7 @@ ER_EDGES = {
 				return hasAll({
 					"ballchain",
 					"clawshot",
-					canDefeatChilfos()
+					canDefeatChilfos
 				})
 			end
 		},
@@ -1191,9 +1190,9 @@ ER_EDGES = {
 					hasAll({
 						"ballchain",
 						"clawshot",
-						canDefeatChilfos()
+						canDefeatChilfos
 					}),
-					canDoLJA()
+					canDoLJA
 				})
 			end
 		}
@@ -1223,7 +1222,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -1241,8 +1240,8 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"ballchain",
-					hasAmount("srsmallkey", 4),
-					"cheese"
+					"cheese",
+					hasAmount("srsmallkey", 4)
 				})
 			end
 		}
@@ -1252,18 +1251,18 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					hasAmount("srsmallkey", 4),
 					"cheese",
 					"ballchain",
-					hasBombs()
+					hasAmount("srsmallkey", 4),
+					hasBombs
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					hasAmount("srsmallkey", 4),
-					"cheese"
+					"cheese",
+					hasAmount("srsmallkey", 4)
 				})
 			end
 		}
@@ -1275,10 +1274,10 @@ ER_EDGES = {
 					"ballchain",
 					hasAll({
 						hasAny({
-							hasAmount("srsmallkey", 2),
-							"cheese"
+							"cheese",
+							hasAmount("srsmallkey", 2)
 						}),
-						hasBombs()
+						hasBombs
 					})
 				})
 			end
@@ -1289,10 +1288,10 @@ ER_EDGES = {
 					"ballchain",
 					hasAll({
 						hasAny({
-							hasAmount("srsmallkey", 4),
-							"cheese"
+							"cheese",
+							hasAmount("srsmallkey", 4)
 						}),
-						hasBombs()
+						hasBombs
 					}),
 					hasAll({
 						"shadowcrystal",
@@ -1354,7 +1353,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatArmogohma()
+					canDefeatArmogohma
 				})
 			end
 		}
@@ -1372,7 +1371,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"spinner",
-					canDoLJA()
+					canDoLJA
 				})
 			end
 		}
@@ -1389,11 +1388,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
+					hasAmount("ttsmallkey", 2),
 					hasAny({
 						"spinner",
-						canDoLJA()
-					}),
-					hasAmount("ttsmallkey", 2)
+						canDoLJA
+					})
 				})
 			end
 		}
@@ -1403,9 +1402,9 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					hasRangedItem(),
-					canDefeatYoungGohma(),
-					canDefeatLizalfos()
+					hasRangedItem,
+					canDefeatYoungGohma,
+					canDefeatLizalfos
 				})
 			end
 		}
@@ -1425,8 +1424,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatDarknut(),
-					"dominionrod"
+					"dominionrod",
+					canDefeatDarknut
 				})
 			end
 		}
@@ -1445,16 +1444,16 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					"opendooroftimeon",
 					hasAll({
 						"dominionrod",
 						"bow",
 						"spinner",
-						canDefeatLizalfos(),
-						canDefeatDinalfos(),
-						canDefeatDarknut(),
-						hasAmount("ttsmallkey", 3)
-					}),
-					"opendooroftimeon"
+						hasAmount("ttsmallkey", 3),
+						canDefeatLizalfos,
+						canDefeatDinalfos,
+						canDefeatDarknut
+					})
 				})
 			end
 		},
@@ -1474,8 +1473,8 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"bow",
-					canDefeatLizalfos(),
-					canDefeatDinalfos()
+					canDefeatLizalfos,
+					canDefeatDinalfos
 				})
 			end
 		}
@@ -1497,11 +1496,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatLizalfos(),
-					canDefeatBabyGohma(),
-					canDefeatYoungGohma(),
-					canDefeatArmos(),
-					hasAmount("ttsmallkey", 3)
+					hasAmount("ttsmallkey", 3),
+					canDefeatLizalfos,
+					canDefeatBabyGohma,
+					canDefeatYoungGohma,
+					canDefeatArmos
 				})
 			end
 		}
@@ -1529,10 +1528,10 @@ ER_EDGES = {
 				return hasAll({
 					"boots",
 					hasAny({
-						canDefeatGoron(),
-						"gmcompleted"
+						"gmcompleted",
+						canDefeatGoron
 					}),
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		},
@@ -1541,13 +1540,13 @@ ER_EDGES = {
 				return hasAll({
 					hasAny({
 						"boots",
-						hasShield()
+						hasShield
 					}),
 					hasAny({
-						canDefeatGoron(),
-						"gmcompleted"
+						"gmcompleted",
+						canDefeatGoron
 					}),
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -1556,23 +1555,23 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canAccess("DeathMountainElevatorLower", "DeathMountainVolcano__TO__DeathMountainElevatorLower"),
-					"gmopen"
+					"gmopen",
+					canAccess("DeathMountainElevatorLower", "DeathMountainVolcano__TO__DeathMountainElevatorLower")
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					canAccess("DeathMountainElevatorLower", "DeathMountainVolcano__TO__DeathMountainElevatorLower"),
 					"gmopen",
 					hasAll({
 						"sword",
 						hasAny({
-							canDoLJA(),
-							"shadowcrystal"
+							"shadowcrystal",
+							canDoLJA
 						})
-					})
+					}),
+					canAccess("DeathMountainElevatorLower", "DeathMountainVolcano__TO__DeathMountainElevatorLower")
 				})
 			end
 		}
@@ -1581,7 +1580,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatGoron()
+					canDefeatGoron
 				})
 			end
 		}
@@ -1591,8 +1590,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canAccess("DeathMountainElevatorLower", "DeathMountainHotSpring__TO__DeathMountainElevatorLower"),
-					"gmopen"
+					"gmopen",
+					canAccess("DeathMountainElevatorLower", "DeathMountainHotSpring__TO__DeathMountainElevatorLower")
 				})
 			end
 		}
@@ -1646,26 +1645,26 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					hasAll({
-						canAccess("DeathMountainSumoHall", "DeathMountainSumoHallElevator__TO__DeathMountainSumoHall"),
-						"boots"
-					}),
 					"gmnowrestling",
-					"gmopen"
+					"gmopen",
+					hasAll({
+						"boots",
+						canAccess("DeathMountainSumoHall", "DeathMountainSumoHallElevator__TO__DeathMountainSumoHall")
+					})
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					hasAll({
-						canAccess("DeathMountainSumoHall", "DeathMountainSumoHallElevator__TO__DeathMountainSumoHall"),
-						"boots"
-					}),
 					"gmnowrestling",
 					"gmopen",
 					"spinner",
-					"shadowcrystal"
+					"shadowcrystal",
+					hasAll({
+						"boots",
+						canAccess("DeathMountainSumoHall", "DeathMountainSumoHallElevator__TO__DeathMountainSumoHall")
+					})
 				})
 			end
 		}
@@ -1674,25 +1673,25 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					hasAll({
-						canAccess("DeathMountainSumoHall", "DeathMountainSumoHallGoronMinesTunnel__TO__DeathMountainSumoHall"),
-						"boots"
-					}),
 					"gmnowrestling",
-					"gmopen"
+					"gmopen",
+					hasAll({
+						"boots",
+						canAccess("DeathMountainSumoHall", "DeathMountainSumoHallGoronMinesTunnel__TO__DeathMountainSumoHall")
+					})
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					hasAll({
-						canAccess("DeathMountainSumoHall", "DeathMountainSumoHallGoronMinesTunnel__TO__DeathMountainSumoHall"),
-						"boots"
-					}),
 					"gmnowrestling",
 					"gmopen",
-					"spinner"
+					"spinner",
+					hasAll({
+						"boots",
+						canAccess("DeathMountainSumoHall", "DeathMountainSumoHallGoronMinesTunnel__TO__DeathMountainSumoHall")
+					})
 				})
 			end
 		}
@@ -1715,7 +1714,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -1724,9 +1723,9 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canCompleteEldinTwilight(),
+					"shadowcrystal",
 					canAccess("FaronField"),
-					"shadowcrystal"
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -1735,7 +1734,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -1744,7 +1743,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -1754,7 +1753,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"shadowcrystal",
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -1763,7 +1762,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -1786,27 +1785,27 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					"skipbridgedonationon",
 					hasAll({
-						canAccess("EldinFieldNearCastleTown", "EldinField__TO__EldinFieldNearCastleTown"),
-						canCompleteEldinTwilight(),
-						canCompleteLanayruTwilight(),
-						canAccess("KakarikoMaloMart")
-					}),
-					"skipbridgedonationon"
+						canCompleteEldinTwilight,
+						canCompleteLanayruTwilight,
+						canAccess("KakarikoMaloMart"),
+						canAccess("EldinFieldNearCastleTown", "EldinField__TO__EldinFieldNearCastleTown")
+					})
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
+					"skipbridgedonationon",
 					hasAll({
 						hasAny({
-							canAccess("KakarikoMaloMart"),
-							"shadowcrystal"
+							"shadowcrystal",
+							canAccess("KakarikoMaloMart")
 						}),
-						canCompleteEldinTwilight()
-					}),
-					"skipbridgedonationon"
+						canCompleteEldinTwilight
+					})
 				})
 			end
 		}
@@ -1831,7 +1830,7 @@ ER_EDGES = {
 	EldinField__TO__EldinFieldFromLavaCaveLower = {
 		{
 			function ()
-				return false
+				return AccessibilityLevel.None
 			end
 		},
 		{
@@ -1839,9 +1838,9 @@ ER_EDGES = {
 				return hasAny({
 					hasAll({
 						"shadowcrystal",
-						canCompleteEldinTwilight()
+						canCompleteEldinTwilight
 					}),
-					canDoLJA()
+					canDoLJA
 				})
 			end
 		}
@@ -1850,7 +1849,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -1860,7 +1859,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		},
@@ -1870,7 +1869,7 @@ ER_EDGES = {
 					canSmash(),
 					hasAll({
 						"shadowcrystal",
-						canCompleteEldinTwilight()
+						canCompleteEldinTwilight
 					})
 				})
 			end
@@ -1898,12 +1897,12 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					"skipbridgedonationon",
 					hasAll({
 						canAccess("KakarikoMaloMart"),
-						canCompleteEldinTwilight(),
-						canCompleteLanayruTwilight()
-					}),
-					"skipbridgedonationon"
+						canCompleteEldinTwilight,
+						canCompleteLanayruTwilight
+					})
 				})
 			end
 		}
@@ -1925,22 +1924,22 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					canSmash(),
 					hasAll({
-						canDoMapGlitch(),
-						canCompleteEldinTwilight(),
 						hasAny({
-							canCompleteLanayruTwilight(),
-							"horsecall"
-						})
-					})
+							"horsecall",
+							canCompleteLanayruTwilight,
+						}),
+						canDoMapGlitch,
+						canCompleteEldinTwilight
+					}),
+					canSmash
 				})
 			end
 		}
@@ -1949,11 +1948,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					"iliaquestcharm",
 					hasAll({
-						canAccess("KakarikoRenadosSanctuary"),
-						"woodenstatue"
-					}),
-					"iliaquestcharm"
+						"woodenstatue",
+						canAccess("KakarikoRenadosSanctuary")
+					})
 				})
 			end
 		}
@@ -1971,7 +1970,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -1980,8 +1979,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canAccess("KakarikoRenadosSanctuary"),
-					"woodenstatue"
+					"woodenstatue",
+					canAccess("KakarikoRenadosSanctuary")
 				})
 			end
 		}
@@ -2034,9 +2033,9 @@ ER_EDGES = {
 				return hasAll({
 					hasAny({
 						"gmcompleted",
-						canSmash()
+						canSmash
 					}),
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -2045,7 +2044,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -2069,7 +2068,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"gmcompleted",
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -2092,7 +2091,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"gatekeys",
-					canCompleteEldinTwilight()
+					canCompleteEldinTwilight
 				})
 			end
 		}
@@ -2164,8 +2163,8 @@ ER_EDGES = {
 						"boots",
 						"zoraarmor"
 					}),
-					hasWaterBombs(),
-					canCompleteEldinTwilight()
+					hasWaterBombs,
+					canCompleteEldinTwilight
 				})
 			end
 		},
@@ -2173,26 +2172,26 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					hasAll({
-						hasHeavyMod(),
-						hasWaterBombs(),
 						"gatekeys",
-						canCompleteEldinTwilight()
+						hasHeavyMod,
+						hasWaterBombs,
+						canCompleteEldinTwilight
 					}),
 					hasAll({
 						hasAny({
-							hasHeavyMod(),
-							"zoraarmor"
+							"zoraarmor",
+							hasHeavyMod
 						}),
 						hasAny({
 							hasAll({
-								hasBombs(),
 								hasAny({
 									"sword",
 									"spinner"
-								})
+								}),
+								hasBombs
 							}),
-							canDoLJA(),
-							canDoMoonBoots()
+							canDoLJA,
+							canDoMoonBoots
 						})
 					})
 				})
@@ -2215,7 +2214,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -2224,8 +2223,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompletePrologue(),
-					canCompleteFaronTwilight()
+					canCompletePrologue,
+					canCompleteFaronTwilight
 				})
 			end
 		}
@@ -2234,17 +2233,17 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canClearForest(),
-					canCompleteFaronTwilight(),
-					canCompletePrologue()
+					canClearForest,
+					canCompleteFaronTwilight,
+					canCompletePrologue
 				})
 			end
 		},
 		{
 			function()
 				return hasAll({
-					canClearForestGlitched(),
-					canCompleteFaronTwilight()
+					canClearForestGlitched,
+					canCompleteFaronTwilight
 				})
 			end
 		}
@@ -2267,7 +2266,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -2276,20 +2275,20 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canClearForest(),
 					"powereddominionrod",
 					"shadowcrystal",
-					canCompleteFaronTwilight()
+					canClearForest,
+					canCompleteFaronTwilight
 				})
 			end
 		},
 		{
 			function()
 				return hasAll({
-					canClearForestGlitched(),
 					"powereddominionrod",
 					"shadowcrystal",
-					canCompleteFaronTwilight()
+					canClearForestGlitched,
+					canCompleteFaronTwilight
 				})
 			end
 		}
@@ -2324,7 +2323,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"lantern",
-					canDoMapGlitch()
+					canDoMapGlitch
 				})
 			end
 		}
@@ -2353,8 +2352,8 @@ ER_EDGES = {
 				return hasAny({
 					"lantern",
 					hasAll({
+						canDoMapGlitch,
 						canAccess("SouthFaronWoods"),
-						canDoMapGlitch()
 					})
 				})
 			end
@@ -2372,7 +2371,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"lantern",
-					canDoMapGlitch()
+					canDoMapGlitch
 				})
 			end
 		}
@@ -2383,8 +2382,8 @@ ER_EDGES = {
 				return hasAll({
 					"lantern",
 					hasAny({
-						canCompleteFaronTwilight(),
-						"shadowcrystal"
+						"shadowcrystal",
+						canCompleteFaronTwilight
 					})
 				})
 			end
@@ -2394,8 +2393,8 @@ ER_EDGES = {
 				return hasAny({
 					"lantern",
 					hasAll({
-						canAccess("SouthFaronWoods"),
-						canDoMapGlitch()
+						canDoMapGlitch,
+						canAccess("SouthFaronWoods")
 					})
 				})
 			end
@@ -2414,8 +2413,8 @@ ER_EDGES = {
 				return hasAny({
 					"lantern",
 					hasAll({
-						canAccess("SouthFaronWoods"),
-						canDoMapGlitch()
+						canDoMapGlitch,
+						canAccess("SouthFaronWoods")
 					})
 				})
 			end
@@ -2433,7 +2432,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"lantern",
-					canDoMapGlitch()
+					canDoMapGlitch
 				})
 			end
 		}
@@ -2461,7 +2460,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"lantern",
-					canDoMapGlitch()
+					canDoMapGlitch
 				})
 			end
 		}
@@ -2487,7 +2486,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"lantern",
-					canDoMapGlitch()
+					canDoMapGlitch
 				})
 			end
 		}
@@ -2505,7 +2504,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"lantern",
-					canDoMapGlitch()
+					canDoMapGlitch
 				})
 			end
 		}
@@ -2547,7 +2546,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"shadowcrystal",
-					canCompleteFaronTwilight()
+					canCompleteFaronTwilight
 				})
 			end
 		},
@@ -2556,11 +2555,11 @@ ER_EDGES = {
 				return hasAny({
 					hasAll({
 						"shadowcrystal",
-						canCompleteFaronTwilight()
+						canCompleteFaronTwilight
 					}),
 					hasAll({
-						hasBombs(),
-						canDoLJA()
+						hasBombs,
+						canDoLJA
 					})
 				})
 			end
@@ -2573,7 +2572,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canGetHotSpringWater(),
+					canGetHotSpringWater,
 					canAccess("OutsideCastleTownSouth", "FaronField__EXT_A__OutsideCastleTownSouth")
 				})
 			end
@@ -2581,8 +2580,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
+					hasBottle,
 					canAccess("CastleTownSouth"),
-					hasBottle(),
 					canAccess("OutsideCastleTownSouth", "FaronField__EXT_A__OutsideCastleTownSouth")
 				})
 			end
@@ -2632,23 +2631,23 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					"skipsacredgroveentranceon",
 					hasAll({
-						canDefeatSkullKid(),
-						"shadowcrystal"
-					}),
-					"skipsacredgroveentranceon"
+						"shadowcrystal",
+						canDefeatSkullKid
+					})
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					hasAll({
-						canDefeatSkullKid(),
-						"shadowcrystal"
-					}),
 					"skipsacredgroveentranceon",
-					canDoJSMoonBoots()
+					hasAll({
+						"shadowcrystal",
+						canDefeatSkullKid
+					}),
+					canDoJSMoonBoots
 				})
 			end
 		}
@@ -2657,11 +2656,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					"skipsacredgroveentranceon",
 					hasAll({
-						canDefeatSkullKid(),
-						"shadowcrystal"
-					}),
-					"skipsacredgroveentranceon"
+						"shadowcrystal",
+						canDefeatSkullKid
+					})
 				})
 			end
 		}
@@ -2672,8 +2671,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canDefeatSkullKid(),
-					"skipsacredgroveentranceon"
+					"skipsacredgroveentranceon",
+					canDefeatSkullKid
 				})
 			end
 		}
@@ -2682,8 +2681,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash(),
-					"shadowcrystal"
+					"shadowcrystal",
+					canSmash
 				})
 			end
 		}
@@ -2692,8 +2691,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canDefeatSkullKid(),
-					"skipsacredgroveentranceon"
+					"skipsacredgroveentranceon",
+					canDefeatSkullKid
 				})
 			end
 		}
@@ -2706,7 +2705,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canStrikePedestal()
+					canStrikePedestal
 				})
 			end
 		}
@@ -2716,17 +2715,17 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canAccess("SacredGroveBeforeBlock"),
-					"skipsacredgroveentranceon"
+					"skipsacredgroveentranceon",
+					canAccess("SacredGroveBeforeBlock")
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					canAccess("SacredGroveBeforeBlock"),
 					"skipsacredgroveentranceon",
-					canDoJSMoonBoots()
+					canDoJSMoonBoots,
+					canAccess("SacredGroveBeforeBlock")
 				})
 			end
 		}
@@ -2735,7 +2734,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canStrikePedestal()
+					canStrikePedestal
 				})
 			end
 		}
@@ -2759,17 +2758,17 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"spinner",
-					canDefeatBokoblin(),
-					canDefeatKeese(),
-					canDefeatRat(),
-					canDefeatHangingBabaSerpent(),
-					canDefeatSkulltula(),
-					canDefeatBulblin(),
-					canDefeatTorchSlug(),
-					canDefeatFireKeese(),
-					canDefeatDodongo(),
-					canDefeatTektite(),
-					canDefeatLizalfos()
+					canDefeatBokoblin,
+					canDefeatKeese,
+					canDefeatRat,
+					canDefeatHangingBabaSerpent,
+					canDefeatSkulltula,
+					canDefeatBulblin,
+					canDefeatTorchSlug,
+					canDefeatFireKeese,
+					canDefeatDodongo,
+					canDefeatTektite,
+					canDefeatLizalfos
 				})
 			end
 		},
@@ -2778,19 +2777,19 @@ ER_EDGES = {
 				return hasAll({
 					hasAny({
 						"spinner",
-						canDoLJA()
+						canDoLJA
 					}),
-					canDefeatBokoblin(),
-					canDefeatKeese(),
-					canDefeatRat(),
-					canDefeatHangingBabaSerpent(),
-					canDefeatSkulltula(),
-					canDefeatBulblin(),
-					canDefeatTorchSlug(),
-					canDefeatFireKeese(),
-					canDefeatDodongo(),
-					canDefeatTektite(),
-					canDefeatLizalfos()
+					canDefeatBokoblin,
+					canDefeatKeese,
+					canDefeatRat,
+					canDefeatHangingBabaSerpent,
+					canDefeatSkulltula,
+					canDefeatBulblin,
+					canDefeatTorchSlug,
+					canDefeatFireKeese,
+					canDefeatDodongo,
+					canDefeatTektite,
+					canDefeatLizalfos
 				})
 			end
 		}
@@ -2799,18 +2798,18 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatHelmasaur(),
-					canDefeatRat(),
 					"ballchain",
-					canDefeatChu(),
-					canDefeatChuWorm(),
-					canDefeatBubble(),
-					canDefeatBulblin(),
-					canDefeatKeese(),
-					canDefeatRat(),
-					canDefeatStalhound(),
-					canDefeatPoe(),
-					canDefeatLeever()
+					canDefeatHelmasaur,
+					canDefeatRat,
+					canDefeatChu,
+					canDefeatChuWorm,
+					canDefeatBubble,
+					canDefeatBulblin,
+					canDefeatKeese,
+					canDefeatRat,
+					canDefeatStalhound,
+					canDefeatPoe,
+					canDefeatLeever
 				})
 			end
 		}
@@ -2819,20 +2818,20 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBokoblin(),
-					canDefeatIceKeese(),
 					"powereddominionrod",
-					canDefeatKeese(),
-					canDefeatRat(),
-					canDefeatGhoulRat(),
-					canDefeatStalchild(),
-					canDefeatRedeadKnight(),
-					canDefeatBulblin(),
-					canDefeatStalfos(),
-					canDefeatSkulltula(),
-					canDefeatBubble(),
-					canDefeatLizalfos(),
-					canDefeatFireBubble()
+					canDefeatBokoblin,
+					canDefeatIceKeese,
+					canDefeatKeese,
+					canDefeatRat,
+					canDefeatGhoulRat,
+					canDefeatStalchild,
+					canDefeatRedeadKnight,
+					canDefeatBulblin,
+					canDefeatStalfos,
+					canDefeatSkulltula,
+					canDefeatBubble,
+					canDefeatLizalfos,
+					canDefeatFireBubble
 				})
 			end
 		}
@@ -2841,49 +2840,49 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBeamos(),
-					canDefeatKeese(),
 					"dclawshot",
-					canDefeatTorchSlug(),
-					canDefeatFireKeese(),
-					canDefeatDodongo(),
-					canDefeatFireBubble(),
-					canDefeatRedeadKnight(),
-					canDefeatPoe(),
-					canDefeatGhoulRat(),
-					canDefeatChu(),
-					canDefeatIceKeese(),
-					canDefeatFreezard(),
-					canDefeatChilfos(),
-					canDefeatIceBubble(),
-					canDefeatLeever(),
-					canDefeatDarknut()
+					canDefeatBeamos,
+					canDefeatKeese,
+					canDefeatTorchSlug,
+					canDefeatFireKeese,
+					canDefeatDodongo,
+					canDefeatFireBubble,
+					canDefeatRedeadKnight,
+					canDefeatPoe,
+					canDefeatGhoulRat,
+					canDefeatChu,
+					canDefeatIceKeese,
+					canDefeatFreezard,
+					canDefeatChilfos,
+					canDefeatIceBubble,
+					canDefeatLeever,
+					canDefeatDarknut
 				})
 			end
 		},
 		{
 			function()
 				return hasAll({
-					canDefeatBeamos(),
-					canDefeatKeese(),
 					hasAny({
 						"dclawshot",
-						canDoLJA()
+						canDoLJA
 					}),
-					canDefeatTorchSlug(),
-					canDefeatFireKeese(),
-					canDefeatDodongo(),
-					canDefeatFireBubble(),
-					canDefeatRedeadKnight(),
-					canDefeatPoe(),
-					canDefeatGhoulRat(),
-					canDefeatChu(),
-					canDefeatIceKeese(),
-					canDefeatFreezard(),
-					canDefeatChilfos(),
-					canDefeatIceBubble(),
-					canDefeatLeever(),
-					canDefeatDarknut()
+					canDefeatBeamos,
+					canDefeatKeese,
+					canDefeatTorchSlug,
+					canDefeatFireKeese,
+					canDefeatDodongo,
+					canDefeatFireBubble,
+					canDefeatRedeadKnight,
+					canDefeatPoe,
+					canDefeatGhoulRat,
+					canDefeatChu,
+					canDefeatIceKeese,
+					canDefeatFreezard,
+					canDefeatChilfos,
+					canDefeatIceBubble,
+					canDefeatLeever,
+					canDefeatDarknut
 				})
 			end
 		}
@@ -2894,7 +2893,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"clawshot",
-					canDefeatShadowBeast()
+					canDefeatShadowBeast
 				})
 			end
 		}
@@ -2915,7 +2914,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBulblin()
+					canDefeatBulblin
 				})
 			end
 		}
@@ -2933,7 +2932,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canDefeatBulblin()
+					canDefeatBulblin
 				})
 			end
 		}
@@ -2961,8 +2960,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canAccess("GerudoDesertBasin", "GerudoDesertOutsideBulblinCamp__TO__GerudoDesertBasin"),
-					canDefeatBulblin()
+					canDefeatBulblin,
+					canAccess("GerudoDesertBasin", "GerudoDesertOutsideBulblinCamp__TO__GerudoDesertBasin")
 				})
 			end
 		}
@@ -2976,28 +2975,28 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					"skiparbitersentranceon",
 					hasAll({
 						"bckey",
-						canDefeatKingBulblinDesert()
-					}),
-					"skiparbitersentranceon"
+						canDefeatKingBulblinDesert
+					})
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
+					"skiparbitersentranceon",
 					hasAll({
-						canDefeatKingBulblinDesert(),
 						hasAny({
 							"bckey",
 							hasAll({
-								canDoMapGlitch(),
-								"sword"
+								"sword",
+								canDoMapGlitch
 							})
-						})
-					}),
-					"skiparbitersentranceon"
+						}),
+						canDefeatKingBulblinDesert
+					})
 				})
 			end
 		}
@@ -3008,8 +3007,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canAccess("ArbitersGroundsBossRoom", "MirrorChamberLower__BRE_B__ArbitersGroundsBossRoom"),
-					canDefeatStallord()
+					canDefeatStallord,
+					canAccess("ArbitersGroundsBossRoom", "MirrorChamberLower__BRE_B__ArbitersGroundsBossRoom")
 				})
 			end
 		}
@@ -3019,11 +3018,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canDefeatShadowBeast(),
 					hasAll({
 						"shadowcrystal",
 						"mcportalactive"
-					})
+					}),
+					canDefeatShadowBeast
 				})
 			end
 		}
@@ -3032,13 +3031,6 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					hasAny({
-						canDefeatShadowBeast(),
-						hasAll({
-							"shadowcrystal",
-							"mcportalactive"
-						})
-					}),
 					hasAny({
 						"ptopen",
 						hasAll({
@@ -3053,6 +3045,13 @@ ER_EDGES = {
 							"ptvanilla",
 							"cscompleted"
 						})
+					}),
+					hasAny({
+						hasAll({
+							"shadowcrystal",
+							"mcportalactive"
+						}),
+						canDefeatShadowBeast
 					})
 				})
 			end
@@ -3062,11 +3061,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canDefeatShadowBeast(),
 					hasAll({
 						"shadowcrystal",
 						"mcportalactive"
-					})
+					}),
+					canDefeatShadowBeast
 				})
 			end
 		}
@@ -3081,7 +3080,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3097,7 +3096,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3115,7 +3114,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteMDH()
+					canCompleteMDH
 				})
 			end
 		}
@@ -3125,7 +3124,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteMDH()
+					canCompleteMDH
 				})
 			end
 		}
@@ -3134,7 +3133,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canBreakHCBarrier()
+					canBreakHCBarrier
 				})
 			end
 		}
@@ -3146,7 +3145,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3202,7 +3201,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3230,7 +3229,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -3239,15 +3238,15 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					canSmash(),
-					canDoMapGlitch()
+					canSmash,
+					canDoMapGlitch
 				})
 			end
 		}
@@ -3256,17 +3255,17 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					canSmash(),
+					canSmash,
 					hasAll({
-						canDoMapGlitch(),
-						canCompleteLanayruTwilight()
+						canDoMapGlitch,
+						canCompleteLanayruTwilight
 					})
 				})
 			end
@@ -3276,7 +3275,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3287,7 +3286,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"shadowcrystal",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3297,7 +3296,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"shadowcrystal",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3307,7 +3306,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"shadowcrystal",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3316,7 +3315,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -3326,7 +3325,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -3336,7 +3335,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -3345,7 +3344,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -3368,7 +3367,7 @@ ER_EDGES = {
 					"shadowcrystal",
 					hasAny({
 						"clawshot",
-						canDoMapGlitch()
+						canDoMapGlitch
 					})
 				})
 			end
@@ -3395,7 +3394,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canGetHotSpringWater()
+					canGetHotSpringWater
 				})
 			end
 		}
@@ -3406,7 +3405,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"shadowcrystal",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3416,8 +3415,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canLaunchBombs(),
-					"clawshot"
+					"clawshot",
+					canLaunchBombs
 				})
 			end
 		}
@@ -3426,15 +3425,15 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
-					canSmash(),
-					canDoMapGlitch()
+					canSmash,
+					canDoMapGlitch
 				})
 			end
 		}
@@ -3446,7 +3445,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"gatekeys",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		},
@@ -3457,7 +3456,7 @@ ER_EDGES = {
 						"gatekeys",
 						"shadowcrystal"
 					}),
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3478,8 +3477,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash(),
-					canWarpMeteor()
+					canSmash,
+					canWarpMeteor
 				})
 			end
 		}
@@ -3493,7 +3492,7 @@ ER_EDGES = {
 						"skiplakebedentranceon",
 						hasAll({
 							"boots",
-							hasWaterBombs()
+							hasWaterBombs
 						})
 					})
 				})
@@ -3503,7 +3502,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"zoraarmor",
-					canDoAirRefill()
+					canDoAirRefill
 				})
 			end
 		}
@@ -3512,7 +3511,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3522,7 +3521,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"aurusmemo",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3540,7 +3539,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canWarpMeteor()
+					canWarpMeteor
 				})
 			end
 		}
@@ -3550,7 +3549,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"shadowcrystal",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3560,11 +3559,11 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					hasAny({
-						hasAmount("skybook", 7),
-						"skipcityintheskyentranceon"
+						"skipcityintheskyentranceon",
+						hasAmount("skybook", 7)
 					}),
 					"clawshot",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3573,7 +3572,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3582,7 +3581,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3592,7 +3591,7 @@ ER_EDGES = {
 			function()
 				return hasAll({
 					"shadowcrystal",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3601,7 +3600,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -3616,7 +3615,7 @@ ER_EDGES = {
 						"skiplakebedentranceon",
 						hasAll({
 							"boots",
-							hasWaterBombs()
+							hasWaterBombs
 						})
 					})
 				})
@@ -3634,11 +3633,11 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					canCompleteLanayruTwilight,
 					hasAll({
-						canAccess("ZorasDomainThroneRoom"),
-						canCompleteEldinTwilight()
-					}),
-					canCompleteLanayruTwilight()
+						canCompleteEldinTwilight,
+						canAccess("ZorasDomainThroneRoom")
+					})
 				})
 			end
 		}
@@ -3650,13 +3649,13 @@ ER_EDGES = {
 				return hasAll({
 					hasAny({
 						"sword",
+						"uzrportalactive",
 						hasAll({
-							canDefeatShadowBeast(),
-							"transformanywhereon"
-						}),
-						"uzrportalactive"
+							"transformanywhereon",
+							canDefeatShadowBeast
+						})
 					}),
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3690,7 +3689,7 @@ ER_EDGES = {
 				return hasAny({
 					"clawshot",
 					"shadowcrystal",
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -3700,8 +3699,8 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
-					canWarpMeteor(),
-					"shadowcrystal"
+					"shadowcrystal",
+					canWarpMeteor
 				})
 			end
 		}
@@ -3710,12 +3709,12 @@ ER_EDGES = {
 		{
 			function()
 				return hasAny({
+					canCompleteLanayruTwilight,
 					hasAll({
-						canAccess("ZorasDomainThroneRoom"),
-						canCompleteEldinTwilight(),
-						"ballchain"
-					}),
-					canCompleteLanayruTwilight()
+						"ballchain",
+						canCompleteEldinTwilight,
+						canAccess("ZorasDomainThroneRoom")
+					})
 				})
 			end
 		}
@@ -3725,7 +3724,7 @@ ER_EDGES = {
 			function()
 				return hasAny({
 					"ballchain",
-					canCompleteLanayruTwilight()
+					canCompleteLanayruTwilight
 				})
 			end
 		}
@@ -3736,7 +3735,7 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
-					canSmash()
+					canSmash
 				})
 			end
 		}
@@ -3811,7 +3810,7 @@ ER_EDGES = {
 						"sword",
 						"slingshot"
 					}),
-					canCompletePrologue()
+					canCompletePrologue
 				})
 			end
 		},
@@ -3826,7 +3825,7 @@ ER_EDGES = {
 						"sword",
 						"slingshot"
 					}),
-					canCompletePrologue()
+					canCompletePrologue
 				})
 			end
 		}
@@ -3838,26 +3837,26 @@ ER_EDGES = {
 		{
 			function()
 				return hasAll({
+					"shadowcrystal",
 					hasAny({
 						"skipsnowpeakentranceon",
 						hasAll({
-							canAccess("ZorasDomain"),
-							"hook"
+							"hook",
+							canAccess("ZorasDomain")
 						})
-					}),
-					"shadowcrystal"
+					})
 				})
 			end
 		},
 		{
 			function()
 				return hasAny({
+					"shadowcrystal",
 					"skipsnowpeakentranceon",
 					hasAll({
-						canAccess("ZorasDomain"),
-						"hook"
-					}),
-					"shadowcrystal"
+						"hook",
+						canAccess("ZorasDomain")
+					})
 				})
 			end
 		}
@@ -3899,18 +3898,18 @@ ER_EDGES = {
 				return hasAll({
 					hasAny({
 						"stportalactive",
-						canDefeatShadowBeast()
+						canDefeatShadowBeast
 					}),
 					hasAny({
 						"bonksdodamageoff",
+						"srcompleted",
 						hasAll({
 							"bonksdodamageon",
 							hasAny({
 								Not("ohko"),
-								canUseBottledFairy()
+								canUseBottledFairy
 							})
-						}),
-						"srcompleted"
+						})
 					})
 				})
 			end
@@ -3940,5 +3939,4 @@ function initNodes()
 		ER_NODES[from] = {}
 		ER_NODES[to] = {}
 	end
-	ER_NODES["OutsideLinksHouse"]["spawn"] = true
 end

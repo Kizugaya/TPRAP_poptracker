@@ -6,35 +6,6 @@
 			{
 				"dock": "top",
 				"type": "array",
-				"orientation": "horizontal",
-				"content": [
-					{
-						"type": "itemgrid",
-						"h_alignment": "center",
-						"item_size": 41,
-						"item_margin": "1,1",
-						"margin": "4,1,1,10",
-						"item_h_alignment": "center",
-						"item_v_alignment": "center",
-						"rows": [
-							[
-								"",
-								"faronvesseloflight",
-								"eldinvesseloflight",
-								"lanayruvesseloflight",
-								"splitmap",
-								"fwkey",
-								"gatekeys",
-								"bckey",
-								""
-							]
-						]
-					}
-				]
-			},
-			{
-				"dock": "top",
-				"type": "array",
 				"orientation": "vertical",
 				"content": [
 					{
@@ -207,35 +178,6 @@
 			{
 				"dock": "top",
 				"type": "array",
-				"orientation": "horizontal",
-				"content": [
-					{
-						"type": "itemgrid",
-						"h_alignment": "center",
-						"item_size": 41,
-						"item_margin": "1,1",
-						"margin": "4,1,1,10",
-						"item_h_alignment": "center",
-						"item_v_alignment": "center",
-						"rows": [
-							[
-								"",
-								"faronvesseloflight",
-								"eldinvesseloflight",
-								"lanayruvesseloflight",
-								"",
-								"fwkey",
-								"gatekeys",
-								"bckey",
-								""
-							]
-						]
-					}
-				]
-			},
-			{
-				"dock": "top",
-				"type": "array",
 				"orientation": "vertical",
 				"content": [
 					{
@@ -285,7 +227,7 @@
 					{
 						"type": "array",
 						"orientation": "horizontal",
-						"margin": "5,10,-2,1",
+						"margin": "5,0,1,0",
 						"content": [
 							{
 								"type": "text",
