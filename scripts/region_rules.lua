@@ -3929,7 +3929,203 @@ ER_EDGES = {
 	SnowpeakSummitLowerLeftDoor__DUN_A__SnowpeakRuinsLeftDoor = {},
 	SnowpeakSummitLowerLeftDoor__TO__SnowpeakSummitLower = {},
 	SnowpeakSummitLowerRightDoor__DUN_A__SnowpeakRuinsRightDoor = {},
-	SnowpeakSummitLowerRightDoor__TO__SnowpeakSummitLower = {}
+	SnowpeakSummitLowerRightDoor__TO__SnowpeakSummitLower = {},
+	Portal__TO__DeathMountainVolcano = {
+		{
+			function()
+				return hasAll({
+					"dmportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockEldinMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__KakarikoGorge = {
+		{
+			function()
+				return hasAll({
+					"kgportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockEldinMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__EldinField = {
+		{
+			function()
+				return hasAll({
+					"boeportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockEldinMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__LowerKakarikoVillage = {
+		{
+			function()
+				return hasAll({
+					"kvportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockEldinMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__SouthFaronWoods = {
+		{
+			function()
+				return hasAll({
+					"sfwportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockFaronMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__NorthFaronWoods = {
+		{
+			function()
+				return hasAll({
+					"nfwportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockFaronMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__SacredGrove = {
+		{
+			function()
+				return hasAll({
+					"sgportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockFaronMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__GerudoDesertCaveofOrdealsPlateau = {
+		{
+			function()
+				return hasAll({
+					"gmportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockGerudoMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__MirrorChamberUpper = {
+		{
+			function()
+				return hasAll({
+					"mcportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockGerudoMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__OutsideCastleTownWest = {
+		{
+			function()
+				return hasAll({
+					"ctportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockLanayruMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__LakeHylia = {
+		{
+			function()
+				return hasAll({
+					"lhportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockLanayruMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__UpperZorasRiver = {
+		{
+			function()
+				return hasAll({
+					"uzrportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockLanayruMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__ZorasDomainThroneRoom = {
+		{
+			function()
+				return hasAll({
+					"zdportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockLanayruMap
+					})
+				})
+			end
+		}
+	},
+	Portal__TO__SnowpeakSummitUpper = {
+		{
+			function()
+				return hasAll({
+					"stportalactive",
+					canWarp(),
+					hasAny({
+						"openmapon",
+						canUnlockSnowpeakMap
+					})
+				})
+			end
+		}
+	},
 }
 
 ER_NODES = {}

@@ -1,9 +1,9 @@
 {
-    "tracker_default": {
-        "type": "map",
+	"tracker_default": {
+		"type": "map",
 		"background": "#1D1A14",
-        "maps": [
-            "tutorial"
-        ]
-    }
+		"maps": [
+			"tutorial"
+		]
+	}
 }

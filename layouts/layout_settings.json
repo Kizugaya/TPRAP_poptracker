@@ -12,8 +12,7 @@
 				"npcitems",
 				"shuffleshops",
 				"",
-				"splitmap",
-				"itemscale"
+				"splitmap"
 			],
 			[
 				"hiddenskills",
@@ -40,7 +39,7 @@
 				"goronminesshortcut",
 				"hyrulecastleshortcut",
 				"",
-				"hints"
+				"itemscale"
 			],
 			[
 				"goronminesentrance",

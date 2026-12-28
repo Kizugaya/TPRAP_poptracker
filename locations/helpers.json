@@ -1,0 +1,24 @@
+[
+    {
+        "name": "Helpers",
+        "children": [
+            {
+                "name": "Blank",
+                "sections": [
+                    {
+                        "name": "",
+                        "chest_opened_img": "images/Blank.png",
+                        "chest_unopened_img": "images/Blank.png",
+                        "item_size": 32
+                    },
+                    {
+                        "name": "Title",
+                        "chest_opened_img": "images/Blank.png",
+                        "chest_unopened_img": "images/Blank.png",
+                        "item_size": 1
+                    }
+                ]
+            }
+        ]
+    }
+]

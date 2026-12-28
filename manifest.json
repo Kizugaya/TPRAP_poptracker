@@ -13,18 +13,6 @@
 			"flags": [
 				"ap"
 			]
-		},
-		"t_standard_lowres": {
-			"display_name": "Low Resolution Archipelago Tracker",
-			"flags": [
-				"ap"
-			]
-		},
-		"u_standalone": {
-			"display_name": "Standalone 1.3 Tracker"
-		},
-		"v_standalone_lowres": {
-			"display_name": "Low Resolution Standalone 1.3 Tracker"
 		}
 	}
 }

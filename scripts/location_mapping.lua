@@ -265,7 +265,7 @@ LOCATION_MAPPING = {
 	--[BASE + ] = {"@Eldin Province/Hidden Village/Hidden Village/North Castle Town Stone/"},
 	[BASE + 264] = {"@Eldin Province/Submaps/Hidden Village Impaz House/Skybook From Impaz/"},
 
-	--Eldin  Field
+	--Eldin Field
 	[BASE + 244] = {"@Eldin Province/Eldin Field/Kakariko Gorge/Kakariko Gorge Owl Statue/Sky Character"},
 	[BASE + 243] = {"@Eldin Province/Eldin Field/Kakariko Gorge/Kakariko Gorge Owl Statue/Chest"},
 	[BASE + 240] = {"@Eldin Province/Eldin Field/Kakariko Gorge/Kakariko Gorge Double Clawshot Chest/"},
@@ -280,6 +280,7 @@ LOCATION_MAPPING = {
 	[BASE + 232] = {"@Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave Second Chest/"},
 	[BASE + 230] = {"@Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave Lantern Chest/"},
 	[BASE + 231] = {"@Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave Poe/"},
+
 	[BASE + 220] = {"@Eldin Province/Eldin Field/Eldin Field/Eldin Field Bomb Rock Chest/"},
 	[BASE + 215] = {"@Eldin Province/Eldin Field/Eldin Field/Bridge of Eldin Owl Statue Chest/"},
 	[BASE + 216] = {"@Eldin Province/Eldin Field/Eldin Field/Bridge of Eldin Owl Statue Sky Character/"},
@@ -325,6 +326,7 @@ LOCATION_MAPPING = {
 	[BASE + 255] = {"@Eldin Province/Submaps/Kakariko Bug House/Kakariko Village Female Ant/"},
 	[BASE + 212] = {"@Eldin Province/Submaps/Kakariko Barnes Bomb Shop Lower/Barnes Bomb Bag/"},
 	[BASE + 262] = {"@Eldin Province/Submaps/Kakariko Watchtower/Kakariko Watchtower Chest/"},
+
 	[BASE + 249] = {"@Eldin Province/Kakariko Village/Kakariko Graveyard/Kakariko Graveyard Lantern Chest/"},
 	[BASE + 263] = {"@Eldin Province/Kakariko Village/Kakariko Graveyard/Graveyard Spring/Rutelas Blessing"},
 	[BASE + 237] = {"@Eldin Province/Kakariko Village/Kakariko Graveyard/Graveyard Spring/Gift From Ralis"},
@@ -418,6 +420,7 @@ LOCATION_MAPPING = {
 	[BASE + 325] = {"@Gerudo Province/Submaps/Gerudo Desert Rock Grotto/Gerudo Desert Rock Grotto Lantern Chest/"},
 	[BASE + 324] = {"@Gerudo Province/Submaps/Gerudo Desert Rock Grotto/Gerudo Desert Rock Grotto First Poe/"},
 	[BASE + 326] = {"@Gerudo Province/Submaps/Gerudo Desert Rock Grotto/Gerudo Desert Rock Grotto Second Poe/"},
+
 	[BASE + 298] = {"@Gerudo Province/Gerudo Desert/Bulblin Camp/Bulblin Camp First Chest Under Tower At Entrance/"},
 	[BASE + 301] = {"@Gerudo Province/Gerudo Desert/Bulblin Camp/Bulblin Camp Small Chest in Back of Camp/"},
 	[BASE + 300] = {"@Gerudo Province/Gerudo Desert/Bulblin Camp/Bulblin Camp Roasted Boar/"},
@@ -479,11 +482,13 @@ LOCATION_MAPPING = {
 	[BASE + 510] = {"@Lanayru Province/Lanayru Field/Lanayru Field/Lanayru Field North Underwater Boulder Rupee/"},
 	[BASE + 512] = {"@Lanayru Province/Lanayru Field/Lanayru Field/Lanayru Field South Underwater Boulder Rupee/"},
 	[BASE + 513] = {"@Lanayru Province/Lanayru Field/Lanayru Field/Lanayru Field Tree Boulder Rupee/"},
+	[BASE + 511] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lanayru Field South Spinner Track Boulder Rupee/"},
 	[BASE + 418] = {"@Lanayru Province/Lanayru Field/Hyrule Field Near Spinner Rails/Lanayru Field Spinner Track Chest/"},
 	[BASE + 419] = {"@Lanayru Province/Submaps/Lanayru Ice Puzzle Cave/Lanayru Ice Block Puzzle Cave Chest/"},
 	[BASE + 417] = {"@Lanayru Province/Submaps/Lanayru Field Skulltula Grotto/Lanayru Field Skulltula Grotto Chest/"},
 	[BASE + 415] = {"@Lanayru Province/Submaps/Lanayru Field Poe Grotto/Lanayru Field Poe Grotto Left Poe/"},
 	[BASE + 416] = {"@Lanayru Province/Submaps/Lanayru Field Poe Grotto/Lanayru Field Poe Grotto Right Poe/"},
+
 	[BASE + 370] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/Hyrule Field Amphitheater Owl Statue Chest/"},
 	[BASE + 371] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/Hyrule Field Amphitheater Owl Statue Sky Character/"},
 	[BASE + 446] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/West Hyrule Field Male Butterfly/"},
@@ -494,7 +499,9 @@ LOCATION_MAPPING = {
 	[BASE + 522] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/West Hyrule Field Northern Boulder Rupee/"},
 	[BASE + 523] = {"@Lanayru Province/Lanayru Field/Outside Castle Town West/West Hyrule Field Southern Boulder Rupee/"},
 	[BASE + 445] = {"@Lanayru Province/Submaps/Outside Castle Town West Helmasaur Grotto/West Hyrule Field Helmasaur Grotto Chest/"},
+
 	[BASE + 361] = {"@Lanayru Province/Lanayru Field/Outside Castle Town East/East Castle Town Bridge Poe/"},
+
 	[BASE + 437] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Tightrope Chest/"},
 	[BASE + 432] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Fountain Chest/"},
 	[BASE + 430] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Double Clawshot Chasm Chest/"},
@@ -505,6 +512,7 @@ LOCATION_MAPPING = {
 	[BASE + 435] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Poe/"},
 	[BASE + 516] = {"@Lanayru Province/Lanayru Field/Outside Castle Town South/Outside South Castle Town Boulder Rupee/"},
 	[BASE + 436] = {"@Lanayru Province/Submaps/Outside Castle Town South Tektite Grotto/Outside South Castle Town Tektite Grotto Chest/"},
+
 	[BASE + 387] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Vines Chest/"},
 	[BASE + 385] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Owl Statue/Chest"},
 	[BASE + 386] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Owl Statue/Sky Character"},
@@ -512,12 +520,11 @@ LOCATION_MAPPING = {
 	[BASE + 383] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Female Mantis/"},
 	[BASE + 503] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Faron Boulder Rupee/"},
 	[BASE + 504] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Owl Statue Boulder Rupee/"},
-	[BASE + 511] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lanayru Field South Spinner Track Boulder Rupee/"},
 	[BASE + 381] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge Grotto Ledge/Lake Hylia Bridge Cliff Chest/"},
 	[BASE + 382] = {"@Lanayru Province/Lanayru Field/Lake Hylia Bridge Grotto Ledge/Lake Hylia Bridge Cliff Poe/"},
+	[BASE + 380] = {"@Lanayru Province/Submaps/Lake Hylia Bridge Bubble Grotto/Lake Hylia Bridge Bubble Grotto Chest/"},
 
 	--Lake Hylia
-	[BASE + 380] = {"@Lanayru Province/Submaps/Lake Hylia Bridge Bubble Grotto/Lake Hylia Bridge Bubble Grotto Chest/"},
 	[BASE + 391] = {"@Lanayru Province/Lake Hylia/Lake Hylia/Lake Hylia Underwater Chest/"},
 	[BASE + 357] = {"@Lanayru Province/Lake Hylia/Lake Hylia/Auru Gift To Fyer/"},
 	[BASE + 379] = {"@Lanayru Province/Lake Hylia/Lake Hylia/Lake Hylia Alcove Poe/"},
@@ -580,8 +587,10 @@ LOCATION_MAPPING = {
 	--[BASE + ] = {"@Lanayru Province/Zoras Domain/Upper Zoras River/West Castle Town Stone/"},
 	[BASE + 374] = {"@Lanayru Province/Zoras Domain/Upper Zoras River Izas House/Iza/Helping Hand"},
 	[BASE + 375] = {"@Lanayru Province/Zoras Domain/Upper Zoras River Izas House/Iza/Raging Rapids Minigame"},
+	
 	[BASE + 362] = {"@Lanayru Province/Zoras Domain/Fishing Hole/Fishing Hole Bottle/"},
 	[BASE + 363] = {"@Lanayru Province/Zoras Domain/Fishing Hole Piece of Heart/Fishing Hole Heart Piece/"},
+
 	[BASE + 448] = {"@Lanayru Province/Zoras Domain/Zoras Domain/Zoras Domain Chest By Mother and Child Isles/"},
 	[BASE + 447] = {"@Lanayru Province/Zoras Domain/Zoras Domain/Zoras Domain Chest Behind Waterfall/"},
 	[BASE + 451] = {"@Lanayru Province/Zoras Domain/Zoras Domain/Zoras Domain Male Dragonfly/"},

@@ -138,6 +138,9 @@ function ClearPortals()
 	Tracker:FindObjectForCode("stportal").CurrentStage = 0
 	Tracker:FindObjectForCode("sgportal").CurrentStage = 0
 end
+function ClearDungeonER()
+	
+end
 function SetSettings()
 	if SLOT_DATA["World Version"] == "v0.2.2" or SLOT_DATA["World Version"] == "v0.2.1" or SLOT_DATA["World Version"] == "v0.2.0" or SLOT_DATA["World Version"] == "v0.1.5" or SLOT_DATA["World Version"] == "v0.1.3" or SLOT_DATA["World Version"] == "v0.1.2" or SLOT_DATA["World Version"] == "v0.1.1" or SLOT_DATA["World Version"] == "v0.1" then
 		--skip if version is less than v0.2.3
@@ -295,8 +298,6 @@ function SetSettings()
 		Tracker:AddLayouts("layouts/archipelago_keys.json")
 		Tracker:AddLayouts("layouts/archipelago_item_grid.json")
 
-		--Disable Hint Signs for current versions
-		Tracker:FindObjectForCode("hints").CurrentStage = 1
 	else -- if v0.4.X+
 		if SLOT_DATA.Settings["Logic Settings"] == "Glitchless" then
 			Tracker:FindObjectForCode("glitched").CurrentStage = 1
@@ -569,6 +570,21 @@ function SetSettings()
 		else
 			Tracker:FindObjectForCode("iliaquest").CurrentStage = 4
 		end
+		Tracker:FindObjectForCode("skipprologue").CurrentStage = 0
+		Tracker:FindObjectForCode("farontwilightcleared").CurrentStage = 0
+		Tracker:FindObjectForCode("eldintwilightcleared").CurrentStage = 0
+		Tracker:FindObjectForCode("lanayrutwilightcleared").CurrentStage = 0
+		Tracker:FindObjectForCode("skipmdh").CurrentStage = 0
+		Tracker:FindObjectForCode("pairedentrances").CurrentStage = 0
+		Tracker:FindObjectForCode("decoupledentrances").CurrentStage = 1
+		Tracker:FindObjectForCode("dungeonshuffled").CurrentStage = 0
+		Tracker:FindObjectForCode("exteriorshuffled").CurrentStage = 1
+		Tracker:FindObjectForCode("interiorshuffled").CurrentStage = 1
+		Tracker:FindObjectForCode("onewayshuffled").CurrentStage = 1
+		Tracker:FindObjectForCode("caveshuffled").CurrentStage = 1
+		Tracker:FindObjectForCode("grottoshuffled").CurrentStage = 1
+		Tracker:FindObjectForCode("bossshuffled").CurrentStage = 1
+
 	end
 end
 function InitPortals()
@@ -593,43 +609,43 @@ function InitPortals()
 		local canReachLanayru = false
 		local canReachSnowpeak = false
 		local canReachGerudo = false
-		for currentstage in pairs(WARPABLE_STAGES) do
+		for _, currentstage in pairs(WARPABLE_STAGES) do
 			if canAccess(currentstage) then
 				canWarp = true
 				break
 			end
 		end
-		for targetstage in pairs(ORDONA_MAP_ROOMS) do
+		for _, targetstage in pairs(ORDONA_MAP_ROOMS) do
 			if canAccess(targetstage) then
 				canReachOrdona = true
 				break
 			end
 		end
-		for targetstage in pairs(FARON_MAP_ROOMS) do
+		for _, targetstage in pairs(FARON_MAP_ROOMS) do
 			if canAccess(targetstage) then
 				canReachFaron = true
 				break
 			end
 		end
-		for targetstage in pairs(ELDIN_MAP_ROOMS) do
+		for _, targetstage in pairs(ELDIN_MAP_ROOMS) do
 			if canAccess(targetstage) then
 				canReachEldin = true
 				break
 			end
 		end
-		for targetstage in pairs(LANAYRU_MAP_ROOMS) do
+		for _, targetstage in pairs(LANAYRU_MAP_ROOMS) do
 			if canAccess(targetstage) then
 				canReachLanayru = true
 				break
 			end
 		end
-		for targetstage in pairs(SNOWPEAK_MAP_ROOMS) do
+		for _, targetstage in pairs(SNOWPEAK_MAP_ROOMS) do
 			if canAccess(targetstage) then
 				canReachSnowpeak = true
 				break
 			end
 		end
-		for targetstage in pairs(GERUDO_MAP_ROOMS) do
+		for _, targetstage in pairs(GERUDO_MAP_ROOMS) do
 			if canAccess(targetstage) then
 				canReachGerudo = true
 				break
@@ -670,6 +686,17 @@ function InitMap()
 	Tracker:UiHint("ActivateTab", "Full Map")
 	Tracker:UiHint("ActivateTab", "Overworld")
 	Tracker:UiHint("ActivateTab", "Main Map")
+end
+function InitVanillaDungeons()
+	Tracker:FindObjectForCode("NorthFaronWoodsTOForestTemple").Active = true
+	Tracker:FindObjectForCode("DeathMountainSumoHallGoronMinesTunnelTOGoronMines").Active = true
+	Tracker:FindObjectForCode("LakeHyliaLakebedTempleEntranceTOLakebedTemple").Active = true
+	Tracker:FindObjectForCode("OutsideArbitersGroundsTOArbitersGrounds").Active = true
+	Tracker:FindObjectForCode("SnowpeakSummitLowerTOSnowpeakRuins").Active = true
+	Tracker:FindObjectForCode("SacredGrovePastBehindWindowTOTempleOfTime").Active = true
+	Tracker:FindObjectForCode("LakeHyliaTOCityInTheSky").Active = true
+	Tracker:FindObjectForCode("MirrorChamberPortalTOPalaceOfTwilight").Active = true
+	Tracker:FindObjectForCode("CastleTownNorthInsideBarrierTOHyruleCastle").Active = true
 end
 function SetHintsFromSlotData()
 	if SLOT_DATA["World Version"] == "v0.3.0" or SLOT_DATA["World Version"] == "v0.2.5" or SLOT_DATA["World Version"] == "v0.2.4" or SLOT_DATA["World Version"] == "v0.2.3" or SLOT_DATA["World Version"] == "v0.2.2" or SLOT_DATA["World Version"] == "v0.2.1" or SLOT_DATA["World Version"] == "v0.2.0" or SLOT_DATA["World Version"] == "v0.1.5" or SLOT_DATA["World Version"] == "v0.1.3" or SLOT_DATA["World Version"] == "v0.1.2" or SLOT_DATA["World Version"] == "v0.1.1" or SLOT_DATA["World Version"] == "v0.1" then
@@ -731,7 +758,9 @@ function OnClear(slot_data)
 	InitItems()
 	InitMap()
 	SetHintsFromSlotData()
-	ER_NODES["OutsideLinksHouse"]["spawn"] = true
+	InitVanillaDungeons()
+	--ER_NODES["OutsideLinksHouse"]["spawn"] = true
+	--ER_NODES["Portal"]["spawn"] = true
 end
 
 function OnItem(index, item_id, item_name, player_number)
@@ -1001,7 +1030,7 @@ function SwitchMap()
 	end
 	local stage = STAGE[CurrentStage]
 	if OVERWORLDSTAGES[CurrentStage] then
-		if CurrentStage == "Sacred Grove"  and CurrentRoom == 2 then
+		if CurrentStage == "Sacred Grove" and CurrentRoom == 2 then
 			for segment in string.gmatch(STAGE["Sacred Grove Past"]["Tab"], "[^_]+") do
 				Tracker:UiHint("ActivateTab", segment)
 			SetView(STAGE["Sacred Grove Past"]["map"], STAGE["Sacred Grove Past"]["x"], STAGE["Sacred Grove Past"]["y"], STAGE["Sacred Grove Past"]["zoom"])
@@ -1032,7 +1061,7 @@ function SwitchMap()
 		for segment in string.gmatch(stage["Tab"], "[^_]+") do		       --\
 			Tracker:UiHint("ActivateTab", segment)					       -- |  Tabs to Dungeon
 		end															       --/
-		if Tracker:FindObjectForCode("autotab").CurrentStage == 0 then     -- if half tabbing
+		if Tracker:FindObjectForCode("autotab").CurrentStage == 1 then     -- if half tabbing
 			Tracker:UiHint("ActivateTab", "Full Map")				       --    Tab to all floors
 			SetView(stage["map"], stage["xh"], stage["yh"], stage["zoom"]) --    zooms and pans to see full map
 			Tracker:UiHint("ActivateTab", "Full")				           --    Tabs split map to overworld

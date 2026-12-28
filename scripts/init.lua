@@ -30,6 +30,9 @@ Tracker:AddLayouts("layouts/layouts_maps.json")
 Tracker:AddLayouts("layouts/layout_settings.json")
 Tracker:AddLayouts("layouts/broadcast_items.json")
 --
+Tracker:AddLocations("locations/helpers.json")
+Tracker:FindObjectForCode("@Helpers/Blank/").AvailableChestCount = 0
+Tracker:FindObjectForCode("@Helpers/Blank/Title").AvailableChestCount = 0
 Tracker:AddLocations("locations/tutorial.json")
 
 Tracker:AddLocations("locations/overworld/eldin.json")
@@ -54,4 +57,7 @@ Tracker:AddLocations("locations/dungeons/hyrule castle.json")
 Tracker:FindObjectForCode("@Tutorial Locations/Obtained/").AvailableChestCount = 0
 
 GraphInit()
+addSpawnEdges({
+	"Portal"
+})
 occupyRoomSetting()

@@ -813,6 +813,6 @@
 		"name": "tutorial",
 		"location_size": 32,
 		"location_border_thickness": 2,
-		"img": "images/TutorialDisc.png"
+		"img": "images/Tutorial.png"
 	}
 ]

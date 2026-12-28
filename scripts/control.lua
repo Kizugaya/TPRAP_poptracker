@@ -1,3 +1,9 @@
+function copy(from, to)
+	for k, v in pairs(from) do
+		to[k] = v
+	end
+end
+
 -- ITEM LOGIC
 -- Check if player has at least 1 of following item
 function has(item)
@@ -26,7 +32,7 @@ function hasAny(items)
 			end
 		elseif type(item) == "function" then
 			local item = item()
-			if item then
+			if item and item ~= AccessibilityLevel.None then
 				level = math.max(level, AccessibilityLevel.Normal)
 			end
 		else
@@ -65,7 +71,7 @@ function hasAll(items)
 			return AccessibilityLevel.None
 		end
 	end
-	if  level == AccessibilityLevel.SequenceBreak and Tracker:FindObjectForCode("glitcheson") then
+	if level == AccessibilityLevel.SequenceBreak and Tracker:FindObjectForCode("glitcheson") then
 		level = AccessibilityLevel.Normal
 	end
 	return level
@@ -78,7 +84,9 @@ end
 
 -- Check if player does not have item
 function Not(code)
-	return not Tracker:ProviderCountForCode(code)
+	return Tracker:ProviderCountForCode(code) == 0
+		and AccessibilityLevel.Normal
+		or AccessibilityLevel.None
 end
 
 -- Helper function to return AccessibilityLevel.SequenceBreak or
@@ -91,7 +99,7 @@ function map(items, func)
 	return result
 end
 
-
+--[[
 CANACCESS_ACTIVE = {count = 0}
 function _canAccess(targetnode, exclude)
 	if CANACCESS_ACTIVE[targetnode] then
@@ -153,6 +161,18 @@ function _canAccess(targetnode, exclude)
 	end
 	return finish(AccessibilityLevel.None)
 end
+--]]
+
+
+
+local function addActiveEntranceEdges(items, flag)
+	for code, item in pairs(items) do
+		if item.ItemState.Active then
+			local from, to, _, to2 = code:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
+			table.insert(ER_NODES[to2], from.."__"..flag.."__"..to)
+		end
+	end
+end
 
 function occupyRoomSetting()
 	ER_NODES = {}
@@ -162,76 +182,31 @@ function occupyRoomSetting()
 	if Tracker:FindObjectForCode("exteriorshuffledoff") then
 		vanillaRoomExterior()
 	else
-		for item in pairs(EXT_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__EXT_A__"..to)
-			end
-		end
-		for item in pairs(EXT_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__EXT_B__"..to)
-			end
-		end
+		addActiveEntranceEdges(EXT_ER_ITEMS_A, "EXT_A")
+		addActiveEntranceEdges(EXT_ER_ITEMS_B, "EXT_B")
 	end
 	if Tracker:FindObjectForCode("interiorshuffledoff") then
 		vanillaRoomInterior()
 	else
-		for item in pairs(INT_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__INT_A__"..to)
-			end
-		end
-		for item in pairs(INT_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__INT_B__"..to)
-			end
-		end
+		addActiveEntranceEdges(INT_ER_ITEMS_A, "INT_A")
+		addActiveEntranceEdges(INT_ER_ITEMS_B, "INT_B")
 	end
 	if Tracker:FindObjectForCode("onewayshuffledoff") then
 		vanillaRoomOneway()
 	else
-		for item in pairs(OOW_ER_ITEMS) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__OOW_A__"..to)
-			end
-		end
+		addActiveEntranceEdges(OOW_ER_ITEMS, "OOW")
 	end
 	if Tracker:FindObjectForCode("caveshuffledoff") then
 		vanillaRoomCave()
 	else
-		for item in pairs(CAV_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__CAV_A__"..to)
-			end
-		end
-		for item in pairs(CAV_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__CAV_B__"..to)
-			end
-		end
+		addActiveEntranceEdges(CAV_ER_ITEMS_A, "CAV_A")
+		addActiveEntranceEdges(CAV_ER_ITEMS_B, "CAV_B")
 	end
 	if Tracker:FindObjectForCode("grottoshuffledoff") then
 		vanillaRoomGrotto()
 	else
-		for item in pairs(GRO_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__GRO_A__"..to)
-			end
-		end
-		for item in pairs(GRO_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__GRO_B__"..to)
-			end
-		end
+		addActiveEntranceEdges(GRO_ER_ITEMS_A, "GRO_A")
+		addActiveEntranceEdges(GRO_ER_ITEMS_B, "GRO_B")
 	end
 	if Tracker:FindObjectForCode("dungeonshuffledoff") then
 		vanillaRoomDungeon()
@@ -239,84 +214,25 @@ function occupyRoomSetting()
 		vanillaRoomBossexit()
 	elseif Tracker:FindObjectForCode("dungeonshuffledon") then
 		vanillaRoomDungeonHyruleCastle()
-		for item in pairs(DUN_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__DUN_A__"..to)
-			end
-		end
-		for item in pairs(DUN_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__DUN_B__"..to)
-			end
-		end
-		for item in pairs(BRE_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__BRE_A__"..to)
-			end
-		end
-		for item in pairs(BRE_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__BRE_B__"..to)
-			end
-		end
-		for item in pairs(BRE_ER_ITEMS) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__BRE__"..to)
-			end
-		end
+		addActiveEntranceEdges(DUN_ER_ITEMS_A, "DUN_A")
+		addActiveEntranceEdges(DUN_ER_ITEMS_B, "DUN_B")
+		addActiveEntranceEdges(BRE_ER_ITEMS_A, "BRE_A")
+		addActiveEntranceEdges(BRE_ER_ITEMS_B, "BRE_B")
+		addActiveEntranceEdges(BRE_ER_ITEMS, "BRE")
 	elseif Tracker:FindObjectForCode("dungeonshuffledhc") then
-		for item in pairs(DHC_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__DHC_A__"..to)
-			end
-		end
-		for item in pairs(DHC_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__DHC_B__"..to)
-			end
-		end
-		for item in pairs(BRE_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__BRE_A__"..to)
-			end
-		end
-		for item in pairs(BRE_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__BRE_B__"..to)
-			end
-		end
-		for item in pairs(BRE_ER_ITEMS) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__BRE__"..to)
-			end
-		end
+		addActiveEntranceEdges(DHC_ER_ITEMS_A, "DHC_A")
+		addActiveEntranceEdges(DHC_ER_ITEMS_B, "DHC_B")
+		addActiveEntranceEdges(BRE_ER_ITEMS_A, "BRE_A")
+		addActiveEntranceEdges(BRE_ER_ITEMS_B, "BRE_B")
+		addActiveEntranceEdges(BRE_ER_ITEMS, "BRE")
 	end
 	if Tracker:FindObjectForCode("bossshuffledoff") then
 		vanillaRoomBoss()
 	else
-		for item in pairs(BOS_ER_ITEMS_A) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__BOS_A__"..to)
-			end
-		end
-		for item in pairs(BOS_ER_ITEMS_B) do
-			if item.ItemState.Active then
-				local from, to, from2, to2 = item:match("(.*)_TO_(.*)_LEADS_(.*)_TO_(.*)")
-				table.insert(ER_NODES[to2], from.."__BOS_B__"..to)
-			end
-		end
+		addActiveEntranceEdges(BOS_ER_ITEMS_A, "BOS_A")
+		addActiveEntranceEdges(BOS_ER_ITEMS_B, "BOS_B")
 	end
+	GraphInit()
 end
 
 function vanillaRoomAlways()
@@ -720,7 +636,9 @@ function hasWaterBombs()
 	})
 end
 function canUseWaterBombs()
-	return hasWaterBombs
+	return hasAll({
+		hasWaterBombs
+	})
 end
 
 function canGetArrows()
@@ -812,6 +730,7 @@ end
 
 function canStrikePedestal()
 	return hasAny({
+		"ttnone",
 		hasAll({
 			"woodensword",
 			"ttwooden"
@@ -835,7 +754,7 @@ function canClearForest()
 	return hasAll({
 		hasAny({
 			"ftcompleted",
-			"faronwoodsopenon"
+			"faronwoodsopen"
 		}),
 		canCompletePrologue,
 		faronTwilightCleared
@@ -866,7 +785,9 @@ function faronTwilightCleared()
 	})
 end
 function canCompleteFaronTwilight()
-	return faronTwilightCleared
+	return hasAll({
+		faronTwilightCleared
+	})
 end
 
 function eldinTwilightCleared()
@@ -898,7 +819,9 @@ function eldinTwilightCleared()
 	})
 end
 function canCompleteEldinTwilight()
-	return eldinTwilightCleared
+	return hasAll({
+		eldinTwilightCleared
+	})
 end
 
 function lanayruTwilightCleared()
@@ -929,7 +852,9 @@ function lanayruTwilightCleared()
 	})
 end
 function canCompleteLanayruTwilight()
-	return lanayruTwilightCleared
+	return hasAll({
+		lanayruTwilightCleared
+	})
 end
 
 function canWarpMeteor()
@@ -951,7 +876,9 @@ function allTwilightCleared()
 	})
 end
 function canCompleteAllTwilight()
-	return allTwilightCleared
+	return hasAll({
+		allTwilightCleared
+	})
 end
 
 function hasCompletedAllDungeons()
@@ -1161,10 +1088,12 @@ function hasBottles()
 end
 
 function hasHeavyMod()
-	return hasAny({
+	return hasAll({
 		AccessibilityLevel.SequenceBreak,
-		"boots",
-		"magicarmor"
+		hasAny({
+			"boots",
+			"magicarmor"
+		})
 	})
 end
 
@@ -1328,7 +1257,7 @@ function canClearForestGlitched()
 	return hasAll({
 		AccessibilityLevel.SequenceBreak,
 		hasAny({
-			"faronwoodsopenon",
+			"faronwoodsopen",
 			"ftcompleted",
 			canDoLJA,
 			canDoMapGlitch
@@ -2180,7 +2109,7 @@ function canDefeatPoisonMite()
 	})
 end
 
-function  canDefeatPuppet()
+function canDefeatPuppet()
 	return hasAny({
 		"sword",
 		"ballchain",

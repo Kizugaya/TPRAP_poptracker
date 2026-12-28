@@ -1,2 +1,5 @@
 .vscode
-.lunarc.json
+.luarc.json
+.zed
+.gitattributes
+.gitignore
