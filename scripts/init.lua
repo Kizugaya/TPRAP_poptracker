@@ -16,7 +16,6 @@ ScriptHost:LoadScript("scripts/init_rando_doors.lua")
 Tracker:AddItems("items/items.json")
 Tracker:AddItems("items/dungeonnames.json")
 Tracker:AddItems("items/item_settings.json")
-Tracker:AddItems("items/entrance_rando_doors.json")
 --
 Tracker:AddMaps("maps/maps.json")
 Tracker:AddMaps("maps/coo.json")
