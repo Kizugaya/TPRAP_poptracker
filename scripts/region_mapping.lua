@@ -73,7 +73,7 @@ STAGE = {
 	["Hyrule Castle Town Interiors (Telma's bar)"] = --[[----------------]] {["map"] = "tb",        ["x"]  = 220,  ["y"] = 244,   ["zoom"] = 1,    ["Tab"] = "Telma's Bar"}, --floor dependant
 	["Hyrule Field"] = --[[----------------------------------------------]] {["map"] = "",          ["x"] = 0,     ["y"] = 0,     ["zoom"] = 1,    ["Tab"] = "Overworld_Main Map"}, --room dependant
 	["Castle Town Fields"] = --[[----------------------------------------]] {["map"] = "",          ["x"] = 0,     ["y"] = 0,     ["zoom"] = 1,    ["Tab"] = "Overworld_Main Map"}, --room dependant
-	["Lake Hylia"] = --[[------------------------------------------------]] {["map"] = "overworld", ["x"]  = 3223, ["y"]  = 4940, ["zoom"] = 6,    ["Tab"] = "Overworld_Main Map"}, --room dependant
+	["Lake Hylia"] = --[[------------------------------------------------]] {["map"] = "overworld", ["x"] = 3223,  ["y"] = 4940,  ["zoom"] = 6,    ["Tab"] = "Overworld_Main Map"}, --room dependant
 	["Ordon Interiors"] = --[[-------------------------------------------]] {["map"] = "",          ["x"] = 0,     ["y"] = 0,     ["zoom"] = 1,    ["Tab"] = "Overworld_Ordon"}, -- room dependant
 	["Kakariko Interiors"] = --[[----------------------------------------]] {["map"] = "",          ["x"] = 0,     ["y"] = 0,     ["zoom"] = 1,    ["Tab"] = "Overworld_Eldin_Kakariko"}, -- room dependant
 	["Hyrule Castle Town Interiors (Jovani, Agitha, Shops, etc)"] = --[[-]] {["map"] = "",          ["x"] = 0,     ["y"] = 0,     ["zoom"] = 1,    ["Tab"] = "Overworld_Castle Town"}, --Agitha, Doctor, Fortune Teller, Goron Shop, Jovani, Malo Mart

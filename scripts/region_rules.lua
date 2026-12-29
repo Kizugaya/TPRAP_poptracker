@@ -1340,7 +1340,7 @@ ER_EDGES = {
 	SnowpeakRuinsYetoandYeta__TO__SnowpeakRuinsEastCourtyard = {
 		{
 			function()
-				return hasAll({
+				return hasAny({
 					"shadowcrystal",
 					"ballchain"
 				})

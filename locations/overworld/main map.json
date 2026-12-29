@@ -18899,10 +18899,6 @@
 								"name": "Lanayru Field Skulltula Grotto Chest"
 							},
 							{
-								"ref": "Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lanayru Field South Spinner Track Boulder Rupee/",
-								"name": "Lanayru Field South Spinner Track Boulder Rupee"
-							},
-							{
 								"ref": "Lanayru Province/Lanayru Field/Lanayru Field/Lanayru Field South Underwater Boulder Rupee/",
 								"name": "Lanayru Field South Underwater Boulder Rupee"
 							},
@@ -19075,6 +19071,10 @@
 							{
 								"ref": "Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lake Hylia Bridge Vines Chest/",
 								"name": "Lake Hylia Bridge Vines Chest"
+							},
+							{
+								"ref": "Lanayru Province/Lanayru Field/Lake Hylia Bridge/Lanayru Field South Spinner Track Boulder Rupee/",
+								"name": "Lanayru Field South Spinner Track Boulder Rupee"
 							},
 							{
 								"ref": "Helpers/Blank/",
