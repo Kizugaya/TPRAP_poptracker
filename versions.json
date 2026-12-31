@@ -1,6 +1,21 @@
 {
 	"versions": [
 		{
+			"package_version": "1.0.0",
+			"download_url": "https://github.com/Kizugaya/TPRAP_poptracker/releases/download/v1.0.0/TPRAP_poptracker_v1.0.0.zip",
+			"sha256": "E14361090AF0595E5BBA1448FE05733AE3AFB0DBFDA81731A1309F7017905B07",
+			"changelog": [
+				"Added All Locations from 0.4.0",
+				"Added New Items (Keys)",
+				"Added All Submaps",
+				"Removed the Zoomed in Overworld Maps",
+				"Redesigned the Entire Mao",
+				"Redesigned the Entire Backend (Hopefully that makes it compatible for Entrance Rando)",
+				"Instead of Switching Maps in the Overworld automatically, it now Zoome/Pans to that Area",
+				"Fixed Logic to Accomodate Standalone 1.3/apworld 0.4.0 Logic"
+			]
+		},
+		{
 			"package_version": "0.10.2",
 			"download_url": "https://github.com/Kizugaya/TPRAP_poptracker/releases/download/v0.10.2/TPRAP_poptracker_v0.10.2.zip",
 			"sha256": "2F4711843102077198A4A403AE4C627956E9D7A88C6DD1083B513E04AD2CF23B",
