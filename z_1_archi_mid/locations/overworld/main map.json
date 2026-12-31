@@ -1497,7 +1497,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -3115,7 +3115,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -4733,7 +4733,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -6351,7 +6351,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -7969,7 +7969,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -9579,7 +9579,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -11197,7 +11197,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -12949,7 +12949,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -14567,7 +14567,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -16185,7 +16185,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -17781,7 +17781,7 @@
 								"name": "East Wing Boomerang Puzzle Chest"
 							},
 							{
-								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf/",
+								"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
 								"name": "Ganondorf Boss - Ganondorf"
 							},
 							{
@@ -19731,6 +19731,31 @@
 						]
 					}
 				]
+			}
+		]
+	},
+	{
+		"name": "Go-Mode",
+		"map_locations": [
+			{
+				"map": "overworldfull",
+				"x": 1931,
+				"y": 1335,
+				"size": 158,
+				"shape": "rect"
+			},
+			{
+				"map": "overworld",
+				"x": 1931,
+				"y": 1335,
+				"size": 158,
+				"shape": "rect"
+			}
+		],
+		"sections": [
+			{
+				"ref": "Hyrule Castle/Ganondorf Castle/Ganondorf Boss/Ganondorf",
+				"name": ""
 			}
 		]
 	}
