@@ -1,0 +1,1032 @@
+[
+	{
+		"name": "Faron Province",
+		"children": [
+			{
+				"name": "Faron Woods",
+				"children": [
+					{
+						"name": "South Faron Woods",
+						"access_rules": [
+							"^$canAccess|SouthFaronWoods"
+						],
+						"children": [
+							{
+								"name": "Coro",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2010,
+										"y": 3040
+									}
+								],
+								"sections": [
+									{
+										"name": "Bottle",
+										"access_rules": [
+											"$Not|reducedwalletsize",
+											"mediumwallet"
+										],
+										"visibility_rules": [
+											"shuffleshopson"
+										]
+									},
+									{
+										"name": "Lantern",
+										"access_rules": [
+											""
+										],
+										"visibility_rules": [
+											"npcitemson"
+										]
+									},
+									{
+										"name": "Gate Key",
+										"access_rules": [
+											""
+										],
+										"visibility_rules": [
+											"npcitemson"
+										]
+									}
+								]
+							},
+							{
+								"name": "South Faron Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1964,
+										"y": 3152
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										],
+										"hosted_item": "sfwportal"
+									}
+								]
+							},
+							{
+								"name": "Faron Woods Coro Boulder",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2005,
+										"y": 2999
+									}
+								],
+								"sections": [
+									{
+										"name": "Rupee 1",
+										"access_rules": [
+											"^$canSmash"
+										]
+									},
+									{
+										"name": "Rupee 2",
+										"access_rules": [
+											"^$canSmash"
+										]
+									},
+									{
+										"name": "Rupee 3",
+										"access_rules": [
+											"^$canSmash"
+										]
+									},
+									{
+										"name": "Rupee 4",
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "South Faron Woods Owl Statue Area",
+						"access_rules": [
+							"^$canAccess|SouthFaronWoodsOwlStatueArea"
+						],
+						"children": [
+							{
+								"name": "Faron Woods Owl Statue Sky Character",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1971,
+										"y": 2966
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"glitchesoff, ^$canClearForest, powereddominionrod",
+											"[glitcheson], powereddominionrod, ^$canDoMapGlitch",
+											"[glitcheson], powereddominionrod, ^$canSmash, ^$canClearForest"
+										]
+									}
+								],
+								"visibility_rules": [
+									"skycharacterson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Faron Woods Cave",
+						"access_rules": [
+							"^$canAccess|FaronWoodsCave"
+						],
+						"children": [
+							{
+								"name": "South Cave",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1934,
+										"y": 3055,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Faron Province/Submaps/Faron Woods Cave/South Faron Cave Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Mist Area Inside Mist",
+						"access_rules": [
+							"^$canAccess|MistAreaInsideMist"
+						],
+						"children": [
+							{
+								"name": "Faron Mist Stump Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1852,
+										"y": 2962
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern, ^$canCompletePrologue, ^$canCompleteFaronTwilight",
+											"lantern, ^$canCompletePrologue, shadowcrystal",
+											"[glitcheson], shadowcrystal, ^$canCompletePrologue"
+										]
+									}
+								]
+							},
+							{
+								"name": "Faron Mist North Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1870,
+										"y": 2871
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern, ^$canCompletePrologue, ^$canCompleteFaronTwilight",
+											"lantern, ^$canCompletePrologue, shadowcrystal",
+											"[glitcheson], ^$canDoMapGlitch, ^$canCompletePrologue"
+										]
+									}
+								]
+							},
+							{
+								"name": "Faron Mist South Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1847,
+										"y": 3020
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern, ^$canCompletePrologue, ^$canCompleteFaronTwilight",
+											"lantern, ^$canCompletePrologue, shadowcrystal",
+											"[glitcheson], ^$canDoMapGlitch, ^$canCompletePrologue"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Mist Area Near Owl Statue Chest",
+						"access_rules": [
+							"^$canAccess|MistAreaNearOwlStatueChest"
+						],
+						"children": [
+							{
+								"name": "Faron Woods Owl Statue Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1915,
+										"y": 2951
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Mist Area Center Stump",
+						"access_rules": [
+							"^$canAccess|MistAreaCenterStump"
+						],
+						"children": [
+							{
+								"name": "Faron Mist Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1852,
+										"y": 2950
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompletePrologue, ^$canCompleteFaronTwilight"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Mist Area Faron Mist Cave",
+						"access_rules": [
+							"^$canAccess|MistAreaFaronMistCave"
+						],
+						"children": [
+							{
+								"name": "Faron Mist Cave",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1973,
+										"y": 2880
+									}
+								],
+								"sections": [
+									{
+										"name": "Open Chest",
+										"access_rules": [
+											""
+										]
+									},
+									{
+										"name": "Lantern Chest",
+										"access_rules": [
+											"lantern"
+										],
+										"visibility_rules": [
+											"heartpieceson"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "North Faron Woods",
+						"access_rules": [
+							"^$canAccess|NorthFaronWoods"
+						],
+						"children": [
+							{
+								"name": "North Faron Woods Deku Baba Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1692,
+										"y": 2922
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Faron Woods Golden Wolf",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1717,
+										"y": 2915
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
+								]
+							},
+							{
+								"name": "North Faron Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1736,
+										"y": 3012
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										],
+										"hosted_item": "nfwportal"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "North Faron Lost Woods Entrance",
+						"access_rules": [
+							"^$canAccess|NorthFaronLostWoodsEntrance"
+						],
+						"children": [
+							{
+								"name": "South Castle Town Stone",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1659,
+										"y": 3016
+									}
+								],
+								"sections": [
+									{
+										"hosted_item": "nfwhowlingstone",
+										"access_rules": [
+											"{^$canAccess|NorthFaronLostWoodsEntrance, shadowcrystal}"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Faron Field",
+				"children": [
+					{
+						"name": "Faron Field",
+						"access_rules": [
+							"^$canAccess|FaronField"
+						],
+						"children": [
+							{
+								"name": "Faron Field Bridge Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2005,
+										"y": 2516
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot",
+											"[glitcheson], ^$canDoStorage"
+										]
+									}
+								]
+							},
+							{
+								"name": "Faron Field Tree Heart Piece",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2017,
+										"y": 2574
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boomerang",
+											"clawshot",
+											"[glitcheson], ballchain"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Faron Field Male Beetle",
+								"chest_unopened_img": "images/Items/Bug4Grayed.png",
+								"chest_opened_img": "images/Items/Bug4.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1951,
+										"y": 2594
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Faron Field Female Beetle",
+								"chest_unopened_img": "images/Items/Bug5Grayed.png",
+								"chest_opened_img": "images/Items/Bug5.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2128,
+										"y": 2432
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boomerang",
+											"clawshot",
+											"[glitcheson], ^$canDoStorage"
+										]
+									}
+								]
+							},
+							{
+								"name": "Faron Field Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2032,
+										"y": 2433
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteMDH, ^$canCompleteAllTwilight"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Faron Field Corner Grotto",
+						"access_rules": [
+							"^$canAccess|FaronFieldCornerGrotto"
+						],
+						"children": [
+							{
+								"name": "Faron Field Corner Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2126,
+										"y": 2733,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Left Chest",
+										"ref": "Faron Province/Submaps/Faron Field Corner Grotto/Faron Field Corner Grotto Left Chest/"
+									},
+									{
+										"name": "Right Chest",
+										"ref": "Faron Province/Submaps/Faron Field Corner Grotto/Faron Field Corner Grotto Right Chest/"
+									},
+									{
+										"name": "Rear Chest",
+										"ref": "Faron Province/Submaps/Faron Field Corner Grotto/Faron Field Corner Grotto Rear Chest/"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Sacred Grove",
+				"children": [
+					{
+						"name": "Lost Woods",
+						"access_rules": [
+							"^$canAccess|LostWoods"
+						],
+						"children": [
+							{
+								"name": "Lost Woods Lantern Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1340,
+										"y": 2855
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern, ^$canDefeatSkullKid",
+											"lantern, skipsacredgroveentranceon"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lost Woods Waterfall Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1250,
+										"y": 2940
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lost Woods Lower Battle Arena",
+						"access_rules": [
+							"^$canAccess|LostWoodsLowerBattleArena"
+						],
+						"children": [
+							{
+								"name": "Sacred Grove Spinner Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1418,
+										"y": 2933
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"spinner",
+											"[glitcheson], ^$canDoLJA"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lost Woods Boulder Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1437,
+										"y": 2931
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lost Woods Baba Serpent Grotto",
+						"access_rules": [
+							"^$canAccess|LostWoodsBabaSerpentGrotto"
+						],
+						"children": [
+							{
+								"name": "Baba Serpent Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1437,
+										"y": 2919,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Faron Province/Submaps/Lost Woods Baba Serpent Grotto/Sacred Grove Baba Serpent Grotto Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Sacred Grove Lower",
+						"access_rules": [
+							"^$canAccess|SacredGroveLower"
+						],
+						"children": [
+							{
+								"name": "Sacred Grove Male Snail",
+								"chest_unopened_img": "images/Items/Bug16Grayed.png",
+								"chest_opened_img": "images/Items/Bug16.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1527,
+										"y": 2948
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot",
+											"boomerang"
+										]
+									}
+								]
+							},
+							{
+								"name": "Sacred Grove Master Sword Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1519,
+										"y": 2817
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Sacred Grove Pedestal",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1508,
+										"y": 2790
+									}
+								],
+								"sections": [
+									{
+										"name": "Master Sword",
+										"access_rules": [
+											""
+										]
+									},
+									{
+										"name": "Shadow Crystal",
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Sacred Grove Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1508,
+										"y": 2913
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatShadowBeast"
+										],
+										"hosted_item": "sgportal"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Sacred Grove Past",
+						"access_rules": [
+							"^$canAccess|SacredGrovePast"
+						],
+						"children": [
+							{
+								"name": "Sacred Grove",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1508,
+										"y": 2947,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Past Owl Statue Chest",
+										"ref": "Faron Province/Submaps/Sacred Grove Past/Sacred Grove Past Owl Statue Chest/"
+									},
+									{
+										"name": "Female Snail",
+										"ref": "Faron Province/Submaps/Sacred Grove Past/Sacred Grove Female Snail/"
+									},
+									{
+										"name": "Temple of Time Owl Statue Poe",
+										"ref": "Faron Province/Submaps/Sacred Grove Past/Sacred Grove Temple of Time Owl Statue Poe/"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Submaps",
+				"children": [
+					{
+						"name": "Faron Woods Cave",
+						"access_rules": [
+							"^$canAccess|FaronWoodsCave"
+						],
+						"children": [
+							{
+								"name": "South Faron Cave Chest",
+								"map_locations": [
+									{
+										"map": "sfc",
+										"x": 9,
+										"y": 69
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Faron Field Corner Grotto",
+						"access_rules": [
+							"^$canAccess|FaronFieldCornerGrotto"
+						],
+						"children": [
+							{
+								"name": "Faron Field Corner Grotto Left Chest",
+								"map_locations": [
+									{
+										"map": "grotto21",
+										"x": 39,
+										"y": 13
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Faron Field Corner Grotto Right Chest",
+								"map_locations": [
+									{
+										"map": "grotto21",
+										"x": 121,
+										"y": 62
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Faron Field Corner Grotto Rear Chest",
+								"map_locations": [
+									{
+										"map": "grotto21",
+										"x": 68,
+										"y": 182
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lost Woods Baba Serpent Grotto",
+						"access_rules": [
+							"^$canAccess|LostWoodsBabaSerpentGrotto"
+						],
+						"children": [
+							{
+								"name": "Sacred Grove Baba Serpent Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto22",
+										"x": 71,
+										"y": 23
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBabaSerpent, ^$canKnockDownHangingBaba",
+											"[glitcheson], ^$canDefeatBabaSerpentGlitched, sword",
+											"[glitcheson], ^$canDefeatBabaSerpentGlitched, shadowcrystal",
+											"[glitcheson], ^$canDefeatBabaSerpentGlitched, slingshot",
+											"[glitcheson], ^$canDefeatBabaSerpentGlitched, ballchain",
+											"[glitcheson], ^$canDefeatBabaSerpentGlitched, ^$hasBombs"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Sacred Grove Past",
+						"access_rules": [
+							"^$canAccess|SacredGrovePast"
+						],
+						"children": [
+							{
+								"name": "Sacred Grove Past Owl Statue Chest",
+								"map_locations": [
+									{
+										"map": "psg",
+										"x": 69,
+										"y": 225
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"dominionrod",
+											"[glitcheson], shadowcrystal"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Sacred Grove Female Snail",
+								"chest_unopened_img": "images/Items/Bug17Grayed.png",
+								"chest_opened_img": "images/Items/Bug17.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "psg",
+										"x": 65,
+										"y": 200
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot",
+											"boomerang"
+										]
+									}
+								]
+							},
+							{
+								"name": "Sacred Grove Temple of Time Owl Statue Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "psg",
+										"x": 39,
+										"y": 212
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, dominionrod"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]

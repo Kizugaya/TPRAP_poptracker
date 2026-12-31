@@ -1,0 +1,932 @@
+[
+	{
+		"name": "Gerudo Province",
+		"children": [
+			{
+				"name": "Cave of Ordeals",
+				"children": [
+					{
+						"name": "Cave of Ordeals",
+						"map_locations": [
+							{
+								"map": "overworld",
+								"x": 214,
+								"y": 2502,
+								"shape": "trapezoid"
+							}
+						],
+						"sections": [
+							{
+								"name": "Floor 17 Poe",
+								"ref": "Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 1221/Cave of Ordeals Floor 17 Poe/"
+							},
+							{
+								"name": "Floor 33 Poe",
+								"ref": "Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 3241/Cave of Ordeals Floor 33 Poe/"
+							},
+							{
+								"name": "Floor 44 Poe",
+								"ref": "Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 4250/Cave of Ordeals Floor 44 Poe/"
+							},
+							{
+								"name": "Great Fairy Reward",
+								"ref": "Gerudo Province/Submaps/Gerudo Desert Cave of Ordeals Floors 4250/Cave of Ordeals Great Fairy Reward/"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Gerudo Desert",
+				"children": [
+					{
+						"name": "Gerudo Desert",
+						"access_rules": [
+							"^$canAccess|GerudoDesert"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert Peahat Ledge Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 877,
+										"y": 2500
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert East Canyon Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 892,
+										"y": 2356
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Lone Small Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 605,
+										"y": 2394
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert West Canyon Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 123,
+										"y": 2374
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot",
+											"[glitcheson], canDoLJA",
+											"[glitcheson], shadowcrystal, ^$hasBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert South Chest Behind Wooden Gates",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 645,
+										"y": 2632
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBulblin"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Owl Statue",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 423,
+										"y": 2547
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"access_rules": [
+											"powereddominionrod",
+											"[glitcheson], ^$canDoLJA"
+										]
+									},
+									{
+										"name": "Sky Character",
+										"access_rules": [
+											"powereddominionrod"
+										],
+										"visibility_rules": [
+											"skycharacterson"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Male Dayfly",
+								"chest_unopened_img": "images/Items/Bug2Grayed.png",
+								"chest_opened_img": "images/Items/Bug2.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 585,
+										"y": 2503
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Female Dayfly",
+								"chest_unopened_img": "images/Items/Bug3Grayed.png",
+								"chest_opened_img": "images/Items/Bug3.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 362,
+										"y": 2455
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert East Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1070,
+										"y": 2481
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Cave of Ordeals Plateau",
+						"access_rules": [
+							"^$canAccess|GerudoDesertCaveofOrdealsPlateau"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert Poe Above Cave of Ordeals",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 233,
+										"y": 2488
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"glitchesoff, shadowcrystal",
+											"[glitcheson], shadowcrystal, clawshot, ^$canDefeatShadowBeast"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 250,
+										"y": 2479
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatShadowBeast"
+										],
+										"hosted_item": "gdportal"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Basin",
+						"access_rules": [
+							"^$canAccess|GerudoDesertBasin"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert Northeast Chest Behind Gates",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 358,
+										"y": 1980
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBulblin"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Campfire North Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 268,
+										"y": 2074
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Campfire East Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 289,
+										"y": 2095
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBulblin"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Campfire West Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 248,
+										"y": 2095
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBulblin"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Northwest Chest Behind Gates",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 142,
+										"y": 2016
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBulblin"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert North East Ledge",
+						"access_rules": [
+							"^$canAccess|GerudoDesertNorthEastLedge"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert North Peahat Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 546,
+										"y": 2104
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"glitchesoff, shadowcrystal",
+											"[glitcheson], shadowcrystal, clawshot"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Outside Bulblin Camp",
+						"access_rules": [
+							"^$canAccess|GerudoDesertOutsideBulblinCamp"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert North Small Chest Before Bulblin Camp",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 287,
+										"y": 1910
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"glitchesoff",
+											"[glitcheson], ^$canDefeatBulblin"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside Bulblin Camp Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 189,
+										"y": 1896
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Golden Wolf",
+								"chest_unopened_img": "images/Items/GoldenWolfGrayed.png",
+								"chest_opened_img": "images/Items/GoldenWolf.png",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 238,
+										"y": 1913
+									}
+								],
+								"sections": [
+									{
+										"name": "(Lake Hylia Stone)",
+										"access_rules": [
+											"shadowcrystal, ^$canAccess|LakeHylia, lhhowlingstone"
+										]
+									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Skulltula Grotto",
+						"access_rules": [
+							"^$canAccess|GerudoDesertSkulltulaGrotto"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert Skulltula Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1090,
+										"y": 2501,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Gerudo Province/Submaps/Gerudo Desert Skulltula Grotto/Gerudo Desert Skulltula Grotto Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Rock Grotto",
+						"access_rules": [
+							"^$canAccess|GerudoDesertRockGrotto"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert Rock Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 562,
+										"y": 2084,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Lantern Chest",
+										"ref": "Gerudo Province/Submaps/Gerudo Desert Rock Grotto/Gerudo Desert Rock Grotto Lantern Chest/"
+									},
+									{
+										"name": "First Poe",
+										"ref": "Gerudo Province/Submaps/Gerudo Desert Rock Grotto/Gerudo Desert Rock Grotto First Poe/"
+									},
+									{
+										"name": "Second Poe",
+										"ref": "Gerudo Province/Submaps/Gerudo Desert Rock Grotto/Gerudo Desert Rock Grotto Second Poe/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Bulblin Camp",
+						"access_rules": [
+							"^$canAccess|BulblinCamp"
+						],
+						"children": [
+							{
+								"name": "Bulblin Camp First Chest Under Tower At Entrance",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 283,
+										"y": 1771
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Bulblin Camp Small Chest in Back of Camp",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 256,
+										"y": 1730
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Bulblin Camp Roasted Boar",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 301,
+										"y": 1706
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$hasDamagingItem"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Bulblin Camp Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 247,
+										"y": 1760
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, bckey",
+											"shadowcrystal, skiparbitersentranceon",
+											"[glitcheson], shadowcrystal, ^$canDoMapGlitch, sword"
+										]
+									}
+								]
+							},
+							{
+								"name": "Bulblin Guard Key",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 272,
+										"y": 1701
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBulblin"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Outside Arbiters Grounds",
+						"access_rules": [
+							"^$canAccess|OutsideArbitersGrounds"
+						],
+						"children": [
+							{
+								"name": "Outside Arbiters Grounds Lantern Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 270,
+										"y": 1594
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside Arbiters Grounds Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 227,
+										"y": 1594
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Mirror Chamber Upper",
+						"access_rules": [
+							"^$canAccess|MirrorChamberUpper"
+						],
+						"children": [
+							{
+								"name": "Mirror Chamber Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 247,
+										"y": 1528
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatShadowBeast"
+										],
+										"hosted_item": "mirrorportal"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Submaps",
+				"children": [
+					{
+						"name": "Gerudo Desert Cave of Ordeals Floors 1221",
+						"access_rules": [
+							"^$canAccess|GerudoDesertCaveofOrdealsFloors1221"
+						],
+						"children": [
+							{
+								"name": "Cave of Ordeals Floor 17 Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "coob17",
+										"x": 287,
+										"y": 221
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"spinner, shadowcrystal, ^$canDefeatHelmasaur, ^$canDefeatRat, ^$canDefeatChu, ^$canDefeatChuWorm, ^$canDefeatBubble, ^$canDefeatKeese, ^$canDefeatStalhound",
+											"[glitcheson], clawshot, ^$canDoLJA, shadowcrystal, ^$canDefeatHelmasaur, ^$canDefeatRat, ^$canDefeatChu, ^$canDefeatChuWorm, ^$canDefeatBubble, ^$canDefeatKeese, ^$canDefeatStalhound"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Cave of Ordeals Floors 3241",
+						"access_rules": [
+							"^$canAccess|GerudoDesertCaveofOrdealsFloors3241"
+						],
+						"children": [
+							{
+								"name": "Cave of Ordeals Floor 33 Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "coob33",
+										"x": 287,
+										"y": 221
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, powereddominionrod, ^$canDefeatBeamos, ^$canDefeatKeese, ^$canDefeatDodongo, ^$canDefeatBubble, ^$canDefeatRedeadKnight"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Cave of Ordeals Floors 4250",
+						"access_rules": [
+							"^$canAccess|GerudoDesertCaveofOrdealsFloors4250"
+						],
+						"children": [
+							{
+								"name": "Cave of Ordeals Floor 44 Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "coob44",
+										"x": 85,
+										"y": 221
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, doubleclawshot, ^$canDefeatArmos, ^$canDefeatBabaSerpent, ^$canDefeatLizalfos, ^$canDefeatDinalfos, bow",
+											"shadowcrystal, doubleclawshot, ^$canDefeatArmos, ^$canDefeatBabaSerpent, ^$canDefeatLizalfos, ^$canDefeatDinalfos, ballchain",
+											"[glitcheson], shadowcrystal, clawshot, ^$canDoLJA, ^$canDefeatArmos, ^$canDefeatBabaSerpent, ^$canDefeatLizalfos, ^$canDefeatDinalfos, bow",
+											"[glitcheson], shadowcrystal, clawshot, ^$canDoLJA, ^$canDefeatArmos, ^$canDefeatBabaSerpent, ^$canDefeatLizalfos, ^$canDefeatDinalfos, ballchain"
+										]
+									}
+								]
+							},
+							{
+								"name": "Cave of Ordeals Great Fairy Reward",
+								"map_locations": [
+									{
+										"map": "coob50",
+										"x": 284,
+										"y": 61
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatArmos, ^$canDefeatBokoblin, ^$canDefeatBabaSerpent, ^$canDefeatLizalfos, ^$canDefeatBulblin, ^$canDefeatDinalfos, ^$canDefeatPoe, ^$canDefeatRedeadKnight, ^$canDefeatChu, ^$canDefeatFreezard, ^$canDefeatChilfos, ^$canDefeatGhoulRat, ^$canDefeatRat, ^$canDefeatStalchild, ^$canDefeatAeralfos, ^$canDefeatDarknut"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Skulltula Grotto",
+						"access_rules": [
+							"^$canAccess|GerudoDesertSkulltulaGrotto"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert Skulltula Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto41",
+										"x": 57,
+										"y": 11
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatSkulltula"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Gerudo Desert Rock Grotto",
+						"access_rules": [
+							"^$canAccess|GerudoDesertRockGrotto"
+						],
+						"children": [
+							{
+								"name": "Gerudo Desert Rock Grotto Lantern Chest",
+								"map_locations": [
+									{
+										"map": "grotto30",
+										"x": 90,
+										"y": 16
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Rock Grotto First Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "grotto30",
+										"x": 43,
+										"y": 71
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Rock Grotto Second Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "grotto30",
+										"x": 80,
+										"y": 51
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]

@@ -1,0 +1,2109 @@
+[
+	{
+		"name": "Eldin Province",
+		"children": [
+			{
+				"name": "Death Mountain",
+				"children": [
+					{
+						"name": "Death Mountain Trail",
+						"access_rules": [
+							"^$canAccess|DeathMountainTrail"
+						],
+						"children": [
+							{
+								"name": "Death Mountain Alcove Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1675,
+										"y": 831
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"gmcompleted",
+											"clawshot",
+											"[glitcheson], ^$canDoLJA"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Death Mountain Trail Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1667,
+										"y": 893
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, gmcompleted, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Ordon Spring Stone",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1687,
+										"y": 835
+									}
+								],
+								"sections": [
+									{
+										"hosted_item": "dmhowlingstone",
+										"access_rules": [
+											"{^$canAccess|DeathMountainTrail, shadowcrystal}"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Death Mountain Volcano",
+						"access_rules": [
+							"^$canAccess|DeathMountainVolcano"
+						],
+						"children": [
+							{
+								"name": "Death Mountain Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1696,
+										"y": 762
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										],
+										"hosted_item": "dmportal"
+									}
+								]
+							},
+							{
+								"name": "Death Mountain Volcano Ledge",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1669,
+										"y": 760
+									}
+								],
+								"sections": [
+									{
+										"name": "Rupee 1",
+										"access_rules": [
+											"boots, ^$canDefeatGoron, ^$canCompleteEldinTwilight",
+											"boots, gmcompleted, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$hasShield, ^$canDefeatGoron, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$hasShield, gmcompleted, ^$canCompleteEldinTwilight"
+										]
+									},
+									{
+										"name": "Rupee 2",
+										"access_rules": [
+											"boots, ^$canDefeatGoron, ^$canCompleteEldinTwilight",
+											"boots, gmcompleted, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$hasShield, ^$canDefeatGoron, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$hasShield, gmcompleted, ^$canCompleteEldinTwilight"
+
+										]
+									},
+									{
+										"name": "Rupee 3",
+										"access_rules": [
+											"boots, ^$canDefeatGoron, ^$canCompleteEldinTwilight",
+											"boots, gmcompleted, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$hasShield, ^$canDefeatGoron, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$hasShield, gmcompleted, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Death Mountain Volcano Pipe Ledge Rock Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1686,
+										"y": 741
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatGoron, ^$canCompleteEldinTwilight",
+											"gmcompleted, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Hidden Village",
+				"children": [
+					{
+						"name": "Hidden Village",
+						"access_rules": [
+							"^$canAccess|HiddenVillage"
+						],
+						"children": [
+							{
+								"name": "Cats Hide and Seek Minigame",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1347,
+										"y": 448
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bow, shadowcrystal, clawshot, iliascharm, ^$canAccess|KakarikoRenadosSanctuary",
+											"[glitcheson], ^$canDoHiddenVillageGlitched, shadowcrystal, iliascharm, ^$canAccess|KakarikoRenadosSanctuary"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							},
+							{
+								"name": "Ilia Charm",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1353,
+										"y": 448
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bow, woodenstatue",
+											"[glitcheson], ^$canDoHiddenVillageGlitched, woodenstatue"
+										]
+									}
+								]
+							},
+							{
+								"name": "Hidden Village Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1342,
+										"y": 410
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bow, shadowcrystal, clawshot",
+											"^$canDoHiddenVillageGlitched, shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "North Castle Town Stone",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1367,
+										"y": 427
+									}
+								],
+								"sections": [
+									{
+										"hosted_item": "hvhowlingstone",
+										"access_rules": [
+											"{^$canAccess|HiddenVillage, shadowcrystal}"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Hidden Village Impaz House",
+						"access_rules": [
+							"^$canAccess|HiddenVillageImpazHouse"
+						],
+						"children": [
+							{
+								"name": "Impaz's House",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1351,
+										"y": 450,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Skybook From Impaz",
+										"ref": "Eldin Province/Submaps/Hidden Village Impaz House/Skybook From Impaz/"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Eldin Field",
+				"children": [
+					{
+						"name": "Kakariko Gorge",
+						"access_rules": [
+							"^$canAccess|KakarikoGorge"
+						],
+						"children": [
+							{
+								"name": "Kakariko Gorge Owl Statue",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1226,
+										"y": 1007
+									}
+								],
+								"sections": [
+									{
+										"name": "Sky Character",
+										"access_rules": [
+											"powereddominionrod"
+										],
+										"visibility_rules": [
+											"skycharacterson"
+										]
+									},
+									{
+										"name": "Chest",
+										"access_rules": [
+											"powereddominionrod",
+											"[glitcheson], ^$canDoLJA",
+											"[glitcheson], ^$canDoStorage",
+											"[glitcheson], ^$canDoEBMoonBoots"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Gorge Double Clawshot Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1151,
+										"y": 1081
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"doubleclawshot",
+											"[glitcheson], ^$canDoLJA",
+											"[glitcheson], shadowcrystal"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Kakariko Gorge Spire Heart Piece",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1162,
+										"y": 1087
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot",
+											"boomerang"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Kakariko Gorge Male Pill Bug",
+								"chest_unopened_img": "images/Items/Bug10Grayed.png",
+								"chest_opened_img": "images/Items/Bug10.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1233,
+										"y": 1114
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Gorge Female Pill Bug",
+								"chest_unopened_img": "images/Items/Bug11Grayed.png",
+								"chest_opened_img": "images/Items/Bug11.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1296,
+										"y": 1147
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Gorge Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1225,
+										"y": 1096
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteMDH, ^$canCompleteAllTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Gorge Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1236,
+										"y": 1114
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										],
+										"hosted_item": "kgportal"
+									}
+								]
+							},
+							{
+								"name": "Kakariko Gorge Owl Statue Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1200,
+										"y": 1028
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Gorge Spire Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1128,
+										"y": 1103
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Lantern Cave",
+						"access_rules": [
+							"^$canAccess|EldinLanternCave"
+						],
+						"children": [
+							{
+								"name": "Eldin Lantern Cave",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1240,
+										"y": 1172,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "First Chest",
+										"ref": "Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave First Chest/"
+									},
+									{
+										"name": "Second Chest",
+										"ref": "Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave Second Chest/"
+									},
+									{
+										"name": "Lantern Chest",
+										"ref": "Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave Lantern Chest/"
+									},
+									{
+										"name": "Poe",
+										"ref": "Eldin Province/Submaps/Eldin Lantern Cave/Eldin Lantern Cave Poe/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field",
+						"access_rules": [
+							"^$canAccess|EldinField"
+						],
+						"children": [
+							{
+								"name": "Eldin Field Bomb Rock Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1369,
+										"y": 902
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash",
+											"[glitcheson], ^$canDoMapGlitch, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$canDoEBMoonBoots, ^$canDoLJA, ^$canCompleteEldinTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Bridge of Eldin Owl Statue Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1494,
+										"y": 643
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"powereddominionrod",
+											"[glitcheson], ^$canDoLJA",
+											"[glitcheson], shadowcrystal, ^$canCompleteEldinTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Bridge of Eldin Owl Statue Sky Character",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1509,
+										"y": 515
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"powereddominionrod"
+										]
+									}
+								],
+								"visibility_rules": [
+									"skycharacterson"
+								]
+							},
+							{
+								"name": "Eldin Field Male Grasshopper",
+								"chest_unopened_img": "images/Items/Bug20Grayed.png",
+								"chest_opened_img": "images/Items/Bug20.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1427,
+										"y": 829
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Eldin Field Female Grasshopper",
+								"chest_unopened_img": "images/Items/Bug21Grayed.png",
+								"chest_opened_img": "images/Items/Bug21.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1228,
+										"y": 665
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Bridge of Eldin Male Phasmid",
+								"chest_unopened_img": "images/Items/Bug18Grayed.png",
+								"chest_opened_img": "images/Items/Bug18.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1520,
+										"y": 648
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, ^$canCompleteEldinTwilight",
+											"boomerang, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Bridge of Eldin Female Phasmid",
+								"chest_unopened_img": "images/Items/Bug19Grayed.png",
+								"chest_opened_img": "images/Items/Bug19.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1549,
+										"y": 486
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, ^$canCompleteEldinTwilight",
+											"boomerang, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Bridge of Eldin Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1517,
+										"y": 576
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatShadowBeast"
+										],
+										"hosted_item": "boeportal"
+									}
+								]
+							},
+							{
+								"name": "Bridge of Eldin Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1535,
+										"y": 490
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Near Castle Town",
+						"access_rules": [
+							"^$canAccess|EldinFieldNearCastleTown"
+						],
+						"children": [
+							{
+								"name": "Goron Springwater Rush",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1122,
+										"y": 809
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight, ^$canAccess|LowerKakarikoVillage, skipbridgedonationon",
+											"^$canCompleteEldinTwilight, ^$canAccess|LowerKakarikoVillage, canAccess|KakarikoMaloMart, $Not|reducedwalletsize",
+											"^$canCompleteEldinTwilight, ^$canAccess|LowerKakarikoVillage, canAccess|KakarikoMaloMart, mediumwallet"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Stockcave",
+						"children": [
+							{
+								"name": "Eldin Stockcave",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1559,
+										"y": 492,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Upper Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Lava Cave Upper/Eldin Stockcave Upper Chest/"
+									},
+									{
+										"name": "Lantern Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Lava Cave Lower/Eldin Stockcave Lantern Chest/"
+									},
+									{
+										"name": "Lowest Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Lava Cave Lower/Eldin Stockcave Lowest Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Bomskit Grotto",
+						"access_rules": [
+							"^$canAccess|EldinFieldBomskitGrotto"
+						],
+						"children": [
+							{
+								"name": "Eldin Field Bomskit Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1307,
+										"y": 767,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Left Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Bomskit Grotto/Eldin Field Bomskit Grotto Left Chest/"
+									},
+									{
+										"name": "Lantern Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Bomskit Grotto/Eldin Field Bomskit Grotto Lantern Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Water Bomb Fish Grotto",
+						"access_rules": [
+							"^$canAccess|EldinFieldWaterBombFishGrotto"
+						],
+						"children": [
+							{
+								"name": "Eldin Field Water Bomb Fish Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1482,
+										"y": 666,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Water Bomb Fish Grotto/Eldin Field Water Bomb Fish Grotto Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Stalfos Grotto",
+						"access_rules": [
+							"^$canAccess|EldinFieldStalfosGrotto"
+						],
+						"children": [
+							{
+								"name": "Eldin Field Stalfos Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1437,
+										"y": 317,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Left Small Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Stalfos Grotto/Eldin Field Stalfos Grotto Left Small Chest/"
+									},
+									{
+										"name": "Right Small Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Stalfos Grotto/Eldin Field Stalfos Grotto Right Small Chest/"
+									},
+									{
+										"name": "Stalfos Chest",
+										"ref": "Eldin Province/Submaps/Eldin Field Stalfos Grotto/Eldin Field Stalfos Grotto Stalfos Chest/"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Kakariko Village",
+				"children": [
+					{
+						"name": "Lower Kakariko Village",
+						"access_rules": [
+							"^$canAccess|LowerKakarikoVillage"
+						],
+						"children": [
+							{
+								"name": "Eldin Spring Underwater Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1578,
+										"y": 1199
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, boots",
+											"[glitcheson], ^$hasHeavyMod, ^$canSmash",
+											"[glitcheson], ^$hasHeavyMod, ^$canDoMapGlitch"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Kakariko Village Bomb Rock Spire Heart Piece",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1553,
+										"y": 1148
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$hasBombs, boomerang, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$canDoMapGlitch, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$canLaunchBombs, clawshot, ^$canCompleteEldinTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Kakariko Village Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1557,
+										"y": 1139
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										],
+										"hosted_item": "kvportal"
+									}
+								]
+							},
+							{
+								"name": "Kakariko Village Bell Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1579,
+										"y": 1127
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canLaunchBombs, ^$canCompleteEldinTwilight",
+											"[glitcheson], ^$canLaunchBombs, boomerang, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Eldin Spring Underwater Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1573,
+										"y": 1192
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs, ^$canCompleteEldinTwilight",
+											"zoraarmor, ^$canUseWaterBombs, ^$canCompleteEldinTwilight",
+											"[glitcheson], magicarmor, ^$canUseWaterBombs, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Village Spring Shortcut Box",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1546,
+										"y": 1169
+									}
+								],
+								"sections": [
+									{
+										"name": "Rupee 1",
+										"access_rules": [
+											"^$canSmash, ^$canCompleteEldinTwilight",
+											"[glitcheson], shadowcrystal, ^$canCompleteEldinTwilight"
+										]
+									},
+									{
+										"name": "Rupee 2",
+										"access_rules": [
+											"^$canSmash, ^$canCompleteEldinTwilight",
+											"[glitcheson], shadowcrystal, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Village Ant House Ledge Box Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1574,
+										"y": 1088
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boomerang, ^$canCompleteEldinTwilight",
+											"[glitcheson], shadowcrystal, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Village Hot Spring Ledge Box Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1554,
+										"y": 1066
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteEldinTwilight",
+											"boomerang, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Upper Kakariko Village",
+						"access_rules": [
+							"^$canAccess|UpperKakarikoVillage"
+						],
+						"children": [
+							{
+								"name": "Kakariko Village Bomb Shop Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1593,
+										"y": 1072
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Village Watchtower Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1561,
+										"y": 1051
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Watchtower Alcove Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1546,
+										"y": 1040
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, ^$canCompleteEldinTwilight",
+											"[glitcheson], shadowcrystal"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Top of Watchtower",
+						"access_rules": [
+							"^$canAccess|KakarikoTopofWatchtower"
+						],
+						"children": [
+							{
+								"name": "Talo Sharpshooting",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1556,
+										"y": 1042
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"gmcompleted, bow, ^$canCompleteEldinTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Renados Sanctuary",
+						"children": [
+							{
+								"name": "Renados Sanctuary",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1574,
+										"y": 1134,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Renados Letter",
+										"ref": "Eldin Province/Submaps/Kakariko Renados Sanctuary/Renados Letter/"
+									},
+									{
+										"name": "Ilia Memory Reward",
+										"ref": "Eldin Province/Submaps/Kakariko Renados Sanctuary/Ilia Memory Reward/"
+									},
+									{
+										"name": "Shad Dominion Rod",
+										"ref": "Eldin Province/Submaps/Kakariko Renados Sanctuary Basement/Shad Dominion Rod/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Malo Mart",
+						"access_rules": [
+							"^$canAccess|KakarikoMaloMart"
+						],
+						"children": [
+							{
+								"name": "Kakariko Village Malo Mart",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1557,
+										"y": 1103,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Hylian Shield",
+										"ref": "Eldin Province/Submaps/Kakariko Malo Mart/Kakariko Village Malo Mart Hylian Shield/"
+									},
+									{
+										"name": "Red Potion",
+										"ref": "Eldin Province/Submaps/Kakariko Malo Mart/Kakariko Village Malo Mart Red Potion/"
+									},
+									{
+										"name": "Wooden Shield",
+										"ref": "Eldin Province/Submaps/Kakariko Malo Mart/Kakariko Village Malo Mart Wooden Shield/"
+									},
+									{
+										"name": "Hawkeye",
+										"ref": "Eldin Province/Submaps/Kakariko Malo Mart/Kakariko Village Malo Mart Hawkeye/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Elde Inn",
+						"access_rules": [
+							"^$canAccess|KakarikoEldeInn"
+						],
+						"children": [
+							{
+								"name": "Kakariko Inn",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1558,
+										"y": 1086,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Eldin Province/Submaps/Kakariko Elde Inn/Kakariko Inn Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Bug House",
+						"access_rules": [
+							"^$canAccess|KakarikoBugHouse"
+						],
+						"children": [
+							{
+								"name": "Kakariko Bug House",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1568,
+										"y": 1081,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Kakariko Village Female Ant",
+										"ref": "Eldin Province/Submaps/Kakariko Bug House/Kakariko Village Female Ant/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Barnes Bomb Shop Lower",
+						"access_rules": [
+							"^$canAccess|KakarikoBarnesBombShopLower"
+						],
+						"children": [
+							{
+								"name": "Barnes' Shop",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1569,
+										"y": 1061,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Barnes Bomb Bag",
+										"ref": "Eldin Province/Submaps/Kakariko Barnes Bomb Shop Lower/Barnes Bomb Bag/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Watchtower",
+						"access_rules": [
+							"^$canAccess|KakarikoWatchtower"
+						],
+						"children": [
+							{
+								"name": "Watchtower",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1558,
+										"y": 1048,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Kakariko Watchtower Chest",
+										"ref": "Eldin Province/Submaps/Kakariko Watchtower/Kakariko Watchtower Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Graveyard",
+						"access_rules": [
+							"^$canAccess|KakarikoGraveyard"
+						],
+						"children": [
+							{
+								"name": "Kakariko Graveyard Lantern Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1660,
+										"y": 1127
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern"
+										]
+									}
+								]
+							},
+							{
+								"name": "Graveyard Spring",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1693,
+										"y": 1123
+									}
+								],
+								"sections": [
+									{
+										"name": "Rutelas Blessing",
+										"access_rules": [
+											"gatekeys, ^$canCompleteEldinTwilight"
+										],
+										"visibility_rules": [
+											"npcitemson"
+										]
+									},
+									{
+										"name": "Gift From Ralis",
+										"access_rules": [
+											"asheissketch, gatekeys, ^$canCompleteEldinTwilight"
+										],
+										"visibility_rules": [
+											"npcitemson"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Graveyard Male Ant",
+								"chest_unopened_img": "images/Items/Bug0Grayed.png",
+								"chest_opened_img": "images/Items/Bug0.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1665,
+										"y": 1118
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Graveyard Grave Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1637,
+										"y": 1127
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Graveyard Open Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1651,
+										"y": 1120
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Graveyard Golden Wolf",
+								"chest_unopened_img": "images/Items/GoldenWolfGrayed.png",
+								"chest_opened_img": "images/Items/GoldenWolf.png",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1670,
+										"y": 1123
+									}
+								],
+								"sections": [
+									{
+										"name": "(Snowpeak Mountain Stone)",
+										"access_rules": [
+											"shadowcrystal, ^$canAccess|SnowpeakClimbUpper, smhowlingstone"
+										]
+									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
+								]
+							},
+							{
+								"name": "Kakariko Graveyard Underwater Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1689,
+										"y": 1131
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs, gatekeys",
+											"zoraarmor, ^$canUseWaterBombs, gatekeys",
+											"[glitcheson], magicarmor, ^$canUseWaterBombs, gatekeys"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Submaps",
+				"children": [
+					{
+						"name": "Hidden Village Impaz House",
+						"access_rules": [
+							"^$canAccess|HiddenVillageImpazHouse"
+						],
+						"children": [
+							{
+								"name": "Skybook From Impaz",
+								"map_locations": [
+									{
+										"map": "ih",
+										"x": 30,
+										"y": 21
+									}
+								],
+								"sections": [
+									{
+										"access_rules":[
+											"^$canAccess|HiddenVillage, bow, dominionrod",
+											"[glitcheson], ^$canAccess|HiddenVillage, ^$canDoHiddenVillageGlitched, dominionrod"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Lantern Cave",
+						"access_rules": [
+							"^$canAccess|EldinLanternCave"
+						],
+						"children": [
+							{
+								"name": "Eldin Lantern Cave First Chest",
+								"map_locations": [
+									{
+										"map": "elc",
+										"x": 36,
+										"y": 36
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canBurnWebs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Eldin Lantern Cave Second Chest",
+								"map_locations": [
+									{
+										"map": "elc",
+										"x": 170,
+										"y": 104
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canBurnWebs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Eldin Lantern Cave Lantern Chest",
+								"map_locations": [
+									{
+										"map": "elc",
+										"x": 156,
+										"y": 6
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Eldin Lantern Cave Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "elc",
+										"x": 127,
+										"y": 23
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canBurnWebs"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Lava Cave Upper",
+						"access_rules": [
+							"^$canAccess|EldinFieldLavaCaveUpper"
+						],
+						"children": [
+							{
+								"name": "Eldin Stockcave Upper Chest",
+								"map_locations": [
+									{
+										"map": "es2f",
+										"x": 84,
+										"y": 13
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots",
+											"[glitcheson]"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Lava Cave Lower",
+						"access_rules": [
+							"^$canAccess|EldinFieldLavaCaveLower"
+						],
+						"children": [
+							{
+								"name": "Eldin Stockcave Lantern Chest",
+								"map_locations": [
+									{
+										"map": "es1f",
+										"x": 40,
+										"y": 18
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"glitchesoff, lantern",
+											"[glitcheson], clawshot, lantern",
+											"[glitcheson], ^$canDoLJA, lantern"
+										]
+									}
+								]
+							},
+							{
+								"name": "Eldin Stockcave Lowest Chest",
+								"map_locations": [
+									{
+										"map": "es1f",
+										"x": 43,
+										"y": 30
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"glitchesoff",
+											"[glitcheson], clawshot",
+											"[glitcheson], ^$canDoLJA"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Bomskit Grotto",
+						"access_rules": [
+							"^$canAccess|EldinFieldBomskitGrotto"
+						],
+						"children": [
+							{
+								"name": "Eldin Field Bomskit Grotto Left Chest",
+								"map_locations": [
+									{
+										"map": "grotto11",
+										"x": 16,
+										"y": 36
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBomskit"
+										]
+									}
+								]
+							},
+							{
+								"name": "Eldin Field Bomskit Grotto Lantern Chest",
+								"map_locations": [
+									{
+										"map": "grotto11",
+										"x": 56,
+										"y": 14
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBomskit, lantern"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Water Bomb Fish Grotto",
+						"access_rules": [
+							"^$canAccess|EldinFieldWaterBombFishGrotto"
+						],
+						"children": [
+							{
+								"name": "Eldin Field Water Bomb Fish Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto53",
+										"x": 28,
+										"y": 13
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Eldin Field Stalfos Grotto",
+						"access_rules": [
+							"^$canAccess|EldinFieldStalfosGrotto"
+						],
+						"children": [
+							{
+								"name": "Eldin Field Stalfos Grotto Left Small Chest",
+								"map_locations": [
+									{
+										"map": "grotto20",
+										"x": 11,
+										"y": 49
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Eldin Field Stalfos Grotto Right Small Chest",
+								"map_locations": [
+									{
+										"map": "grotto20",
+										"x": 62,
+										"y": 54
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Eldin Field Stalfos Grotto Stalfos Chest",
+								"map_locations": [
+									{
+										"map": "grotto20",
+										"x": 39,
+										"y": 10
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatStalfos"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Renados Sanctuary",
+						"access_rules": [
+							"^$canAccess|KakarikoRenadosSanctuary"
+						],
+						"children": [
+							{
+								"name": "Renados Letter",
+								"map_locations": [
+									{
+										"map": "ks1f",
+										"x": 20,
+										"y": 57
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"ttcompleted, ^$canCompleteEldinTwilight",
+											"$Not|iliaquestvanilla, ^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Ilia Memory Reward",
+								"map_locations": [
+									{
+										"map": "ks1f",
+										"x": 16,
+										"y": 62
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"iliascharm"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Renados Sanctuary Basement",
+						"access_rules": [
+							"^$canAccess|KakarikoRenadosSanctuaryBasement"
+						],
+						"children": [
+							{
+								"name": "Shad Dominion Rod",
+								"map_locations": [
+									{
+										"map": "ksb1",
+										"x": 33,
+										"y": 25
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"skybook, ^$canCompleteEldinTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Malo Mart",
+						"access_rules": [
+							"^$canAccess|KakarikoMaloMart"
+						],
+						"children": [
+							{
+								"name": "Kakariko Village Malo Mart Hylian Shield",
+								"map_locations": [
+									{
+										"map": "mmkb",
+										"x": 16,
+										"y": 37
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight, $Not|reducedwalletsize",
+											"^$canCompleteEldinTwilight, mediumwallet"
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							},
+							{
+								"name": "Kakariko Village Malo Mart Red Potion",
+								"map_locations": [
+									{
+										"map": "mmkb",
+										"x": 7,
+										"y": 37
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight, $Not|reducedwalletsize",
+											"^$canCompleteEldinTwilight, mediumwallet"
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							},
+							{
+								"name": "Kakariko Village Malo Mart Wooden Shield",
+								"map_locations": [
+									{
+										"map": "mmkb",
+										"x": 24,
+										"y": 37
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							},
+							{
+								"name": "Kakariko Village Malo Mart Hawkeye",
+								"map_locations": [
+									{
+										"map": "mmkb",
+										"x": 32,
+										"y": 37
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"gmcompleted, ^$canAccess|KakarikoTopofWatchtower, bow, ^$canCompleteEldinTwilight, $Not|reducedwalletsize",
+											"gmcompleted, ^$canAccess|KakarikoTopofWatchtower, bow, ^$canCompleteEldinTwilight, mediumwallet"
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Elde Inn",
+						"access_rules": [
+							"^$canAccess|KakarikoEldeInn"
+						],
+						"children": [
+							{
+								"name": "Kakariko Inn Chest",
+								"map_locations": [
+									{
+										"map": "ki1f",
+										"x": 121,
+										"y": 58
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Bug House",
+						"access_rules": [
+							"^$canAccess|KakarikoBugHouse"
+						],
+						"children": [
+							{
+								"name": "Kakariko Village Female Ant",
+								"chest_unopened_img": "images/Items/Bug1Grayed.png",
+								"chest_opened_img": "images/Items/Bug1.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "keh",
+										"x": 46,
+										"y": 21
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Barnes Bomb Shop Lower",
+						"access_rules": [
+							"^$canAccess|KakarikoBarnesBombShopLower"
+						],
+						"children": [
+							{
+								"name": "Barnes Bomb Bag",
+								"map_locations": [
+									{
+										"map": "bs",
+										"x": 47,
+										"y": 38
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteEldinTwilight, $Not|reducedwalletsize",
+											"^$canCompleteEldinTwilight, mediumwallet"
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Kakariko Watchtower",
+						"access_rules": [
+							"^$canAccess|KakarikoWatchtower"
+						],
+						"children": [
+							{
+								"name": "Kakariko Watchtower Chest",
+								"map_locations": [
+									{
+										"map": "kw1f",
+										"x": 10,
+										"y": 40
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]

@@ -13,6 +13,18 @@
 			"flags": [
 				"ap"
 			]
+		},
+		"z_1_archi_mid": {
+			"display_name": "Mid Resolution Archipelago Tracker",
+			"flags": [
+				"ap"
+			]
+		},
+		"z_2_archi_smol": {
+			"display_name": "Low Resolution Archipelago Tracker",
+			"flags": [
+				"ap"
+			]
 		}
 	}
 }

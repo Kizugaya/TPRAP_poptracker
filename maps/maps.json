@@ -4,16 +4,15 @@
 		"location_size": 192,
 		"location_border_thickness": 2,
 		"location_shape": "rect",
-		"img": "images/Overworld/Full Map Big.png"
+		"img": "images/Overworld/Full Map.png"
 	},
 	{
 		"name": "overworldfull",
 		"location_size": 192,
 		"location_border_thickness": 2,
 		"location_shape": "rect",
-		"img": "images/Overworld/Full Map Big.png"
+		"img": "images/Overworld/Full Map.png"
 	},
-
 	{
 		"name": "sfc",
 		"location_size": 32,

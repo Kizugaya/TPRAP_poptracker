@@ -1,0 +1,4323 @@
+[
+	{
+		"name": "Lanayru Province",
+		"children": [
+			{
+				"name": "Castle Town",
+				"children": [
+					{
+						"name": "Castle Town West",
+						"access_rules": [
+							"^$canAccess|CastleTownWest"
+						],
+						"children": [
+							{
+								"name": "Charlo Donation Blessing",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1876,
+										"y": 1620
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, $Not|reducedwalletsize",
+											"^$canCompleteLanayruTwilight, mediumwallet"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town STAR Game",
+						"access_rules": [
+							"^$canAccess|CastleTownSTARGame"
+						],
+						"children": [
+							{
+								"name": "STAR Tent",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1874,
+										"y": 1656,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Prize 1",
+										"ref": "Lanayru Province/Submaps/Castle Town STAR Game/STAR/Prize 1"
+									},
+									{
+										"name": "Prize 2",
+										"ref": "Lanayru Province/Submaps/Castle Town STAR Game/STAR/Prize 2"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Goron House",
+						"access_rules": [
+							"^$canAccess|CastleTownGoronHouse"
+						],
+						"children": [
+							{
+								"name": "Castle Town Goron Shop",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1910,
+										"y": 1685,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Hylian Shield",
+										"ref": "Lanayru Province/Submaps/Castle Town Goron House/Castle Town Goron Shop Hylian Shield/"
+									},
+									{
+										"name": "Red Potion",
+										"ref": "Lanayru Province/Submaps/Castle Town Goron House/Castle Town Goron Shop Red Potion/"
+									},
+									{
+										"name": "Lantern Oil",
+										"ref": "Lanayru Province/Submaps/Castle Town Goron House/Castle Town Goron Shop Lantern Oil/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Goron House Balcony",
+						"access_rules": [
+							"^$canAccess|CastleTownGoronHouseBalcony"
+						],
+						"children": [
+							{
+								"name": "Castle Town Goron Shop Arrow Refill",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1910,
+										"y": 1676
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Malo Mart",
+						"access_rules": [
+							"^$canAccess|CastleTownMaloMart"
+						],
+						"children": [
+							{
+								"name": "Castle Town Malo Mart",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1953,
+										"y": 1665,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Magic Armor",
+										"ref": "Lanayru Province/Submaps/Castle Town Malo Mart/Castle Town Malo Mart Magic Armor/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town North Behind First Door",
+						"access_rules": [
+							"^$canAccess|CastleTownNorthBehindFirstDoor"
+						],
+						"children": [
+							{
+								"name": "North Castle Town Golden Wolf",
+								"chest_unopened_img": "images/Items/GoldenWolfGrayed.png",
+								"chest_opened_img": "images/Items/GoldenWolf.png",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1932,
+										"y": 1526
+									}
+								],
+								"sections": [
+									{
+										"name": "(Hidden Village Stone)",
+										"access_rules": [
+											"shadowcrystal, ^$canAccess|HiddenVillage, ^$canCompleteMDH, ^$canCompleteLanayruTwilight, hvhowlingstone"
+										]
+									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Doctors Office Balcony",
+						"access_rules": [
+							"^$canAccess|CastleTownDoctorsOfficeBalcony"
+						],
+						"children": [
+							{
+								"name": "Doctors Office Balcony Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2011,
+										"y": 1619
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Doctors Office Lower",
+						"access_rules": [
+							"^$canAccess|CastleTownDoctorsOfficeLower"
+						],
+						"children": [
+							{
+								"name": "Castle Town Doctors Office Lower",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2019,
+										"y": 1612,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Medicine Scent",
+										"ref": "Lanayru Province/Submaps/Castle Town Doctors Office Lower/Medicine Scent/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Agithas House",
+						"access_rules": [
+							"^$canAccess|CastleTownAgithasHouse"
+						],
+						"children": [
+							{
+								"name": "Agitha",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1881,
+										"y": 1701,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Male Ant Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Ant Reward/"
+									},
+									{
+										"name": "Female Ant Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Ant Reward/"
+									},
+									{
+										"name": "Male Dayfly Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Dayfly Reward/"
+									},
+									{
+										"name": "Female Dayfly Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Dayfly Reward/"
+									},
+									{
+										"name": "Male Beetle Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Beetle Reward/"
+									},
+									{
+										"name": "Female Beetle Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Beetle Reward/"
+									},
+									{
+										"name": "Male Mantis Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Mantis Reward/"
+									},
+									{
+										"name": "Female Mantis Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Mantis Reward/"
+									},
+									{
+										"name": "Male Stag Beetle Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Stag Beetle Reward/"
+									},
+									{
+										"name": "Female Stag Beetle Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Stag Beetle Reward/"
+									},
+									{
+										"name": "Male Pill Bug Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Pill Bug Reward/"
+									},
+									{
+										"name": "Female Pill Bug Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Pill Bug Reward/"
+									},
+									{
+										"name": "Male Butterfly Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Butterfly Reward/"
+									},
+									{
+										"name": "Female Butterfly Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Butterfly Reward/"
+									},
+									{
+										"name": "Male Ladybug Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Ladybug Reward/"
+									},
+									{
+										"name": "Female Ladybug Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Ladybug Reward/"
+									},
+									{
+										"name": "Male Snail Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Snail Reward/"
+									},
+									{
+										"name": "Female Snail Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Snail Reward/"
+									},
+									{
+										"name": "Male Phasmid Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Phasmid Reward/"
+									},
+									{
+										"name": "Female Phasmid Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Phasmid Reward/"
+									},
+									{
+										"name": "Male Grasshopper Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Grasshopper Reward/"
+									},
+									{
+										"name": "Female Grasshopper Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Grasshopper Reward/"
+									},
+									{
+										"name": "Male Dragonfly Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Male Dragonfly Reward/"
+									},
+									{
+										"name": "Female Dragonfly Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Agithas House/Agitha Female Dragonfly Reward/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Jovanis House",
+						"access_rules": [
+							"^$canAccess|CastleTownJovanisHouse"
+						],
+						"children": [
+							{
+								"name": "Jovani",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1985,
+										"y": 1665,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "20 Poe Soul Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Jovanis House/Jovani/20 Poe Soul Reward"
+									},
+									{
+										"name": "60 Poe Soul Reward",
+										"ref": "Lanayru Province/Submaps/Castle Town Jovanis House/Jovani/60 Poe Soul Reward"
+									},
+									{
+										"name": "House Poe",
+										"ref": "Lanayru Province/Submaps/Castle Town Jovanis House/Jovani House Poe/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Telmas Bar",
+						"access_rules": [
+							"^$canAccess|CastleTownTelmasBar"
+						],
+						"children": [
+							{
+								"name": "Castle Town Telmas Bar",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1967,
+										"y": 1695,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Telma Invoice",
+										"ref": "Lanayru Province/Submaps/Castle Town Telmas Bar/Telma Invoice/"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Lanayru Field",
+				"children": [
+					{
+						"name": "Lanayru Field",
+						"access_rules": [
+							"^$canAccess|LanayruField"
+						],
+						"children": [
+							{
+								"name": "Lanayru Field Behind Gate Underwater Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1997,
+										"y": 1195
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots",
+											"[glitcheson], ^$hasHeavyMod"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field Male Stag Beetle",
+								"chest_unopened_img": "images/Items/Bug8Grayed.png",
+								"chest_opened_img": "images/Items/Bug8.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1793,
+										"y": 1060
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, ^$canCompleteLanayruTwilight",
+											"boomerang, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field Female Stag Beetle",
+								"chest_unopened_img": "images/Items/Bug9Grayed.png",
+								"chest_opened_img": "images/Items/Bug9.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1965,
+										"y": 827
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, ^$canCompleteLanayruTwilight",
+											"boomerang, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field Bridge Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2012,
+										"y": 1065
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteMDH, ^$canCompleteAllTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field North Spinner Track Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1637,
+										"y": 1057
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field North Underwater Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2004,
+										"y": 965
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field South Underwater Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2021,
+										"y": 1102
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field Tree Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1675,
+										"y": 1049
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Hyrule Field Near Spinner Rails",
+						"access_rules": [
+							"^$canAccess|HyruleFieldNearSpinnerRails"
+						],
+						"children": [
+							{
+								"name": "Lanayru Field Spinner Track Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1467,
+										"y": 1374
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"glitchesoff, spinner",
+											"[glitcheson], ^$canDoMapGlitch",
+											"glitchesoff, ^$canSmash, spinner"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Lanayru Ice Puzzle Cave",
+						"access_rules": [
+							"^$canAccess|LanayruIcePuzzleCave"
+						],
+						"children": [
+							{
+								"name": "Lanayru Ice Block Puzzle Cave",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1979,
+										"y": 816,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Lanayru Province/Submaps/Lanayru Ice Puzzle Cave/Lanayru Ice Block Puzzle Cave Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lanayru Field Skulltula Grotto",
+						"access_rules": [
+							"^$canAccess|LanayruFieldSkulltulaGrotto"
+						],
+						"children": [
+							{
+								"name": "Lanayru Field Skulltula Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1986,
+										"y": 866,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Lanayru Province/Submaps/Lanayru Field Skulltula Grotto/Lanayru Field Skulltula Grotto Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lanayru Field Poe Grotto",
+						"access_rules": [
+							"^$canAccess|LanayruFieldPoeGrotto"
+						],
+						"children": [
+							{
+								"name": "Lanayru Field Poe Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1719,
+										"y": 1076,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Left Poe",
+										"ref": "Lanayru Province/Submaps/Lanayru Field Poe Grotto/Lanayru Field Poe Grotto Left Poe/"
+									},
+									{
+										"name": "Right Poe",
+										"ref": "Lanayru Province/Submaps/Lanayru Field Poe Grotto/Lanayru Field Poe Grotto Right Poe/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Outside Castle Town West",
+						"access_rules": [
+							"^$canAccess|OutsideCastleTownWest"
+						],
+						"children": [
+							{
+								"name": "Hyrule Field Amphitheater Owl Statue Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1573,
+										"y": 1776
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"powereddominionrod",
+											"[glitcheson], ^$canDoLJA",
+											"[glitcheson], ^$canDoMapGlitch",
+											"[glitcheson], ^$canDoEBMoonBoots"
+										]
+									}
+								]
+							},
+							{
+								"name": "Hyrule Field Amphitheater Owl Statue Sky Character",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1543,
+										"y": 1752
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"powereddominionrod"
+										]
+									}
+								],
+								"visibility_rules": [
+									"skycharacterson"
+								]
+							},
+							{
+								"name": "West Hyrule Field Male Butterfly",
+								"chest_unopened_img": "images/Items/Bug12Grayed.png",
+								"chest_opened_img": "images/Items/Bug12.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1621,
+										"y": 1709
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "West Hyrule Field Female Butterfly",
+								"chest_unopened_img": "images/Items/Bug13Grayed.png",
+								"chest_opened_img": "images/Items/Bug13.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1580,
+										"y": 1494
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, ^$canCompleteLanayruTwilight",
+											"boomerang, ^$canCompleteLanayruTwilight",
+											"glitchesoff, ^$canAccess|OutsideCastleTownWestGrottoLedge, ^$canCompleteLanayruTwilight",
+											"[glitcheson], ^$canDoMapGlitch, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Hyrule Field Amphitheater Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1557,
+										"y": 1763
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "West Hyrule Field Golden Wolf",
+								"chest_unopened_img": "images/Items/GoldenWolfGrayed.png",
+								"chest_opened_img": "images/Items/GoldenWolf.png",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1706,
+										"y": 1559
+									}
+								],
+								"sections": [
+									{
+										"name": "(Upper Zora's River Stone)",
+										"access_rules": [
+											"shadowcrystal, ^$canAccess|UpperZorasRiver, uzrhowlingstone"
+										]
+									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
+								]
+							},
+							{
+								"name": "Castle Town Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1710,
+										"y": 1627
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										],
+										"hosted_item": "ctportal"
+									}
+								]
+							},
+							{
+								"name": "West Hyrule Field Northern Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1686,
+										"y": 1400
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "West Hyrule Field Southern Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1675,
+										"y": 1490
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Outside Castle Town West Helmasaur Grotto",
+						"access_rules": [
+							"^$canAccess|OutsideCastleTownWestHelmasaurGrotto"
+						],
+						"children": [
+							{
+								"name": "West Hyrule Field Helmasaur Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1563,
+										"y": 1533,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Lanayru Province/Submaps/Outside Castle Town West Helmasaur Grotto/West Hyrule Field Helmasaur Grotto Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Outside Castle Town East",
+						"access_rules": [
+							"^$canAccess|OutsideCastleTownEast"
+						],
+						"children": [
+							{
+								"name": "East Castle Town Bridge Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2075,
+										"y": 1627
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Outside Castle Town South",
+						"access_rules": [
+							"^$canAccess|OutsideCastleTownSouth"
+						],
+						"children": [
+							{
+								"name": "Outside South Castle Town Tightrope Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1905,
+										"y": 1792
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside South Castle Town Fountain Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1932,
+										"y": 1817
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"spinner, clawshot",
+											"[glitcheson], ^$canDoMapGlitch, ^$hasBottle",
+											"[glitcheson], ^$canDoMoonBoots",
+											"[glitcheson], ^$canDoBSMoonBoots",
+											"[glitcheson], ^$canDoLJA",
+											"[glitcheson], sword, hiddenskill:3",
+											"[glitcheson], sword, ^$hasBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside South Castle Town Double Clawshot Chasm Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1851,
+										"y": 1863
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"doubleclawshot",
+											"[glitcheson], sword, damagevanilla",
+											"[glitcheson], sword, damagedouble",
+											"[glitcheson], sword, ^$canUseBottledFairy",
+											"[glitcheson], ^$hasBombs, ^$Not|ohko",
+											"[glitcheson], ^$hasBombs, ^$canUseBottledFairy",
+											"[glitcheson], spinner",
+											"[glitcheson], shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Wooden Statue",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1930,
+										"y": 1927
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canAccess|CastleTownDoctorsOfficeLower, shadowcrystal, ^$canAccess|CastleTownSouth, ^$canCompleteLanayruTwilight, medicinescent"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside South Castle Town Male Ladybug",
+								"chest_unopened_img": "images/Items/Bug14Grayed.png",
+								"chest_opened_img": "images/Items/Bug14.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2012,
+										"y": 1871
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside South Castle Town Female Ladybug",
+								"chest_unopened_img": "images/Items/Bug15Grayed.png",
+								"chest_opened_img": "images/Items/Bug15.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1893,
+										"y": 1844
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside South Castle Town Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1905,
+										"y": 1818
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside South Castle Town Golden Wolf",
+								"chest_unopened_img": "images/Items/GoldenWolfGrayed.png",
+								"chest_opened_img": "images/Items/GoldenWolf.png",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1882,
+										"y": 1815
+									}
+								],
+								"sections": [
+									{
+										"name": "(North Faron Woods Stone)",
+										"access_rules": [
+											"shadowcrystal, ^$canAccess|NorthFaronWoods, nfwhowlingstone"
+										]
+									}
+								],
+								"visibility_rules": [
+									"hiddenskillson"
+								]
+							},
+							{
+								"name": "Outside South Castle Town Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2000,
+										"y": 1810
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Outside Castle Town South Tektite Grotto",
+						"access_rules": [
+							"^$canAccess|OutsideCastleTownSouthTektiteGrotto"
+						],
+						"children": [
+							{
+								"name": "Outside South Castle Town Tektite Grotto ",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2025,
+										"y": 1867,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Lanayru Province/Submaps/Outside Castle Town South Tektite Grotto/Outside South Castle Town Tektite Grotto Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Bridge",
+						"access_rules": [
+							"^$canAccess|LakeHyliaBridge"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Bridge Vines Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1387,
+										"y": 1876
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Bridge Owl Statue",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1403,
+										"y": 1730
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"access_rules": [
+											"powereddominionrod, clawshot",
+											"[glitcheson], ^$canDoMapGlitch, ^$canCompleteLanayruTwilight"
+										]
+									},
+									{
+										"name": "Sky Character",
+										"access_rules": [
+											"powereddominionrod, clawshot",
+											"[glitcheson], powereddominionrod, ^$canDoMapGlitch, ^$canCompleteLanayruTwilight"
+										],
+										"visibility_rules": [
+											"skycharacterson"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Bridge Male Mantis",
+								"chest_unopened_img": "images/Items/Bug6Grayed.png",
+								"chest_opened_img": "images/Items/Bug6.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1401,
+										"y": 1881
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, ^$canCompleteLanayruTwilight",
+											"boomerang, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Bridge Female Mantis",
+								"chest_unopened_img": "images/Items/Bug7Grayed.png",
+								"chest_opened_img": "images/Items/Bug7.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1456,
+										"y": 2238
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, ^$canCompleteLanayruTwilight",
+											"boomerang, ^$canCompleteLanayruTwilight",
+											"[glitcheson], ^$canDoStorage, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Bridge Faron Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1594,
+										"y": 2236
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Bridge Owl Statue Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1457,
+										"y": 1778
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field South Spinner Track Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1387,
+										"y": 1567
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Bridge Grotto Ledge",
+						"access_rules": [
+							"^$canAccess|LakeHyliaBridgeGrottoLedge"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Bridge Cliff Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1542,
+										"y": 2315
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Bridge Cliff Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1541,
+										"y": 2329
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteMDH, shadowcrystal, ^$canCompleteAllTwilight"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Bridge Bubble Grotto",
+						"access_rules": [
+							"^$canAccess|LakeHyliaBridgeBubbleGrotto"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Bridge Bubble Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1528,
+										"y": 2315,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Bridge Bubble Grotto/Lake Hylia Bridge Bubble Grotto Chest/"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Lake Hylia",
+				"children": [
+					{
+						"name": "Lake Hylia",
+						"access_rules": [
+							"^$canAccess|LakeHylia"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Underwater Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1349,
+										"y": 2240
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canCompleteLanayruTwilight",
+											"[glitcheson], ^$hasHeavyMod, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Auru Gift To Fyer",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1104,
+										"y": 2238
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							},
+							{
+								"name": "Lake Hylia Alcove Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1357,
+										"y": 2274
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Dock Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1635,
+										"y": 2093
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Tower Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1104,
+										"y": 2253
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Plumm Fruit Balloon Minigame",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1590,
+										"y": 2017
+									},
+									{
+										"map": "overworld",
+										"x": 1197,
+										"y": 2141
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							},
+							{
+								"name": "Lake Hylia Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1288,
+										"y": 2147
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										],
+										"hosted_item": "lhportal"
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Left Underwater Pillar Rupee",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1378,
+										"y": 2020
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, zoraarmor, ",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$canDoAirRefill"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Right Underwater Pillar Rupee",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1411,
+										"y": 1987
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$canDoAirRefill"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Right Underwater Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1411,
+										"y": 2020
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, zoraarmor, boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$canDoAirRefill"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Hylia Left Underwater Boulder Rupee",
+								"visibility_rules": [
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1378,
+										"y": 1987
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, zoraarmor, boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$canDoAirRefill"
+										]
+									}
+								]
+							},
+							{
+								"name": "Gerudo Desert Stone",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1235,
+										"y": 2216
+									}
+								],
+								"sections": [
+									{
+										"hosted_item": "lhhowlingstone",
+										"access_rules": [
+											"{shadowcrystal}"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Flight By Fowl",
+						"access_rules": [
+							"^$canAccess|LakeHyliaFlightByFowl"
+						],
+						"children": [
+							{
+								"name": "Outside Lanayru Spring Left Statue Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1427,
+										"y": 2129
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Outside Lanayru Spring Right Statue Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1445,
+										"y": 2129
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Flight By Fowl",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1275,
+										"y": 2029
+									}
+								],
+								"sections": [
+									{
+										"name": "Top Platform Reward",
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									},
+									{
+										"name": "Second Platform Chest",
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										],
+										"visibility_rules": [
+											"heartpieceson"
+										]
+									},
+									{
+										"name": "Third Platform Chest",
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									},
+									{
+										"name": "Fourth Platform Chest",
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									},
+									{
+										"name": "Fifth Platform Chest",
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Flight By Fowl Ledge Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1183,
+										"y": 1839
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Isle of Riches Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1253,
+										"y": 2029
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Lanayru Spring",
+						"access_rules": [
+							"^$canAccess|LakeHyliaLanayruSpring"
+						],
+						"children": [
+							{
+								"name": "Lanayru Spring",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1436,
+										"y": 2159,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Underwater Left Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Underwater Left Chest/"
+									},
+									{
+										"name": "Underwater Right Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Underwater Right Chest/"
+									},
+									{
+										"name": "Back Room Left Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Back Room Left Chest/"
+									},
+									{
+										"name": "Back Room Right Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Back Room Right Chest/"
+									},
+									{
+										"name": "Back Room Lantern Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Back Room Lantern Chest/"
+									},
+									{
+										"name": "East Double Clawshot Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring East Double Clawshot Chest/"
+									},
+									{
+										"name": "West Double Clawshot Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring West Double Clawshot Chest/"
+									},
+									{
+										"name": "Lanayru Spring Upper Underwater Boulder Rupee",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Upper Underwater Boulder Rupee/"
+									},
+									{
+										"name": "Lanayru Spring Lower Underwater Boulder Rupee",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Lanayru Spring/Lanayru Spring Lower Underwater Boulder Rupee/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Long Cave",
+						"access_rules": [
+							"^$canAccess|LakeHyliaLongCave"
+						],
+						"children": [
+							{
+								"name": "Lake Lantern Cave",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1287,
+										"y": 2277,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "First Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave First Chest/"
+									},
+									{
+										"name": "Second Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Second Chest/"
+									},
+									{
+										"name": "Third Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Third Chest/"
+									},
+									{
+										"name": "Fourth Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Fourth Chest/"
+									},
+									{
+										"name": "Fifth Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Fifth Chest/"
+									},
+									{
+										"name": "Sixth Chest - Lantern",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Sixth Chest - Lantern/"
+									},
+									{
+										"name": "Seventh Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Seventh Chest/"
+									},
+									{
+										"name": "Eighth Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Eighth Chest/"
+									},
+									{
+										"name": "Ninth Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Ninth Chest/"
+									},
+									{
+										"name": "Tenth Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Tenth Chest/"
+									},
+									{
+										"name": "Eleventh Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Eleventh Chest/"
+									},
+									{
+										"name": "Twelfth Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Twelfth Chest/"
+									},
+									{
+										"name": "Thirteenth Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Thirteenth Chest/"
+									},
+									{
+										"name": "Fourteenth Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Fourteenth Chest/"
+									},
+									{
+										"name": "End Lantern Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave End Lantern Chest/"
+									},
+									{
+										"name": "First Poe",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave First Poe/"
+									},
+									{
+										"name": "Second Poe",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Second Poe/"
+									},
+									{
+										"name": "Final Poe",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Long Cave/Lake Lantern Cave Final Poe/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Shell Blade Grotto",
+						"access_rules": [
+							"^$canAccess|LakeHyliaShellBladeGrotto"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Shell Blade Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1170,
+										"y": 1826,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Shell Blade Grotto/Lake Hylia Shell Blade Grotto Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Water Toadpoli Grotto",
+						"access_rules": [
+							"^$canAccess|LakeHyliaWaterToadpoliGrotto"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Water Toadpoli Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1245,
+										"y": 2256,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Lanayru Province/Submaps/Lake Hylia Water Toadpoli Grotto/Lake Hylia Water Toadpoli Grotto Chest/"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Zoras Domain",
+				"children": [
+					{
+						"name": "Upper Zoras River",
+						"access_rules": [
+							"^$canAccess|UpperZorasRiver"
+						],
+						"children": [
+							{
+								"name": "Upper Zoras River Female Dragonfly",
+								"chest_unopened_img": "images/Items/Bug23Grayed.png",
+								"chest_opened_img": "images/Items/Bug23.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2469,
+										"y": 362
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Upper Zoras River Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2411,
+										"y": 415
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Upper Zoras River Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2451,
+										"y": 325
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatShadowBeast"
+										],
+										"hosted_item": "uzrportal"
+									}
+								]
+							},
+							{
+								"name": "Upper Zoras River East Underwater Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2444,
+										"y": 423
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$hasHeavyMod, ^$canUseWaterBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Upper Zoras River Central Underwater Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2413,
+										"y": 359
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$hasHeavyMod, ^$canUseWaterBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Upper Zoras River West Underwater Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2384,
+										"y": 391
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$hasHeavyMod, ^$canUseWaterBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Upper Zoras River Ledge Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2403,
+										"y": 330
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "West Castle Town Stone",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2429,
+										"y": 347
+									}
+								],
+								"sections": [
+									{
+										"hosted_item": "uzrhowlingstone",
+										"access_rules": [
+											"{shadowcrystal}"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Upper Zoras River Izas House",
+						"access_rules": [
+							"^$canAccess|UpperZorasRiverIzasHouse"
+						],
+						"children": [
+							{
+								"name": "Iza",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2483,
+										"y": 351
+									}
+								],
+								"sections": [
+									{
+										"name": "Helping Hand",
+										"access_rules": [
+											"^$canAccess|UpperZorasRiver, sword, bow, ^$canCompleteLanayruTwilight",
+											"^$canAccess|UpperZorasRiver, ^$canDefeatShadowBeast, transformanywhereon, bow, ^$canCompleteLanayruTwilight"
+										],
+										"visibility_rules": [
+											"npcitemson"
+										]
+									},
+									{
+										"name": "Raging Rapids Minigame",
+										"access_rules": [
+											"^$canAccess|UpperZorasRiver, sword, bow, ^$canCompleteLanayruTwilight",
+											"^$canAccess|UpperZorasRiver, ^$canDefeatShadowBeast, transformanywhereon, bow, ^$canCompleteLanayruTwilight"
+										],
+										"visibility_rules": [
+											"npcitemson"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Fishing Hole",
+						"access_rules": [
+							"^$canAccess|FishingHole"
+						],
+						"children": [
+							{
+								"name": "Fishing Hole Bottle",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2488,
+										"y": 151
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"fishingrod"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Fishing Hole Piece of Heart",
+						"access_rules": [
+							"^$canAccess|FishingHolePieceofHeart"
+						],
+						"children": [
+							{
+								"name": "Fishing Hole Heart Piece",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2379,
+										"y": 152
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Zoras Domain",
+						"access_rules": [
+							"^$canAccess|ZorasDomain"
+						],
+						"children": [
+							{
+								"name": "Zoras Domain Chest By Mother and Child Isles",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2023,
+										"y": 248
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canWarpMeteor"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Chest Behind Waterfall",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2035,
+										"y": 245
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canWarpMeteor",
+											"[glitcheson], ^$canCompleteLanayruTwilight",
+											"[glitcheson], ^$canDoBSMoonBoots",
+											"[glitcheson], spinner",
+											"[glitcheson], ^$hasBombs, sword",
+											"[glitcheson], ^$canDoLJA"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Male Dragonfly",
+								"chest_unopened_img": "images/Items/Bug22Grayed.png",
+								"chest_opened_img": "images/Items/Bug22.png",
+								"visibility_rules": [
+									"bugson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2032,
+										"y": 305
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Mother and Child Isle Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2038,
+										"y": 262
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Waterfall Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1986,
+										"y": 199
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Behind Waterfall Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2006,
+										"y": 208
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Central Underwater Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1990,
+										"y": 277
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod, ^$canUseWaterBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain North Underwater Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1991,
+										"y": 211
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, boots, ^$canUseWaterBombs",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod, ^$canUseWaterBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Shortcut Ledge Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1956,
+										"y": 248
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Top Ledge Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1961,
+										"y": 210
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Vine Ledge Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1965,
+										"y": 240
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Waterfall Ledge Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1974,
+										"y": 213
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							},
+							{
+								"name": "Reekfish Scent",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2026,
+										"y": 271,
+										"shape": "diamond"
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"hook, shadowcrystal"
+										],
+										"hosted_item": "reekfishscent"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Zoras Domain West Ledge",
+						"access_rules": [
+							"^$canAccess|ZorasDomainWestLedge"
+						],
+						"children": [
+							{
+								"name": "Zoras Domain Shortcut Lower Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1931,
+										"y": 194
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Zoras Domain Throne Room",
+						"access_rules": [
+							"^$canAccess|ZorasDomainThroneRoom"
+						],
+						"children": [
+							{
+								"name": "Zoras Domain Light All Torches Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1993,
+										"y": 84
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern, boots, ^$canWarpMeteor",
+											"[glitcheson], lantern, ^$hasHeavyMod, ^$canWarpMeteor"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Extinguish All Torches Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1984,
+										"y": 84
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boomerang, boots, ^$canWarpMeteor",
+											"[glitcheson], boomerang, ^$hasHeavyMod, ^$canWarpMeteor"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Underwater Goron",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1989,
+										"y": 71
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canUseWaterBombs, boots, zoraarmor, ^$canCompleteLanayruTwilight",
+											"[glitcheson], ^$canUseWaterBombs, boots, ^$canCompleteLanayruTwilight"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							},
+							{
+								"name": "Zoras Domain Portal",
+								"visibility_rules": [
+									"portals"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1989,
+										"y": 103
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										],
+										"hosted_item": "zdportal"
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Throne East Gate Underwater Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1995,
+										"y": 103
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, boots",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Throne East Underwater Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 2008,
+										"y": 58
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, boots, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod",
+											"[glitcheson], ^$canCompleteLanayruTwilight, zoraarmor"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Throne Northwest Underwater Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1972,
+										"y": 43
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, boots, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod",
+											"[glitcheson], ^$canCompleteLanayruTwilight, zoraarmor"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Throne South Underwater Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1986,
+										"y": 91
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, boots, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod",
+											"[glitcheson], ^$canCompleteLanayruTwilight, zoraarmor"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Throne West Gate Underwater Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1981,
+										"y": 103
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, boots",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod"
+										]
+									}
+								]
+							},
+							{
+								"name": "Zoras Domain Throne West Underwater Rupee",
+								"visibility_rules":[
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1963,
+										"y": 49
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canCompleteLanayruTwilight, boots, zoraarmor",
+											"[glitcheson], ^$canCompleteLanayruTwilight, ^$hasHeavyMod",
+											"[glitcheson], ^$canCompleteLanayruTwilight, zoraarmor"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Zoras Domain Top of Waterfall",
+						"access_rules": [
+							"^$canAccess|ZorasDomainTopofWaterfall"
+						],
+						"children": [
+							{
+								"name": "Zoras Domain Shortcut Upper Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 1946,
+										"y": 195
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Submaps",
+				"children": [
+					{
+						"name": "Castle Town STAR Game",
+						"access_rules": [
+							"^$canAccess|CastleTownSTARGame"
+						],
+						"children": [
+							{
+								"name": "STAR",
+								"map_locations": [
+									{
+										"map": "st",
+										"x": 53,
+										"y": 89
+									}
+								],
+								"sections": [
+									{
+										"name": "Prize 1",
+										"access_rules": [
+											"clawshot"
+										],
+										"visibility_rules": [
+											"npcitemson"
+										]
+									},
+									{
+										"name": "Prize 2",
+										"access_rules": [
+											"doubleclawshot"
+										],
+										"visibility_rules": [
+											"npcitemson"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Goron House",
+						"access_rules": [
+							"^$canAccess|CastleTownGoronHouse"
+						],
+						"children": [
+							{
+								"name": "Castle Town Goron Shop Hylian Shield",
+								"map_locations": [
+									{
+										"map": "cgm1f",
+										"x": 168,
+										"y": 59
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"$Not|reducedwalletsize",
+											"mediumwallet"
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							},
+							{
+								"name": "Castle Town Goron Shop Red Potion",
+								"map_locations": [
+									{
+										"map": "cgm1f",
+										"x": 152,
+										"y": 74
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							},
+							{
+								"name": "Castle Town Goron Shop Lantern Oil",
+								"map_locations": [
+									{
+										"map": "cgm2f",
+										"x": 174,
+										"y": 112
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Malo Mart",
+						"access_rules": [
+							"^$canAccess|CastleTownMaloMart"
+						],
+						"children": [
+							{
+								"name": "Castle Town Malo Mart Magic Armor",
+								"map_locations": [
+									{
+										"map": "mmcb",
+										"x": 46,
+										"y": 81
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canAccess|KakarikoMaloMart, ^$canAccess|LowerKakarikoVillage, ^$canBuyMagicArmor"
+										]
+									}
+								],
+								"visibility_rules": [
+									"shuffleshopson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Doctors Office Lower",
+						"access_rules": [
+							"^$canAccess|CastleTownDoctorsOfficeLower"
+						],
+						"children": [
+							{
+								"name": "Medicine Scent",
+								"map_locations": [
+									{
+										"map": "do",
+										"x": 64,
+										"y": 4,
+										"border_thickness": 0,
+										"shape": "diamond"
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										],
+										"hosted_item": "medicinescent"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Agithas House",
+						"access_rules": [
+							"^$canAccess|CastleTownAgithasHouse"
+						],
+						"children": [
+							{
+								"name": "Agitha Male Ant Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 16,
+										"y": 19
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug0"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Ant Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 27,
+										"y": 19
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug1"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Dayfly Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 46,
+										"y": 19
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug2"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Dayfly Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 58,
+										"y": 19
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug3"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Beetle Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 77,
+										"y": 19
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug4"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Beetle Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 89,
+										"y": 19
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug5"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Mantis Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 16,
+										"y": 40
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug6"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Mantis Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 27,
+										"y": 40
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug7"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Stag Beetle Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 46,
+										"y": 40
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug8"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Stag Beetle Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 58,
+										"y": 40
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug9"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Pill Bug Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 77,
+										"y": 40
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug10"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Pill Bug Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 89,
+										"y": 40
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug11"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Butterfly Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 16,
+										"y": 60
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug12"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Butterfly Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 27,
+										"y": 60
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug13"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Ladybug Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 46,
+										"y": 60
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug14"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Ladybug Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 58,
+										"y": 60
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug15"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Snail Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 77,
+										"y": 60
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug16"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Snail Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 89,
+										"y": 60
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug17"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Phasmid Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 16,
+										"y": 81
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug18"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Phasmid Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 27,
+										"y": 81
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug19"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Grasshopper Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 46,
+										"y": 81
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug20"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Grasshopper Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 58,
+										"y": 81
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug21"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Male Dragonfly Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 77,
+										"y": 81
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug22"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							},
+							{
+								"name": "Agitha Female Dragonfly Reward",
+								"map_locations": [
+									{
+										"map": "ac1f",
+										"x": 89,
+										"y": 81
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"bug23"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, bugson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Jovanis House",
+						"access_rules": [
+							"^$canAccess|CastleTownJovanisHouse"
+						],
+						"children": [
+							{
+								"name": "Jovani",
+								"map_locations": [
+									{
+										"map": "joh",
+										"x": 115,
+										"y": 21
+									}
+								],
+								"sections": [
+									{
+										"name": "20 Poe Soul Reward",
+										"access_rules": [
+											"poesoul:20"
+										],
+										"visibility_rules": [
+											"npcitemson, poeson"
+										]
+									},
+									{
+										"name": "60 Poe Soul Reward",
+										"access_rules": [
+											"poesoul:60"
+										],
+										"visibility_rules": [
+											"npcitemson, poeson"
+										]
+									}
+								]
+							},
+							{
+								"name": "Jovani House Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "joh",
+										"x": 143,
+										"y": 81
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Castle Town Telmas Bar",
+						"access_rules": [
+							"^$canAccess|CastleTownTelmasBar"
+						],
+						"children": [
+							{
+								"name": "Telma Invoice",
+								"map_locations": [
+									{
+										"map": "tb1f",
+										"x": 171,
+										"y": 91
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"renadosletter, ^$canCompleteLanayruTwilight"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lanayru Ice Puzzle Cave",
+						"access_rules": [
+							"^$canAccess|LanayruIcePuzzleCave"
+						],
+						"children": [
+							{
+								"name": "Lanayru Ice Block Puzzle Cave Chest",
+								"map_locations": [
+									{
+										"map": "lic",
+										"x": 21,
+										"y": 7
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"ballchain"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Lanayru Field Skulltula Grotto",
+						"access_rules": [
+							"^$canAccess|LanayruFieldSkulltulaGrotto"
+						],
+						"children": [
+							{
+								"name": "Lanayru Field Skulltula Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto43",
+										"x": 57,
+										"y": 14
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatSkulltula, lantern, ^$canBreakWoodenDoor",
+											"[glitcheson], lantern, ^$canBreakWoodenDoor"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lanayru Field Poe Grotto",
+						"access_rules": [
+							"^$canAccess|LanayruFieldPoeGrotto"
+						],
+						"children": [
+							{
+								"name": "Lanayru Field Poe Grotto Left Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "grotto13",
+										"x": 135,
+										"y": 52
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Field Poe Grotto Right Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "grotto13",
+										"x": 101,
+										"y": 24
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Outside Castle Town West Helmasaur Grotto",
+						"access_rules": [
+							"^$canAccess|OutsideCastleTownWestHelmasaurGrotto"
+						],
+						"children": [
+							{
+								"name": "West Hyrule Field Helmasaur Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto10",
+										"x": 128,
+										"y": 96
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatHelmasaur"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Outside Castle Town South Tektite Grotto",
+						"access_rules": [
+							"^$canAccess|OutsideCastleTownSouthTektiteGrotto"
+						],
+						"children": [
+							{
+								"name": "Outside South Castle Town Tektite Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto50",
+										"x": 64,
+										"y": 23
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatTektite"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Bridge Bubble Grotto",
+						"access_rules": [
+							"^$canAccess|LakeHyliaBridgeBubbleGrotto"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Bridge Bubble Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto40",
+										"x": 58,
+										"y": 14
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatBubble, ^$canDefeatFireBubble, ^$canDefeatIceBubble"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Lanayru Spring",
+						"access_rules": [
+							"^$canAccess|LakeHyliaLanayruSpring"
+						],
+						"children": [
+							{
+								"name": "Lanayru Spring Underwater Left Chest",
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 120,
+										"y": 91
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots",
+											"[glitcheson], ^$hasHeavyMod"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Spring Underwater Right Chest",
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 71,
+										"y": 94
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots",
+											"[glitcheson], ^$hasHeavyMod"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Spring Back Room Left Chest",
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 114,
+										"y": 186
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot",
+											"[glitcheson], ^$canDoBSMoonBoots"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Spring Back Room Right Chest",
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 96,
+										"y": 190
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot",
+											"[glitcheson], ^$canDoBSMoonBoots"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Spring Back Room Lantern Chest",
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 107,
+										"y": 196
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"clawshot, lantern",
+											"[glitcheson], lantern, ^$canDoBSMoonBoots"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Lanayru Spring East Double Clawshot Chest",
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 181,
+										"y": 67
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"doubleclawshot"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Spring West Double Clawshot Chest",
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 17,
+										"y": 60
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"doubleclawshot"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Spring Upper Underwater Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 64,
+										"y": 118
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs",
+											"[glitcheson], magicarmor, ^$canUseWaterBombs"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lanayru Spring Lower Underwater Boulder Rupee",
+								"visibility_rules":[
+									"hiddenrupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "ls",
+										"x": 86,
+										"y": 70
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"boots, ^$canUseWaterBombs",
+											"[glitcheson], magicarmor, ^$canUseWaterBombs"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Long Cave",
+						"access_rules": [
+							"^$canAccess|LakeHyliaLongCave"
+						],
+						"children": [
+							{
+								"name": "Lake Lantern Cave First Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 123,
+										"y": 176
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Second Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 140,
+										"y": 163
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Third Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 159,
+										"y": 152
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Fourth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 264,
+										"y": 152
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Fifth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 240,
+										"y": 61
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Sixth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 153,
+										"y": 74
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Seventh Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 153,
+										"y": 61
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Eighth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 123,
+										"y": 34
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Ninth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 24,
+										"y": 59
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Tenth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 7,
+										"y": 47
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Eleventh Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 171,
+										"y": 18
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Twelfth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 153,
+										"y": 5
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Thirteenth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 185,
+										"y": 32
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Fourteenth Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 243,
+										"y": 45
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern",
+											"[glitcheson], ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave End Lantern Chest",
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 219,
+										"y": 126
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canSmash, lantern"
+										]
+									}
+								],
+								"visibility_rules": [
+									"heartpieceson"
+								]
+							},
+							{
+								"name": "Lake Lantern Cave First Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 246,
+										"y": 152
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canSmash, lantern",
+											"[glitcheson], shadowcrystal, ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Second Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 153,
+										"y": 17
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canSmash, lantern",
+											"[glitcheson], shadowcrystal, ^$canSmash"
+										]
+									}
+								]
+							},
+							{
+								"name": "Lake Lantern Cave Final Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "llc",
+										"x": 219,
+										"y": 117
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ^$canSmash, lantern",
+											"[glitcheson], shadowcrystal, ^$canSmash"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Shell Blade Grotto",
+						"access_rules": [
+							"^$canAccess|LakeHyliaShellBladeGrotto"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Shell Blade Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto54",
+										"x": 55,
+										"y": 23
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatShellBlade"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Lake Hylia Water Toadpoli Grotto",
+						"access_rules": [
+							"^$canAccess|LakeHyliaWaterToadpoliGrotto"
+						],
+						"children": [
+							{
+								"name": "Lake Hylia Water Toadpoli Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto52",
+										"x": 55,
+										"y": 23
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatWaterToadpoli"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]

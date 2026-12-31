@@ -1,0 +1,818 @@
+[
+	{
+		"name": "Snowpeak Province",
+		"children": [
+			{
+				"name": "Snowpeak",
+				"children": [
+					{
+						"name": "Snowpeak Climb Lower",
+						"access_rules": [
+							"^$canAccess|SnowpeakClimbLower"
+						],
+						"children": [
+							{
+								"name": "Ashei Sketch",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 910,
+										"y": 123
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											""
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson"
+								]
+							}
+						]
+					},
+					{
+						"name": "Snowpeak Climb Upper",
+						"access_rules": [
+							"^$canAccess|SnowpeakClimbUpper"
+						],
+						"children": [
+							{
+								"name": "Snowpeak Above Freezard Grotto Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 770,
+										"y": 92
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowpeak Blizzard Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 717,
+										"y": 63
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowpeak Poe Among Trees",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 684,
+										"y": 70
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							},
+							{
+								"name": "Kakariko Graveyard Stone",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 695,
+										"y": 98
+									}
+								],
+								"sections": [
+									{
+										"hosted_item": "smhowlingstone",
+										"access_rules": [
+											"{shadowcrystal}"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Snowpeak Freezard Grotto",
+						"access_rules": [
+							"^$canAccess|SnowpeakFreezardGrotto"
+						],
+						"children": [
+							{
+								"name": "Snowpeak Freezard Grotto",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 758,
+										"y": 83,
+										"shape": "trapezoid"
+									}
+								],
+								"sections": [
+									{
+										"name": "Chest",
+										"ref": "Snowpeak Province/Submaps/Snowpeak Freezard Grotto/Snowpeak Freezard Grotto Chest/"
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Snowpeak Summit Upper",
+						"access_rules": [
+							"^$canAccess|SnowpeakSummitUpper"
+						],
+						"children": [
+							{
+								"name": "Snowpeak Cave Ice Lantern Chest",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 672,
+										"y": 138
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"lantern, ballchain"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboard Racing Prize",
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 617,
+										"y": 139
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"srcompleted, stportalactive",
+											"srcompleted, ^$canDefeatShadowBeast"
+										]
+									}
+								],
+								"visibility_rules": [
+									"npcitemson, heartpieceson"
+								]
+							},
+							{
+								"name": "Snowpeak Cave Ice Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 682,
+										"y": 134
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal, ballchain"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowpeak Portal",
+								"visibility_rules": [
+									"portalson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 645,
+										"y": 136
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"^$canDefeatShadowBeast"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Bridge Ledge Bottom Rupee",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 402,
+										"y": 180
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Bridge Ledge Middle Rupee",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 415,
+										"y": 145
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Bridge Ledge Upper Rupee",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 437,
+										"y": 137
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 1",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 407,
+										"y": 451
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 2",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 413,
+										"y": 459
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 3",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 430,
+										"y": 504
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 4",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 430,
+										"y": 510
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 5",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 428,
+										"y": 518
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 6",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 429,
+										"y": 524
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 7",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 429,
+										"y": 530
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 8",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 432,
+										"y": 547
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 9",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 433,
+										"y": 563
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 10",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 433,
+										"y": 581
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Shortcut Rupee 11",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 430,
+										"y": 597
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Snowy Tree Top Rupee 1",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 400,
+										"y": 337
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Snowy Tree Top Rupee 2",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 400,
+										"y": 357
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Snowy Tree Top Rupee 3",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 396,
+										"y": 374
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Top Left Rupee",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 495,
+										"y": 169
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							},
+							{
+								"name": "Snowboarding Top Right Rupee",
+								"visibility_rules": [
+									"freerupeeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 481,
+										"y": 107
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"stportalactive, bonksdodamageoff",
+											"stportalactive, bonksdodamageon, $Not|ohko",
+											"stportalactive, bonksdodamageon, ^$canUseBottledFairy",
+											"stportalactive, srcompleted",
+											"^$canDefeatShadowBeast, bonksdodamageoff",
+											"^$canDefeatShadowBeast, bonksdodamageon, $Not|ohko",
+											"^$canDefeatShadowBeast, bonksdodamageon, ^$canUseBottledFairy",
+											"^$canDefeatShadowBeast, srcompleted"
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"name": "Snowpeak Summit Lower",
+						"access_rules": [
+							"^$canAccess|SnowpeakSummitLower"
+						],
+						"children": [
+							{
+								"name": "Snowpeak Icy Summit Poe",
+								"chest_unopened_img": "images/Items/PoeSoulGrayed.png",
+								"chest_opened_img": "images/Items/PoeSoul.png",
+								"visibility_rules": [
+									"poeson"
+								],
+								"map_locations": [
+									{
+										"map": "overworld",
+										"x": 267,
+										"y": 611
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"shadowcrystal"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "Submaps",
+				"children": [
+					{
+						"name": "Snowpeak Freezard Grotto",
+						"access_rules": [
+							"^$canAccess|SnowpeakFreezardGrotto"
+						],
+						"children": [
+							{
+								"name": "Snowpeak Freezard Grotto Chest",
+								"map_locations": [
+									{
+										"map": "grotto42",
+										"x": 38,
+										"y": 28
+									}
+								],
+								"sections": [
+									{
+										"access_rules": [
+											"ballchain"
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]
